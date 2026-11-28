@@ -32,6 +32,12 @@ OREILLY_PATH = VAULT_DIR / "Questions_Bank/OReilly_Taulli_AIF_C01_Questions/orei
 WILEY_PATH = VAULT_DIR / "Questions_Bank/Wiley_Elango_AIF_C01_Questions/wiley_elango_aif_c01_questions.json"
 EXAMPREPPER_PATH = VAULT_DIR / "Questions_Bank/ExamPrepper_AI_Practitioner_Questions/examprepper_aif_c01_450q.json"
 CERTSHERO_PATH = VAULT_DIR / "Questions_Bank/CertsHero_AI_Practitioner_Questions/certshero_aif_c01_page1_7q.json"
+EXAMTOPICS_WEB_PATH = VAULT_DIR / "Questions_Bank/ExamTopics_AI_Practitioner_Questions/examtopics_aif_c01_page1_10q.json"
+EXAMCOLLECTION_WEB_PATH = VAULT_DIR / "Questions_Bank/ExamCollection_AI_Practitioner_Questions/examcollection_aif_c01_sample_10q.json"
+DUMPSPEDIA_WEB_PATH = VAULT_DIR / "Questions_Bank/DumpsPedia_AI_Practitioner_Questions/dumpspedia_aif_c01_2026_136q.json"
+CLOUDCERTPREP_WEB_PATH = VAULT_DIR / "Questions_Bank/CloudCertPrep_AI_Practitioner_Questions/cloudcertprep_aif_c01_2026_419q.json"
+DUMPSBASE_WEB_PATH = VAULT_DIR / "Questions_Bank/DumpsBase_AI_Practitioner_Questions/dumpsbase_aif_c01_2026_365q.json"
+FREEBRAINDUMPS_WEB_PATH = VAULT_DIR / "Questions_Bank/FreeBraindumps_AI_Practitioner_Questions/free_braindumps_aif_c01_100q.json"
 
 WORK_AIF_DIR = WORK_DIR / "AI/Practitioner/AIF-C01"
 WORK_REPORT_PATH = WORK_AIF_DIR / "AIF_C01_TOPIC_TAXONOMY_AND_DEDUPLICATION_REPORT.md"
@@ -573,6 +579,12 @@ def main():
         ("Wiley Elango 2025", WILEY_PATH),
         ("ExamPrepper 450Q", EXAMPREPPER_PATH),
         ("CertsHero Page 1", CERTSHERO_PATH),
+        ("ExamTopics Web 10Q", EXAMTOPICS_WEB_PATH),
+        ("ExamCollection Web 10Q", EXAMCOLLECTION_WEB_PATH),
+        ("DumpsPedia 2026 Web 136Q", DUMPSPEDIA_WEB_PATH),
+        ("CloudCertPrep 2026 Web 419Q", CLOUDCERTPREP_WEB_PATH),
+        ("DumpsBase 2026 Web 365Q", DUMPSBASE_WEB_PATH),
+        ("FreeBraindumps Web 100Q", FREEBRAINDUMPS_WEB_PATH),
     ]:
         if path.is_file():
             bk = json.load(open(path, encoding="utf-8"))
