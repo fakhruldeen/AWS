@@ -78,7 +78,7 @@ aws bedrock-agent delete-prompt --prompt-identifier "<PROMPT_ID>"
 
 ---
 
-## 🎯 Exam Scenarios & Traps Matrix
+## 🎯 Exam Practice: Scenarios & Traps
 
 | Exam Scenario Clue | Correct AWS Feature | Common Exam Trap (Avoid!) |
 | :--- | :--- | :--- |

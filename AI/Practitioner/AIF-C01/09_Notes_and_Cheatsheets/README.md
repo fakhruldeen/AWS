@@ -36,6 +36,15 @@ For resolving close "distractor" choices on the exam, consult our 10 focused pai
 | **[08_Vector_Databases_OpenSearch_Serverless_vs_Aurora_pgvector_vs_Neptune.md](./distinctions/08_Vector_Databases_OpenSearch_Serverless_vs_Aurora_pgvector_vs_Neptune.md)** | OpenSearch Serverless vs. Aurora pgvector vs. Neptune Analytics | Domain 3 |
 | **[09_Learning_Paradigms_Supervised_vs_Unsupervised_vs_Reinforcement_Learning.md](./distinctions/09_Learning_Paradigms_Supervised_vs_Unsupervised_vs_Reinforcement_Learning.md)** | Supervised vs. Unsupervised vs. RL vs. RLHF/RLAIF | Domain 1 |
 | **[10_Auditing_Trio_CloudTrail_Data_Events_vs_Bedrock_Invocation_Logs_vs_Macie.md](./distinctions/10_Auditing_Trio_CloudTrail_Data_Events_vs_Bedrock_Invocation_Logs_vs_Macie.md)** | CloudTrail Data Events vs. Bedrock Model Invocation Logs vs. Amazon Macie | Domain 5 |
+| **[11_ML_Evaluation_Metrics_Precision_vs_Recall_vs_F1_vs_ROCAUC_vs_RMSE.md](./distinctions/11_ML_Evaluation_Metrics_Precision_vs_Recall_vs_F1_vs_ROCAUC_vs_RMSE.md)** | Precision vs. Recall vs. F1 vs. ROC-AUC vs. MAE/RMSE/R² (`#1 Hotspot`) | Domain 1 |
+| **[12_AWS_Managed_AI_Services_Rekognition_vs_Textract_vs_Comprehend_vs_Transcribe_vs_Polly_vs_Lex.md](./distinctions/12_AWS_Managed_AI_Services_Rekognition_vs_Textract_vs_Comprehend_vs_Transcribe_vs_Polly_vs_Lex.md)** | Managed AWS AI APIs Decision Matrix (`#4 Hotspot`) | Domain 1 |
+| **[13_GenAI_Optimization_PromptCaching_vs_ModelDistillation_vs_BatchInference_vs_ProvisionedThroughput.md](./distinctions/13_GenAI_Optimization_PromptCaching_vs_ModelDistillation_vs_BatchInference_vs_ProvisionedThroughput.md)** | Prompt Caching vs. Model Distillation vs. Batch Inference vs. Provisioned Throughput (`v1.2`) | Domain 2 & 3 |
+| **[14_Agentic_AI_Stack_StrandsAgents_vs_BedrockAgentCore_vs_Kiro_vs_AmazonQuick_vs_AWSTransform.md](./distinctions/14_Agentic_AI_Stack_StrandsAgents_vs_BedrockAgentCore_vs_Kiro_vs_AmazonQuick_vs_AWSTransform.md)** | Strands Agents vs. Bedrock AgentCore vs. Kiro vs. Amazon Quick vs. AWS Transform (`v1.2`) | Domain 1, 2 & 5 |
+| **[15_Model_Health_Overfitting_vs_Underfitting_vs_DataDrift_vs_ConceptDrift.md](./distinctions/15_Model_Health_Overfitting_vs_Underfitting_vs_DataDrift_vs_ConceptDrift.md)** | Overfitting vs. Underfitting vs. Data Drift vs. Concept Drift (`#12 Hotspot`) | Domain 1 |
+
+### ⚡ Exam-Day Cram & Mastery Tools
+- **[AIF_C01_Exam_Day_15_Minute_Cram_Sheet.md](./AIF_C01_Exam_Day_15_Minute_Cram_Sheet.md)** — Ultra-dense 1-page clue-to-service & formula cram sheet.
+- **[AIF-C01_Exam_Essentials_Master_Checklist.md](./AIF-C01_Exam_Essentials_Master_Checklist.md)** — Domain-by-domain final readiness checklist (`v1.2`).
 
 
 ---

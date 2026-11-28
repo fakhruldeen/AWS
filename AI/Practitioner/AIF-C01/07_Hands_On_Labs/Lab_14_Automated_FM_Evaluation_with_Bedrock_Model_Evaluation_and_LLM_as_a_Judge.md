@@ -57,7 +57,7 @@ aws s3 rm s3://<YOUR-EVAL-BUCKET>/datasets/eval_prompts.jsonl
 
 ---
 
-## 🎯 Exam Scenarios & Traps Matrix
+## 🎯 Exam Practice: Scenarios & Traps
 
 | Exam Scenario Clue | Correct Evaluation Approach / Metric | Common Exam Trap (Avoid!) |
 | :--- | :--- | :--- |
