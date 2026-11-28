@@ -38,7 +38,7 @@ AI/Practitioner/AIF-C01/
 ├── 00_START_HERE.md                                      <-- 10-Day Student Study Dashboard
 ├── QUICK_REVISION_POINTS.md                              <-- Full-Course Bullet-Only Cram Sheet (v1.2)
 ├── AWS_AI_SERVICES_GLOSSARY.md                           <-- Complete In-Scope AWS AI Services Anchor Glossary
-├── AIF_C01_TOPIC_TAXONOMY_AND_DEDUPLICATION_REPORT.md    <-- 4-Tier Question Bank Taxonomy & Deduplication Report
+├── AIF_C01_TOPIC_TAXONOMY_AND_DEDUPLICATION_REPORT.md    <-- 4-Tier Practice Suite Taxonomy & Deduplication Report
 │
 ├── 01_Syllabus/                              <-- Official Blueprint & Per-Domain v1.2 Syllabus
 │   ├── AIF-C01_Course_Syllabus.md                        (Pedagogical outline & timeline)

@@ -339,7 +339,7 @@ Which AWS service should the company use to store this conversational history?
 
 ## 🎓 Master Architecture MCQ Blueprint: Serverless Generative AI Applications
 
-> Pattern recognition rules mined from the master question bank to solve API Gateway, Lambda, DynamoDB, and Bedrock application integration questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve API Gateway, Lambda, DynamoDB, and Bedrock application integration questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 

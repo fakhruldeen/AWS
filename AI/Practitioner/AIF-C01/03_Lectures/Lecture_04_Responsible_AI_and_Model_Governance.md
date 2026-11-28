@@ -23,9 +23,9 @@ Before delivering or attending this lecture, review the assigned chapters:
     * Model Governance: Amazon SageMaker Model Cards (intended use, training metadata, evaluation benchmarks), SageMaker Model Dashboard (drift tracking, endpoint monitoring).
 * **Tom Taulli (*O'Reilly 2025*):**
   * Chapter 6: *Responsible AI, Ethics, and Governance* (pp. 123–148)
-* **CloudExamPro AIF-C01 Master Cheat Sheet (2026 Edition):**
+* **Official Blueprint Summary AIF-C01 Master Cheat Sheet (2026 Edition):**
   * Section 4: *Responsible AI Core Pillars, Bias Detection, Bedrock Guardrails, and SageMaker Governance* (pp. 17–20)
-* **Notezio AIF-C01 Master Guide (2026):**
+* **Structured Study Guide AIF-C01 Master Guide (2026):**
   * Chapters 17–20: *Core Pillars of Responsible AI, Pre-training vs Post-training Bias, Bedrock Guardrails, and Model Cards*.
 
 ---

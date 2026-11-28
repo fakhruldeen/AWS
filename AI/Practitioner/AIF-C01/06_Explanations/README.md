@@ -3,7 +3,7 @@
 > **Module:** Comprehensive Domain Deep-Dives  
 > **Course:** AWS Certified AI Practitioner (`AIF-C01`)  
 > **Exam Version Alignment:** Official v1.2 (October 2026)  
-> **Textbook Grounding:** Vikram Elango et al. (*Wiley 2025*), Tom Taulli (*O'Reilly 2025*), CloudExamPro (*2026*), Notezio (*2026*)  
+> **Textbook Grounding:** Vikram Elango et al. (*Wiley 2025*), Tom Taulli (*O'Reilly 2025*), Official Blueprint Summary (*2026*), Structured Study Guide (*2026*)  
 > **Target Audience:** Students, cloud practitioners, and architects preparing for enterprise generative AI workloads on AWS.
 
 ---
@@ -21,7 +21,7 @@ pie title AIF-C01 Exam Blueprint Domain Weights
 
 ---
 
-## 📚 Master Domain Index & Revision Question Bank Alignment
+## 📚 Master Domain Index & Revision Practice Suite Alignment
 
 | Domain | Title & Core Coverage | Exam Weight | Key AWS Services & Technologies | Curated Revision Set (`11_Practice_Exams/`) |
 | :--- | :--- | :---: | :--- | :---: |

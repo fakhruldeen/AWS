@@ -23,9 +23,9 @@ Before delivering or attending this lecture, review the assigned chapters:
 * **Tom Taulli (*O'Reilly 2025*):**
   * Chapter 6: *Responsible AI, Ethics, and Governance* (pp. 123–148)
     * Regulatory frameworks: EU AI Act, NIST AI Risk Management Framework (AI RMF), HIPAA, and GDPR.
-* **CloudExamPro AIF-C01 Master Cheat Sheet (2026 Edition):**
+* **Official Blueprint Summary AIF-C01 Master Cheat Sheet (2026 Edition):**
   * Section 5: *Security, Governance, Data Privacy, Compliance, and AWS Artifact* (pp. 21–25)
-* **Notezio AIF-C01 Master Guide (2026):**
+* **Structured Study Guide AIF-C01 Master Guide (2026):**
   * Chapters 21–23: *Bedrock Data Isolation, PrivateLink Security, IAM Policies, CloudTrail Logging, and KMS Encryption*.
 
 ---

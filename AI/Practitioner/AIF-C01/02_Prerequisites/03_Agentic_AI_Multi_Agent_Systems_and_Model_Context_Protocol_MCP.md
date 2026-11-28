@@ -247,7 +247,7 @@ In AWS Certified AI Practitioner v1.2, agent governance and identity are critica
 
 ## 🧠 Master MCQ Solving Blueprint: Pattern Decryption & Elimination Tricks
 
-> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 400 questions on Agentic AI, Bedrock Agents, Action Groups, and MCP across the official AIF-C01 question bank.*
+> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 400 questions on Agentic AI, Bedrock Agents, Action Groups, and MCP across the official AIF-C01 Practice Suite.*
 
 ### 1. The "Clue-to-Service" Linguistic Decryption Matrix
 When reading a question scenario, search for these exact phrasing triggers:

@@ -25,9 +25,9 @@ Before delivering or attending this lecture, review the assigned chapters:
   * Chapter 3: *Amazon Bedrock & Model Selection* (pp. 39–66)
     * Evaluating foundational models based on latency, context window size, modality, and pricing.
     * The Bedrock data privacy pledge: strict isolation of customer data from base model training.
-* **CloudExamPro AIF-C01 Master Cheat Sheet (2026 Edition):**
+* **Official Blueprint Summary AIF-C01 Master Cheat Sheet (2026 Edition):**
   * Section 2: *Generative AI Foundations, Transformer Architecture, and Foundation Models* (pp. 6–10)
-* **Notezio AIF-C01 Master Guide (2026):**
+* **Structured Study Guide AIF-C01 Master Guide (2026):**
   * Chapters 4, 5, 6, 7, 8: *Transformers, Attention Mechanism, Bedrock Ecosystem, Model Families, and Decoding Hyperparameters*.
 
 ---

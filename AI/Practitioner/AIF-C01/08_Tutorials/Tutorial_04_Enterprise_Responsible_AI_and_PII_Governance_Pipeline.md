@@ -217,7 +217,7 @@ Which solution will meet these requirements?
 
 ## 🎓 Master Architecture MCQ Blueprint: Responsible AI, Guardrails & Governance
 
-> Pattern recognition rules mined from the master question bank to solve Clarify, Bedrock Guardrails, Model Cards, and PII masking questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve Clarify, Bedrock Guardrails, Model Cards, and PII masking questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 

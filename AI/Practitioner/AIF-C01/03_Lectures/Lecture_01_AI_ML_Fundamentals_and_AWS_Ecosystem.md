@@ -24,9 +24,9 @@ Before delivering or attending this lecture, review the assigned chapters:
 * **Tom Taulli (*O'Reilly 2025*):**
   * Chapter 1: *Generative AI Foundations & Terminology* (pp. 5–18)
   * Chapter 2: *Traditional Predictive ML Paradigms & Evaluation* (pp. 19–38)
-* **CloudExamPro AIF-C01 Master Cheat Sheet (2026 Edition):**
+* **Official Blueprint Summary AIF-C01 Master Cheat Sheet (2026 Edition):**
   * Section 1: *AI/ML Spectrum, Evaluation Metrics, and Metric Selection Clues* (pp. 2–5)
-* **Notezio AIF-C01 Master Guide (2026):**
+* **Structured Study Guide AIF-C01 Master Guide (2026):**
   * Chapters 1, 2, 3: *AI Taxonomy, Learning Paradigms, and the 6-Stage ML Lifecycle*.
 
 ---

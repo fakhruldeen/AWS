@@ -3,7 +3,7 @@
 > **Document:** `02_Generative_AI_and_Transformers.md`  
 > **Course Track:** AWS Certified AI Practitioner (`AIF-C01`)  
 > **Target Exam Domains:** Domain 2: Fundamentals of Generative AI (24%) & Domain 3: Applications of Foundation Models (28%)  
-> **Prescribed Literature:** Vikram Elango et al. (*Wiley 2025*), Chapters 3 & 4; Tom Taulli (*O'Reilly 2025*), Chapters 1 & 3; CloudExamPro (*2026*), Section 2; Notezio (*2026*), Chapters 4–8.  
+> **Prescribed Literature:** Vikram Elango et al. (*Wiley 2025*), Chapters 3 & 4; Tom Taulli (*O'Reilly 2025*), Chapters 1 & 3; Official Blueprint Summary (*2026*), Section 2; Structured Study Guide (*2026*), Chapters 4–8.  
 > **Target Audience:** Practitioners, architects, and developers seeking deep conceptual mastery of the Transformer architecture, attention mechanisms, tokenization, embeddings, decoding parameters, and model customization before deploying Amazon Bedrock and Amazon Nova solutions.
 
 ---
@@ -300,7 +300,7 @@ flowchart TD
 
 ## 🧠 Master MCQ Solving Blueprint: Pattern Decryption & Elimination Tricks
 
-> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 500 questions on Generative AI, Transformers, and Model Adaptation across the official AIF-C01 question bank.*
+> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 500 questions on Generative AI, Transformers, and Model Adaptation across the official AIF-C01 Practice Suite.*
 
 ### 1. The "Clue-to-Service" Linguistic Decryption Matrix
 When reading a question scenario, search for these exact phrasing triggers:

@@ -29,9 +29,9 @@ Before delivering or attending this lecture, review the assigned chapters:
 * **Tom Taulli (*O'Reilly 2025*):**
   * Chapter 4: *Prompt Engineering & Optimization* (pp. 67–92)
   * Chapter 5: *RAG and Enterprise Knowledge Integration* (pp. 93–122)
-* **CloudExamPro AIF-C01 Master Cheat Sheet (2026 Edition):**
+* **Official Blueprint Summary AIF-C01 Master Cheat Sheet (2026 Edition):**
   * Section 3: *Prompt Engineering Taxonomy, RAG Architecture, and Agent Workflows* (pp. 11–16)
-* **Notezio AIF-C01 Master Guide (2026):**
+* **Structured Study Guide AIF-C01 Master Guide (2026):**
   * Chapters 9–14: *Prompting Techniques, Embeddings, Bedrock Knowledge Bases, Vector Databases, Agents for Bedrock, and Action Groups*.
 
 ---

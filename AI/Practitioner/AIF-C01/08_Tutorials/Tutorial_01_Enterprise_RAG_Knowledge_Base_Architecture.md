@@ -192,7 +192,7 @@ Which metric should the company use to evaluate the accuracy of the model?
 
 ## 🎓 Master Architecture MCQ Blueprint: Enterprise RAG & Vector Databases
 
-> Pattern recognition rules mined from the master question bank to solve RAG, Bedrock Knowledge Bases, and Vector Store questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve RAG, Bedrock Knowledge Bases, and Vector Store questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 

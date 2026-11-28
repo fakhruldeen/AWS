@@ -213,7 +213,7 @@ Which AWS service meets these requirements?
 
 ## 🎓 Master Architecture MCQ Blueprint: Intelligent Document Processing (IDP)
 
-> Pattern recognition rules mined from the master question bank to solve Textract, Comprehend, Rekognition, and Bedrock document intelligence questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve Textract, Comprehend, Rekognition, and Bedrock document intelligence questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 

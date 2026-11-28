@@ -9,17 +9,17 @@
 
 ## 📚 Prescribed Textbooks & Primary Sources
 
-All lectures, slide decks, labs, and question banks in this course are strictly grounded in published 2025/2026 literature:
+All lectures, slide decks, labs, and Practice Suite in this course are strictly grounded in published 2025/2026 literature:
 1. **Vikram Elango, Vivek Gangasani, Shreyas Subramanian (*Wiley / Sybex 2025*):**  
    *AWS Certified AI Practitioner Study Guide: Foundational (AIF-C01)* (ISBN: 978-1-394-32820-8).  
    *Core focus: AI/ML taxonomy, mathematical embeddings, RAG pipelines, SageMaker Clarify bias metrics, and model governance.*
 2. **Tom Taulli (*O'Reilly Media 2025*):**  
    *AWS Certified AI Practitioner (AIF-C01) Study Guide* (ISBN: 978-8-341-62233-4).  
    *Core focus: Generative AI mechanics, Amazon Bedrock model selection, prompt engineering patterns, and Responsible AI ethics.*
-3. **CloudExamPro (*2026 Edition*):**  
+3. **Official Blueprint Summary (*2026 Edition*):**  
    *AIF-C01 Master Cheat Sheet & Exam Blueprint Guide*.  
    *Core focus: Metric selection clue tables, Generative AI Security Scoping Matrix, and high-yield exam traps.*
-4. **Notezio (*2026 Edition*):**  
+4. **Structured Study Guide (*2026 Edition*):**  
    *AWS Certified AI Practitioner Exam Prep & Architecture Guide*.  
    *Core focus: Multi-modal Nova model architectures, Agentic AI, MCP, vector search algorithms, and 350-question deep dive.*
 5. **Valentina Galeote (*2025*):**  
@@ -46,7 +46,7 @@ flowchart LR
 
 ### Module 1: Artificial Intelligence & Machine Learning Foundations
 * **Domain Alignment:** Domain 1: Fundamentals of AI and Machine Learning (20% Exam Weight)
-* **Prescribed Reading:** Elango et al. Ch 1 & 2; Taulli Ch 1 & 2; Notezio Ch 1–3.
+* **Prescribed Reading:** Elango et al. Ch 1 & 2; Taulli Ch 1 & 2; Structured Study Guide Ch 1–3.
 * **Lecture Delivery:** `lectures/Lecture_01_AI_ML_Fundamentals_and_AWS_Ecosystem.md`
 * **Slides:** `slides/Module_01_AI_and_GenAI_Foundations_Slides.md`
 * **Student Explanations:** `explanations/01_Domain_1_Fundamentals_of_AI_and_ML.md`
@@ -63,7 +63,7 @@ flowchart LR
 
 ### Module 2: Fundamentals of Generative AI & Amazon Bedrock
 * **Domain Alignment:** Domain 2: Fundamentals of Generative AI (24% Exam Weight)
-* **Prescribed Reading:** Elango et al. Ch 3 & 4; Taulli Ch 3; Notezio Ch 4–8.
+* **Prescribed Reading:** Elango et al. Ch 3 & 4; Taulli Ch 3; Structured Study Guide Ch 4–8.
 * **Lecture Delivery:** `lectures/Lecture_02_Generative_AI_and_Amazon_Bedrock.md`
 * **Slides:** `slides/Module_02_Amazon_Bedrock_and_RAG_Slides.md` (Part 1)
 * **Student Explanations:** `explanations/02_Domain_2_Fundamentals_of_Generative_AI.md`
@@ -81,7 +81,7 @@ flowchart LR
 
 ### Module 3: Applications of Foundation Models, Prompting & RAG
 * **Domain Alignment:** Domain 3: Applications of Foundation Models (28% Exam Weight - *Highest Weight*)
-* **Prescribed Reading:** Elango et al. Ch 5, 6, 7 & 11; Taulli Ch 4 & 5; Notezio Ch 9–14.
+* **Prescribed Reading:** Elango et al. Ch 5, 6, 7 & 11; Taulli Ch 4 & 5; Structured Study Guide Ch 9–14.
 * **Lecture Delivery:** `lectures/Lecture_03_Prompt_Engineering_and_RAG_Architecture.md`
 * **Slides:** `slides/Module_03_Prompt_Engineering_and_Applications_Slides.md`
 * **Student Explanations:** `explanations/03_Domain_3_Applications_of_Foundation_Models.md`
@@ -100,7 +100,7 @@ flowchart LR
 
 ### Module 4: Responsible AI, Bias Mitigation & Governance
 * **Domain Alignment:** Domain 4: Guidelines for Responsible AI (14% Exam Weight)
-* **Prescribed Reading:** Elango et al. Ch 8 & 9; Taulli Ch 6; Notezio Ch 17–20.
+* **Prescribed Reading:** Elango et al. Ch 8 & 9; Taulli Ch 6; Structured Study Guide Ch 17–20.
 * **Lecture Delivery:** `lectures/Lecture_04_Responsible_AI_and_Model_Governance.md`
 * **Slides:** `slides/Module_04_Responsible_AI_and_Governance_Slides.md`
 * **Student Explanations:** `explanations/04_Domain_4_Guidelines_for_Responsible_AI.md`
@@ -117,7 +117,7 @@ flowchart LR
 
 ### Module 5: Security, Compliance, Governance & Exam Sprint
 * **Domain Alignment:** Domain 5: Security, Compliance, and Governance (14% Exam Weight)
-* **Prescribed Reading:** Elango et al. Ch 10; CloudExamPro Sec 5; Notezio Ch 21–23.
+* **Prescribed Reading:** Elango et al. Ch 10; Official Blueprint Summary Sec 5; Structured Study Guide Ch 21–23.
 * **Lecture Delivery:** `lectures/Lecture_05_Security_Compliance_and_Governance_for_AI.md`
 * **Slides:** `slides/Module_05_Security_Compliance_and_Governance_Slides.md`
 * **Student Explanations:** `explanations/05_Domain_5_Security_Compliance_and_Governance.md`
@@ -167,5 +167,5 @@ Before taking the official AWS Certified AI Practitioner (AIF-C01) exam:
 - [ ] Complete the 65-question timed mock exam `revision_questions/AIF_C01_Full_Length_Mock_Exam.md` scoring ≥ 700 scaled score (≥ 46/65).
 - [ ] Review the high-yield distinction tables in `notes/06_AIF-C01_Exam_CheatSheet.md`.
 - [ ] Review all 10 pairwise comparison guides in `notes/distinctions/` (Prompting vs. RAG vs. Fine-Tuning, ROUGE vs. BLEU, 4 SageMaker Deployment Modes, Decoding Parameters, etc.).
-- [ ] Drill with the **Master Unique Revision Question Banks** (1,814 vetted, deduplicated questions across all 5 domains in the Vault at `Questions_Bank/Unique_Revision_Banks/AI_Practitioner_AIF-C01/`).
+- [ ] Drill with the **Master Unique Revision Practice Suite** (1,814 vetted, deduplicated questions across all 5 domains in the Vault at `Questions_Bank/Unique_Revision_Banks/AI_Practitioner_AIF-C01/`).
 

@@ -3,7 +3,7 @@
 > **Document:** `01_Machine_Learning_Fundamentals.md`  
 > **Course Track:** AWS Certified AI Practitioner (`AIF-C01`)  
 > **Target Exam Domain:** Domain 1: Fundamentals of AI and Machine Learning (20% Exam Weight)  
-> **Prescribed Literature:** Vikram Elango et al. (*Wiley 2025*), Chapters 1 & 2; Tom Taulli (*O'Reilly 2025*), Chapter 2; CloudExamPro (*2026*), Section 1.  
+> **Prescribed Literature:** Vikram Elango et al. (*Wiley 2025*), Chapters 1 & 2; Tom Taulli (*O'Reilly 2025*), Chapter 2; Official Blueprint Summary (*2026*), Section 1.  
 > **Target Audience:** Practitioners, architects, and developers seeking deep conceptual mastery of statistical learning paradigms, the end-to-end ML lifecycle, evaluation metrics, and the bias-variance tradeoff before working with Amazon SageMaker AI.
 
 ---
@@ -348,7 +348,7 @@ flowchart TD
 
 ## 🧠 Master MCQ Solving Blueprint: Pattern Decryption & Elimination Tricks
 
-> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 350 questions on ML Fundamentals, Learning Paradigms, and Evaluation Metrics across the official AIF-C01 question bank.*
+> *This blueprint distills recurring patterns, keyword triggers, and trap options extracted from over 350 questions on ML Fundamentals, Learning Paradigms, and Evaluation Metrics across the official AIF-C01 Practice Suite.*
 
 ### 1. The "Clue-to-Service" Linguistic Decryption Matrix
 When reading a question scenario, search for these exact phrasing triggers:

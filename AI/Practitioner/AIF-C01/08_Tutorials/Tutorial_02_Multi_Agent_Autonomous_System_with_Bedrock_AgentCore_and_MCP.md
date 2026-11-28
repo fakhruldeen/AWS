@@ -252,7 +252,7 @@ Which component should the company configure to integrate the database query wit
 
 ## 🎓 Master Architecture MCQ Blueprint: Autonomous Agents, Action Groups & MCP
 
-> Pattern recognition rules mined from the master question bank to solve Bedrock Agents, Action Groups, ReAct loops, and Model Context Protocol (MCP) questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve Bedrock Agents, Action Groups, ReAct loops, and Model Context Protocol (MCP) questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 

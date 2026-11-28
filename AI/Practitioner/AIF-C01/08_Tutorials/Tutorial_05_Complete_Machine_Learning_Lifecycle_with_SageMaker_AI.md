@@ -180,7 +180,7 @@ Which solution will meet these requirements?
 
 ## 🎓 Master Architecture MCQ Blueprint: End-to-End MLOps & Model Hosting
 
-> Pattern recognition rules mined from the master question bank to solve SageMaker training, inference endpoints, drift monitoring, and edge deployment questions in under 15 seconds.
+> Pattern recognition rules mined from the master Practice Suite to solve SageMaker training, inference endpoints, drift monitoring, and edge deployment questions in under 15 seconds.
 
 ### Layer 1: "Clue-to-Service" Linguistic Decryption Matrix
 
