@@ -3,8 +3,7 @@
 > **Module:** Domain-Mapped Revision Questions & Full-Length Practice Exams  
 > **Course:** AWS Certified AI Practitioner (`AIF-C01`)  
 > **Exam Version Alignment:** Official v1.2 (October 2026)  
-> **Total Practice Suite:** Curated practice sets + 233-question Community Practice Pool + Full 65-Question Timed Mock Exam.  
-> **Master Knowledge Brain Link:** For the complete offline repository of **1,825 unique deduplicated practice questions** across all 5 domains (with redundancy eliminated from across industry practice pools), see the Knowledge Vault at `Brain/AWS/Questions_Bank/Unique_Revision_Banks/AI_Practitioner_AIF-C01/`.
+> **Total Practice Suite:** 500 Domain-Mapped Revision Questions + 350Q High-Priority Master Practice Guide + Top 300 Most Frequent Questions + 233-Question Community Practice Pool + 3 Full 65-Question Timed Mock Exams + Ordering & Matching Drills.
 
 ---
 
@@ -12,13 +11,15 @@
 
 | Component File | Domain Alignment | Question Count | Question Formats Included |
 |:--- |:--- |:---:|:--- |
+| **[AIF_C01_High_Priority_350Q_Master_Practice_Guide.md](./AIF_C01_High_Priority_350Q_Master_Practice_Guide.md)** | **⭐ Master All-in-One Practice Guide** | **350** | **2026 v1.2-weighted, high-frequency, zero-repetition scenarios with collapsible rationales** |
+| **[AIF_C01_Top_300_Most_Frequent_Exam_Questions.md](./AIF_C01_Top_300_Most_Frequent_Exam_Questions.md)** | **🔥 Top 300 High-Frequency Pool** | **300** | **Diversity-capped highest-corroboration exam scenarios** |
 | **[AIF_C01_Community_Practice_Pool_233Q.md](./AIF_C01_Community_Practice_Pool_233Q.md)** | **🌐 Community Practice Pool** | **233** | **Authentic community practice suite with consensus discussions, interactive HOTSPOT ordering & matching, and answer rationales** |
 | **[Community_High_Yield_Focus_Set.md](./Community_High_Yield_Focus_Set.md)** | **⭐ Community High Yield Focus** | **30** | **High-frequency community questions with verified discussion consensus** |
-| **[Domain 1 Revision](./Domain_1_AI_ML_Fundamentals_Revision.md)** | **Domain 1:** Fundamentals of AI & ML | 15 | Multiple Choice, Multiple Response |
-| **[Domain 2 Revision](./Domain_2_Generative_AI_Fundamentals_Revision.md)** | **Domain 2:** Fundamentals of Generative AI | 15 | Multiple Choice, Multiple Response |
-| **[Domain 3 Revision](./Domain_3_Applications_of_Foundation_Models_Revision.md)** | **Domain 3:** Applications of Foundation Models | 15 | Multiple Choice, Multiple Response |
-| **[Domain 4 Revision](./Domain_4_Responsible_AI_Guidelines_Revision.md)** | **Domain 4:** Guidelines for Responsible AI | 15 | Multiple Choice, Multiple Response |
-| **[Domain 5 Revision](./Domain_5_Security_Compliance_Governance_Revision.md)** | **Domain 5:** Security, Compliance & Governance | 15 | Multiple Choice, Multiple Response |
+| **[Domain 1 Revision](./Domain_1_AI_ML_Fundamentals_Revision.md)** | **Domain 1:** Fundamentals of AI & ML (20%) | **100** | Multiple Choice, Multiple Response (Collapsible Answers) |
+| **[Domain 2 Revision](./Domain_2_Generative_AI_Fundamentals_Revision.md)** | **Domain 2:** Fundamentals of Generative AI (24%) | **120** | Multiple Choice, Multiple Response (Collapsible Answers) |
+| **[Domain 3 Revision](./Domain_3_Applications_of_Foundation_Models_Revision.md)** | **Domain 3:** Applications of Foundation Models (28%) | **140** | Multiple Choice, Multiple Response (Collapsible Answers) |
+| **[Domain 4 Revision](./Domain_4_Responsible_AI_Guidelines_Revision.md)** | **Domain 4:** Guidelines for Responsible AI (14%) | **70** | Multiple Choice, Multiple Response (Collapsible Answers) |
+| **[Domain 5 Revision](./Domain_5_Security_Compliance_Governance_Revision.md)** | **Domain 5:** Security, Compliance & Governance (14%) | **70** | Multiple Choice, Multiple Response (Collapsible Answers) |
 | **[AIF-C01 Full Mock Exam](./AIF_C01_Full_Length_Mock_Exam.md)** | **Full Exam Blueprint (Domains 1 to 5)** | **65** | **Multiple Choice, Multiple Response, Ordering, Matching** |
 
 ---
