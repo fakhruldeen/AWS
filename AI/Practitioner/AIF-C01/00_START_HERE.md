@@ -184,26 +184,28 @@ flowchart TD
 *Consolidate pattern recognition, drill high-yield trap questions, and sit for a full-length 65-question timed mock exam.*
 
 - [ ] **Step 1 (Master Cheatsheets, Glossary & Mnemonics):**
+  - [ ] 15-Minute Exam-Day Cram Sheet: [`09_Notes_and_Cheatsheets/AIF_C01_Exam_Day_15_Minute_Cram_Sheet.md`](./09_Notes_and_Cheatsheets/AIF_C01_Exam_Day_15_Minute_Cram_Sheet.md)
   - [ ] Rapid cram sheet: [`QUICK_REVISION_POINTS.md`](./QUICK_REVISION_POINTS.md)
   - [ ] Final-night mastery checklist: [`09_Notes_and_Cheatsheets/AIF-C01_Exam_Essentials_Master_Checklist.md`](./09_Notes_and_Cheatsheets/AIF-C01_Exam_Essentials_Master_Checklist.md)
   - [ ] In-scope services & AI terminology glossary: [`AWS_AI_SERVICES_GLOSSARY.md`](./AWS_AI_SERVICES_GLOSSARY.md)
   - [ ] Read [`09_Notes_and_Cheatsheets/06_AIF-C01_Exam_CheatSheet.md`](./09_Notes_and_Cheatsheets/06_AIF-C01_Exam_CheatSheet.md)
   - [ ] Memorize [`09_Notes_and_Cheatsheets/Exam_Decryption_Playbook_and_Mnemonics.md`](./09_Notes_and_Cheatsheets/Exam_Decryption_Playbook_and_Mnemonics.md)
-  - [ ] Arabic RTL Study Guide: [`Ar/README.md`](./Ar/README.md)
+  - [ ] Arabic RTL Study Guide: [`Ar/README.md`](./Ar/README.md) (incl. [`07_Exam_Day_15_Min_Cram_Sheet.md`](./Ar/07_Exam_Day_15_Min_Cram_Sheet.md))
 - [ ] **Step 2 (High-Yield Focus Sets, Top 300 & Ordering/Matching):**
-  - [ ] Drill the 4-tier ranked [`11_Practice_Exams/AIF_C01_Top_300_Most_Frequent_Exam_Questions.md`](./11_Practice_Exams/AIF_C01_Top_300_Most_Frequent_Exam_Questions.md)
+  - [ ] Drill the 4-tier ranked [`11_Practice_Exams/AIF_C01_Top_300_Most_Frequent_Exam_Questions.md`](./11_Practice_Exams/AIF_C01_Top_300_Most_Frequent_Exam_Questions.md) (`--top-300`)
   - [ ] Master official non-MCQ formats: [`11_Practice_Exams/AIF_C01_Ordering_and_Matching_Drills.md`](./11_Practice_Exams/AIF_C01_Ordering_and_Matching_Drills.md)
   - [ ] Review [`11_Practice_Exams/Community_High_Yield_Focus_Set.md`](./11_Practice_Exams/Community_High_Yield_Focus_Set.md) & [`AIF_C01_TOPIC_TAXONOMY_AND_DEDUPLICATION_REPORT.md`](./AIF_C01_TOPIC_TAXONOMY_AND_DEDUPLICATION_REPORT.md)
-  - [ ] Run community questions interactively:
+  - [ ] Run Top 300 or community questions interactively:
     ```bash
-    python3 scripts/aws_revision_runner.py --cert AIF --community --mode practice -n 25 --tricks
+    python3 scripts/aws_revision_runner.py --cert AIF --top-300 --mode practice -n 25 --tricks
     ```
 - [ ] **Step 3 (Full-Length Timed Mock Exams — 65Q / 90 Minutes):**
   - [ ] Sit for Mock Exam #1: [`11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam.md`](./11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam.md)
   - [ ] Sit for Mock Exam #2 (`v1.2 Oct 2026`): [`11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam_2_v1.2.md`](./11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam_2_v1.2.md)
+  - [ ] Sit for Mock Exam #3 (`High-Consensus Trap Edition`): [`11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam_3_Trap_and_Consensus_Edition.md`](./11_Practice_Exams/AIF_C01_Full_Length_Mock_Exam_3_Trap_and_Consensus_Edition.md)
   - [ ] Execute the official timed exam simulation CLI:
     ```bash
-    python3 scripts/aws_revision_runner.py --cert AIF --mode mock
+    python3 scripts/aws_revision_runner.py --cert AIF --mode mock --tricks
     ```
 - [ ] **Step 4 (Final Readiness Benchmark):**
   - Verify overall readiness score ≥ 85% before taking the real Pearson VUE test.

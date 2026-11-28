@@ -36,6 +36,7 @@
 | **المجال الرابع** | **إرشادات الذكاء الاصطناعي المسؤول (`Guidelines for Responsible AI`)** | **14%** | [04_Domain_4_Responsible_AI.md](./04_Domain_4_Responsible_AI.md) |
 | **المجال الخامس** | **الأمن والامتثال والحوكمة (`Security, Compliance, and Governance`)** | **14%** | [05_Domain_5_Security_Compliance_and_Governance.md](./05_Domain_5_Security_Compliance_and_Governance.md) |
 | **المراجعة النهائية** | **دليل المقارنات الذهبية وحيل فك شفرة الاختبار** | مراجعة ليلة الاختبار | [06_Exam_Tricks_and_Comparison_CheatSheet.md](./06_Exam_Tricks_and_Comparison_CheatSheet.md) |
+| **مراجعة 15 دقيقة** | **ورقة المراجعة الفورية قبل دخول الاختبار** | آخر 15 دقيقة | [07_Exam_Day_15_Min_Cram_Sheet.md](./07_Exam_Day_15_Min_Cram_Sheet.md) |
 
 ---
 

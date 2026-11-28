@@ -358,6 +358,8 @@ AIF_MANIFEST = {
         "AI/Practitioner/AIF-C01/09_Notes_and_Cheatsheets/03_Amazon_Bedrock_and_RAG.md",
         "AI/Practitioner/AIF-C01/09_Notes_and_Cheatsheets/06_AIF-C01_Exam_CheatSheet.md",
         "AI/Practitioner/AIF-C01/09_Notes_and_Cheatsheets/Exam_Decryption_Playbook_and_Mnemonics.md",
+        "AI/Practitioner/AIF-C01/09_Notes_and_Cheatsheets/AIF-C01_Exam_Essentials_Master_Checklist.md",
+        "AI/Practitioner/AIF-C01/09_Notes_and_Cheatsheets/AIF_C01_Exam_Day_15_Minute_Cram_Sheet.md",
         "AI/Practitioner/AIF-C01/QUICK_REVISION_POINTS.md",
         "AI/Practitioner/AIF-C01/AWS_AI_SERVICES_GLOSSARY.md",
         "AI/Practitioner/AIF-C01/08_Tutorials/Tutorial_01_Enterprise_RAG_Knowledge_Base_Architecture.md",
@@ -382,6 +384,7 @@ AIF_AR_MANIFEST = {
         "AI/Practitioner/AIF-C01/Ar/04_Domain_4_Responsible_AI.md",
         "AI/Practitioner/AIF-C01/Ar/05_Domain_5_Security_Compliance_and_Governance.md",
         "AI/Practitioner/AIF-C01/Ar/06_Exam_Tricks_and_Comparison_CheatSheet.md",
+        "AI/Practitioner/AIF-C01/Ar/07_Exam_Day_15_Min_Cram_Sheet.md",
     ]
 }
 

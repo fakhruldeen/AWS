@@ -667,19 +667,63 @@ def main():
         key=lambda x: (x["domain"], -len(x["sources"]), x["prompt"].lower()),
     )
 
+    def recover_answer_from_explanation(exp_text: str) -> str:
+        if not exp_text:
+            return ""
+        patterns = [
+            r"(?:correct answer|selected answer|answer)\s*(?:is|:)\s*([A-F](?:\s*(?:,|and)\s*[A-F])*)",
+            r"option\s+([A-F])\s+(?:is\s+correct|correctly)",
+            r"^([A-F]):\s*correct\b",
+        ]
+        for pat in patterns:
+            m = re.search(pat, exp_text, re.IGNORECASE)
+            if m:
+                letters = re.findall(r"[A-F]", m.group(1).upper())
+                if letters:
+                    return ", ".join(dict.fromkeys(letters))
+        return ""
+
     fallback_repaired = 0
-    for idx, q in enumerate(sorted_items, start=1):
+    answers_recovered = 0
+    archived_items = []
+    playable_idx = 0
+
+    for q in sorted_items:
         dom, dom_name, topic, pt = assign_taxonomy(q)
         exp = q["explanation"]
+        ans = q["answer"].strip()
+        if not ans and exp:
+            rec_ans = recover_answer_from_explanation(exp)
+            if rec_ans:
+                ans = rec_ans
+                answers_recovered += 1
+
         if not exp or len(exp.strip()) < 15:
             exp = synthesize_fallback_explanation(q, topic, pt)
             fallback_repaired += 1
 
+        # Archive non-playable (<2 choices) or still-unanswered items instead of polluting playable CLI bank
+        if len(q["choices"]) < 2 or not ans:
+            archived_items.append({
+                "prompt": q["prompt"],
+                "choices": q["choices"],
+                "answer": ans,
+                "explanation": exp,
+                "domain": dom,
+                "domain_name": dom_name,
+                "topic": topic,
+                "point_tested": pt,
+                "sources": q["sources"],
+                "archive_reason": "image_hotspot_or_incomplete_choices" if len(q["choices"]) < 2 else "unanswered_source_item",
+            })
+            continue
+
+        playable_idx += 1
         record = {
-            "id": f"AIF-U{idx:04d}",
+            "id": f"AIF-U{playable_idx:04d}",
             "prompt": q["prompt"],
             "choices": q["choices"],
-            "answer": q["answer"],
+            "answer": ans,
             "explanation": exp,
             "domain": dom,
             "domain_name": dom_name,
@@ -694,7 +738,11 @@ def main():
         for s in q["sources"]:
             source_counts[s] += 1
 
-    print(f"Total Canonical Unique Questions: {len(canonical_list)}")
+    archive_path = VAULT_UNIQUE_DIR / "AIF_C01_Image_Hotspot_Archive.json"
+    archive_path.write_text(json.dumps(archived_items, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Total Playable Canonical Unique Questions: {len(canonical_list)}")
+    print(f"Archived Non-Playable/Unanswered Items: {len(archived_items)} -> {archive_path.name}")
+    print(f"Answers Auto-Recovered from Explanations: {answers_recovered}")
     print(f"Duplicates Merged: {dedup_merged}")
     print(f"Explanations Repaired from Raw Sources: {repaired_count}")
     print(f"Explanations Synthesized (Fallback): {fallback_repaired}")

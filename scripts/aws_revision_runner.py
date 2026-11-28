@@ -914,6 +914,7 @@ Examples:
     parser.add_argument("--count", "-n", type=int, default=None, help="Number of questions to test (default: 10 for practice/drill, 65 for mock)")
     parser.add_argument("--tricks", action="store_true", help="Enable Exam Decryption & Mnemonic Mode (highlights trigger keywords and reveals memory pegs)")
     parser.add_argument("--community", "--community-pool", "--practice-pool", dest="community", action="store_true", help="Filter and focus exclusively on authentic community discussion & consensus practice questions")
+    parser.add_argument("--top-300", "--top300", dest="top_300", action="store_true", help="Load the domain-weighted Top 300 Most Frequent Exam Questions bank (CLF or AIF)")
     parser.add_argument("--release-2026", "--nov-2026", dest="release_2026", action="store_true", help="Filter and focus exclusively on authentic November 2026 393-question exam practice suite")
     parser.add_argument("--bank-path", default=None, help="Custom path to question bank JSON file")
     parser.add_argument("--history-file", default=str(Path.home() / ".aws_revision_history.json"), help="Path to weakness tracking history file")
@@ -944,6 +945,15 @@ Examples:
         print(f"\n{Colors.YELLOW}{Colors.BOLD}🔍 Found {len(filtered)} previously missed question(s) in weakness history.{Colors.RESET}")
         run_practice_or_drill(args.cert, filtered, "practice", history_path, show_tricks=args.tricks)
         return
+
+    if args.top_300 and not args.bank_path:
+        repo_root = Path(__file__).resolve().parent.parent
+        top300_map = {
+            "AIF": repo_root / "AI/Practitioner/AIF-C01/11_Practice_Exams/AIF_C01_Top_300_Most_Frequent_Exam_Questions.json",
+            "CLF": repo_root / "Cloud/Practitioner/CLF-C02/11_Practice_Exams/CLF_C02_Top_300_Most_Frequent_Exam_Questions.json",
+        }
+        if args.cert in top300_map and top300_map[args.cert].is_file():
+            args.bank_path = str(top300_map[args.cert])
 
     # Locate and load bank
     bank_file = locate_bank(args.cert, args.bank_path, release_2026=args.release_2026, community=args.community)
