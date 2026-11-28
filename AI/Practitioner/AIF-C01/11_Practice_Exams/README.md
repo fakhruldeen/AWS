@@ -46,6 +46,7 @@ python3 scripts/aws_revision_runner.py --cert AIF --community --mode mock
   * [Mock Exam #2 (`v1.2` Oct 2026)](./AIF_C01_Full_Length_Mock_Exam_2_v1.2.md) (AgentCore, Strands, Kiro, Quick, Transform, Distillation)
   * [Mock Exam #3 (High-Consensus Trap Edition)](./AIF_C01_Full_Length_Mock_Exam_3_Trap_and_Consensus_Edition.md) (Subtle Distractors & Multi-Response Traps)
 * **High-Yield & Official Format Drills:**
+  * [High-Priority 350Q Master Practice Guide (All-in-One, `v1.2` + High Repetition, Zero Repetitive Answers)](./AIF_C01_High_Priority_350Q_Master_Practice_Guide.md)
   * [Top 300 Most Frequent Exam Questions](./AIF_C01_Top_300_Most_Frequent_Exam_Questions.md) (`python3 scripts/aws_revision_runner.py --cert AIF --top-300`)
   * [Official Ordering & Matching Drills](./AIF_C01_Ordering_and_Matching_Drills.md) (10 Ordering + 10 Matching)
 * **Time Limit:** 90 Minutes (`120 Minutes` with free `ESL +30`).
