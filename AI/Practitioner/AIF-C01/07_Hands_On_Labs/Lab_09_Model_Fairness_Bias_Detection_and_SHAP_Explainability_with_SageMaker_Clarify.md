@@ -77,9 +77,9 @@ $$
 
 - **The Legal 80% Rule:** Under US Federal EEOC guidelines, a selection rate for any group which is less than four-fifths (80%) of the rate for the group with the highest rate is evidence of adverse impact:
 
-  $$
-  0.80 \le DI \le 1.25
-  $$
+$$
+0.80 \le DI \le 1.25
+$$
 
   - If DI < 0.80: Severe disparate adverse impact against the unprivileged group.
 

@@ -106,10 +106,10 @@ Choosing how to adapt a Foundation Model involves balancing performance, customi
 | Adaptation Strategy | Relative Cost | Compute Requirement | Labeled Data Needed | Primary Purpose & Trigger |
 | :--- | :---: | :--- | :--- | :--- |
 | **Prompt Engineering** | **Very Low ($)** | Zero training compute; standard token invocation | Zero samples (or 1–5 in-context examples) | Formatting, task instruction, simple reasoning |
-| **Retrieval-Augmented Generation (RAG)** | **Moderate ($$)** | Embedding inference + vector store storage | External unstructured knowledge files (PDFs, docs) | Dynamic external knowledge, live proprietary data, citations |
-| **Instruction-Based Fine-Tuning** | **Medium ($$$)** | SageMaker / Bedrock training cluster (hours) | Hundreds to thousands of labeled prompt-response pairs | Style, domain vocabulary, formatting, task specialization |
-| **Continued Pre-training** | **High ($$$$)** | Multi-GPU / Trainium clusters (days) | Millions of tokens of unlabeled domain text | Deep technical jargon (medical, legal, financial) |
-| **Pre-training from Scratch** | **Extreme ($$$$$)** | Massive distributed clusters (months) | Trillions of tokens; massive multi-terabyte corpus | Creating brand new proprietary foundation models |
+| **Retrieval-Augmented Generation (RAG)** | **Moderate ** | Embedding inference + vector store storage | External unstructured knowledge files (PDFs, docs) | Dynamic external knowledge, live proprietary data, citations |
+| **Instruction-Based Fine-Tuning** | **Medium ** | SageMaker / Bedrock training cluster (hours) | Hundreds to thousands of labeled prompt-response pairs | Style, domain vocabulary, formatting, task specialization |
+| **Continued Pre-training** | **High ** | Multi-GPU / Trainium clusters (days) | Millions of tokens of unlabeled domain text | Deep technical jargon (medical, legal, financial) |
+| **Pre-training from Scratch** | **Extreme ** | Massive distributed clusters (months) | Trillions of tokens; massive multi-terabyte corpus | Creating brand new proprietary foundation models |
 
 ---
 

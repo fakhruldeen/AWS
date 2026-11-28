@@ -163,16 +163,16 @@ flowchart LR
 An **Embedding** is a learned, dense numerical vector representing the semantic meaning of text, audio, or images in continuous multi-dimensional space.
 * **Semantic Proximity:** Words or concepts with similar meanings cluster closely together in vector space, allowing computers to compute mathematical relationships between ideas:
 
-  $$
-  \vec{\text{King}} - \vec{\text{Man}} + \vec{\text{Woman}} \approx \vec{\text{Queen}}
-  $$
+$$
+\vec{\text{King}} - \vec{\text{Man}} + \vec{\text{Woman}} \approx \vec{\text{Queen}}
+$$
 
 ### Vector Distance / Similarity Metrics:
 1. **Cosine Similarity:** Measures the cosine of the angle between two vectors. Normalized between -1.0 and +1.0 (1.0 = identical direction). Independent of vector magnitude; the gold standard for text semantic search.
 
-   $$
-   \text{Cosine Similarity} = \frac{A \cdot B}{\|A\| \|B\|}
-   $$
+$$
+\text{Cosine Similarity} = \frac{A \cdot B}{\|A\| \|B\|}
+$$
 
 2. **Dot Product:** Measures both angle and magnitude. Extremely fast to compute when vectors are pre-normalized to unit length (‖A‖ = 1).
 3. **Euclidean Distance (L2 Distance):** Measures the straight-line geometric distance between two vector coordinates in Euclidean space. Lower distance indicates higher similarity.

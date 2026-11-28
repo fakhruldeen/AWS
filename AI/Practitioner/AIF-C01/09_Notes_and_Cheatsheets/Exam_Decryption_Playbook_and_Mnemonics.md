@@ -86,9 +86,9 @@ $$
 * **Mnemonic:** *"The more **perplexed** the model is, the **worse** it performs!"*
 * **Mathematical Rule:** Perplexity measures the model's uncertainty.
 
-  $$
-  \text{Lower Perplexity} \implies \text{Higher Fluency, Accuracy, and Confidence}
-  $$
+$$
+\text{Lower Perplexity} \implies \text{Higher Fluency, Accuracy, and Confidence}
+$$
 
 ---
 

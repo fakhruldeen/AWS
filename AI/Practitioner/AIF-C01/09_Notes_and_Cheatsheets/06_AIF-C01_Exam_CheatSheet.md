@@ -16,7 +16,7 @@
 | **Provides Citations?** | No (unless in prompt) | **Yes (Direct source links)** | No | No |
 | **Hallucination Risk** | High | **Lowest (Grounded)** | Moderate | Moderate |
 | **Typical Data Required** | $0 - 5$ prompt examples | Internal docs (PDF, HTML, TXT) | $100s - 10,000s$ labeled pairs | Millions of unlabeled tokens |
-| **Cost & Compute** | Lowest ($\$$) | Low-Moderate ($\$\$$) | Moderate-High ($\$\$\$$) | Very High ($\$\$\$\$$) |
+| **Cost & Compute** | Lowest | Low-Moderate | Moderate-High | Very High |
 
 ---
 
