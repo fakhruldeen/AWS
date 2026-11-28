@@ -147,6 +147,16 @@ flowchart TD
 
 ---
 
+### 6. Context Engineering & The AWS Agentic AI Stack (`v1.2`)
+* **Context Engineering vs. Prompt Engineering:** Prompt engineering focuses on crafting a clear instruction; **Context Engineering** systematically manages the *entire runtime context window* — system instructions, retrieved RAG passages, short/long-term agent memory, and external tool definitions/outputs — within strict token budgets.
+* **Model Context Protocol (`MCP`):** Open standard connecting AI agents and Foundation Models to external tools, APIs, and enterprise data repositories without fragile custom glue code.
+* **Production AWS Agentic & GenAI Offerings:**
+  * **Strands Agents:** Open-source, model-driven Python SDK from AWS for building single- and multi-agent apps with native `MCP` tool support.
+  * **Amazon Bedrock AgentCore:** Serverless enterprise production platform (`Runtime`, `Memory`, `Gateway` for MCP, `Identity`, `Policy`, `Observability`) for operating agents at scale.
+  * **Kiro, Amazon Quick & AWS Transform:** `Kiro` (spec-driven agentic IDE), `Amazon Quick` (unified no-code AI BI & workflow automation), and `AWS Transform` (agentic modernization of legacy `.NET`, `Java`, `VMware`, and `Mainframe` workloads).
+
+---
+
 ## 🏗️ Production Scenario: Nova Retail Media Content Engine
 
 * **Client:** *OmniCommerce Global*, a retail marketplace with 5 million product SKUs.
@@ -283,15 +293,3 @@ Which factor will drive the inference costs?
 - **Why [D] is Wrong:** Total training time relates to model creation costs, not per-request inference consumption costs in Amazon Bedrock.
 
 </details>
-
-
----
-
-## 🆕 Official Exam Guide v1.2 (October 2026) — Context Engineering & Agentic Stack
-
-* **Context Engineering (Task 2.1):** Teach students the difference between *Prompt Engineering* (crafting instructions) and **Context Engineering** (systematically curating the entire runtime context window: system rules + RAG chunks + short/long-term memory + tool outputs within token limits).
-* **Agentic AI & `MCP` (Task 2.1 & 2.3):**
-  * **Model Context Protocol (`MCP`):** Open standard connecting AI agents/models to external tools, enterprise APIs, and data sources.
-  * **Strands Agents:** Open-source, model-driven Python SDK from AWS for building single- and multi-agent apps with native `MCP` support.
-  * **Amazon Bedrock AgentCore:** Serverless enterprise runtime (`Runtime`, `Memory`, `Gateway` for MCP, `Identity`, `Policy`, `Observability`) for operating production agents at scale.
-  * **Kiro & Amazon Quick & AWS Transform:** `Kiro` (spec-driven agentic IDE), `Amazon Quick` (no-code AI BI & enterprise workflows), and `AWS Transform` (agentic modernization of legacy `.NET`/`Java`/`VMware`/`Mainframe` workloads).

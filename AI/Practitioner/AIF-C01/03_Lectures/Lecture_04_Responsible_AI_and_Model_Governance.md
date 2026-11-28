@@ -127,6 +127,13 @@ flowchart TD
 
 ---
 
+### 5. Sustainable Model Selection, Subgroup Audits & Human-Centered XAI (`v1.2`)
+* **Sustainable AI Model Selection (Task 4.1):** Minimize environmental and energy impact by choosing right-sized or distilled models (`Amazon Nova Micro`, `Model Distillation`), enabling `Prompt Caching`, avoiding unnecessary full retraining, and running on energy-efficient `AWS Trainium`/`Inferentia`.
+* **Bias & Truthfulness Monitoring:** Aggregate accuracy can hide severe disparities across demographic groups — always pair `SageMaker Clarify` with **subgroup analysis**, **label quality reviews**, and **human audits**.
+* **Human-Centered Design for Explainable AI (Task 4.2):** Present transparent AI decision rationales (confidence, limitations, source citations) alongside explicit **user-feedback mechanisms** so humans can report errors, contest decisions, or escalate to human reviewers.
+
+---
+
 ## 🏗️ Production Scenario: FinTech Automated Underwriting System
 
 * **Client:** *Horizon Lending*, issuing \$2 billion annually in personal loans.
@@ -258,12 +265,3 @@ Which technique will solve the problem?
 - **Option D is INCORRECT:** Watermark detection identifies synthetic provenance markers or copyright stamps on media, having zero impact on training dataset diversity or demographic fairness.
 
 </details>
-
-
----
-
-## 🆕 Official Exam Guide v1.2 (October 2026) — Sustainability & Human-Centered Explainability
-
-* **Sustainable Model Selection (Task 4.1):** Highlight choosing right-sized or distilled models (`Amazon Nova Micro`, `Model Distillation`), enabling `Prompt Caching`, and leveraging `AWS Trainium`/`Inferentia` to minimize energy usage and carbon footprint.
-* **Bias & Truthfulness Monitoring:** Pair automated tools (`SageMaker Clarify`) with **subgroup analysis**, **label quality reviews**, and **human audits** to uncover hidden disparities masked by overall accuracy.
-* **Human-Centered Design for Explainable AI (Task 4.2):** Emphasize clear AI decision transparency (communicating rationale, confidence, and source citations) paired with explicit **user-feedback mechanisms** so humans can contest or escalate AI decisions.

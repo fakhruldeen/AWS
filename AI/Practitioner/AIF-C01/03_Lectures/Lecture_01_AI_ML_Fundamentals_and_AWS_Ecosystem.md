@@ -95,10 +95,23 @@ CLASS                ├──────────────────�
 
 ---
 
-### 5. Amazon SageMaker Suite for Predictive AI
+### 5. Amazon SageMaker Suite & Expanded 2026 AI/ML Pipeline Tools
 * **Amazon SageMaker Canvas:** Visual, point-and-click no-code interface allowing business analysts and marketers to build accurate predictive models without writing Python code.
 * **Amazon SageMaker Data Wrangler:** Visual data cleaning tool that automatically generates 40+ feature transformations (median imputation, one-hot encoding, scaling).
 * **Amazon SageMaker Feature Store:** Centralized repository to store, share, and manage curated features for training and real-time inference.
+* **Kiro (Spec-Driven Agentic IDE — `v1.2`):** AWS's agentic AI IDE bridging natural-language requirements → structured design specifications → task execution → verified code across the AI/ML engineering lifecycle.
+* **Amazon Quick (`v1.2`):** Unified AI-powered business intelligence, natural-language analytics, and enterprise workflow automation platform for business teams.
+
+---
+
+### 6. Neural Network Families & When NOT to Use AI/ML
+* **Neural Network Specialization Map:**
+  * **CNN (Convolutional Neural Network):** Grid/spatial data — image classification, medical scans, computer vision.
+  * **RNN / LSTM:** Sequential ordered data — time-series forecasting, speech (largely superseded in NLP by Transformers).
+  * **GAN (Generative Adversarial Network):** Competing Generator vs. Discriminator networks for realistic synthetic generation.
+  * **VAE (Variational Autoencoder):** Probabilistic latent-space encoder-decoder generating smooth variations.
+  * **Transformer & Diffusion:** Self-attention parallel sequence modeling (`LLMs`) and iterative Gaussian denoising (image/video generation).
+* **When NOT to Use AI/ML (Exam Trap — Task 1.2):** If a business problem requires a **100% deterministic, exact rule-based outcome** (e.g., statutory tax withholding brackets or fixed accounting formulas), or lacks sufficient clean data/ROI, use standard **rule-based software** or **RPA** — never probabilistic ML.
 
 ---
 
@@ -205,12 +218,3 @@ Which SageMaker inference option meets these requirements?
 ## 🚀 Post-Lecture Student Transition
 * Direct students to review [01_Domain_1_Fundamentals_of_AI_and_ML.md](../06_Explanations/01_Domain_1_Fundamentals_of_AI_and_ML.md).
 * Transition to hands-on practice: [Lab 06: No-Code ML with SageMaker Canvas](../07_Hands_On_Labs/Lab_06_No_Code_Predictive_ML_with_Amazon_SageMaker_Canvas.md) and [Lab 07: Data Prep with Data Wrangler](../07_Hands_On_Labs/Lab_07_Data_Preparation_and_Feature_Engineering_with_SageMaker_Data_Wrangler.md).
-
-
----
-
-## 🆕 Official Exam Guide v1.2 (October 2026) — Instructor Update Notes
-
-* **Expanded AI/ML Pipeline Tools (Task 1.3):** Highlight **`Kiro`** (AWS's spec-driven agentic AI IDE bridging requirements → design specs → verified code) and **`Amazon Quick`** (unified AI-powered BI, natural-language analytics, and enterprise workflow automation) alongside `Amazon Bedrock` and `Amazon SageMaker AI`.
-* **Neural Network Families Quick Distinction:** Remind students of `CNN` (computer vision/images), `RNN/LSTM` (sequential/time-series), `GAN` (generator vs. discriminator synthetic generation), `VAE` (probabilistic latent-space generation), `Transformer` (self-attention for LLMs), and `Diffusion` (iterative denoising for images/video).
-* **When NOT to Use AI/ML (Task 1.2):** Emphasize that deterministic rules requiring 100% exact outputs (e.g., statutory tax formulas) should use standard rule-based code or `RPA` rather than probabilistic ML models.

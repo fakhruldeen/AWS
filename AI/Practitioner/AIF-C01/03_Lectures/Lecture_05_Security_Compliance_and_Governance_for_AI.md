@@ -101,6 +101,14 @@ By the end of this lecture, students will be able to:
 
 ---
 
+### 5. Securing Autonomous Agents (`AgentCore`), Grounding & Data Residency (`v1.2`)
+* **Amazon Bedrock AgentCore Identity (Task 5.1):** Manages scoped OAuth/IAM delegation so AI agents only access downstream enterprise APIs and data authorized for the calling user.
+* **Policy in AgentCore (Task 5.1):** Enforces deterministic allow/forbid policies on every agent tool invocation *before* external actions execute — neutralizing unauthorized actions even under prompt-injection attempts.
+* **Hallucination Detection & Grounding:** Layer `RAG` grounding, `Bedrock Guardrails` contextual grounding checks, confidence scoring, and output validation with documented source citations (`Data Lineage` via `AWS Glue Data Catalog` + `SageMaker Model Cards`).
+* **Data Governance & Residency (Task 5.2):** Enforce regulatory **data residency** via `AWS Region` selection, paired with `AWS Config`, `Amazon Inspector` (CVE scanning for EC2/ECR/Lambda), `AWS Artifact`, `AWS Trusted Advisor`, and `S3 Lifecycle`/`Glacier` retention policies.
+
+---
+
 ## 🏗️ Production Scenario: MedSecure Healthcare Diagnostic Assistant
 
 * **Client:** *CareFirst Health*, operating 40 regional hospitals.
@@ -238,14 +246,3 @@ Which AWS service can the company use to meet this requirement?
 - **Option D is INCORRECT:** AWS Data Exchange allows organizations to discover, license, and ingest third-party commercial datasets, not audit compliance packages.
 
 </details>
-
-
----
-
-## 🆕 Official Exam Guide v1.2 (October 2026) — AgentCore Security & Grounding Controls
-
-* **Securing Production AI Agents (Task 5.1):**
-  * **`Amazon Bedrock AgentCore Identity`:** Manages secure OAuth/IAM delegation and scoped least-privilege credentials so agents act strictly within authorized user permissions.
-  * **`Policy in AgentCore`:** Enforces deterministic allow/forbid policies on every agent tool invocation *before* the external action executes.
-* **Hallucination Detection & Grounding (Task 5.1):** Combine `RAG` grounding, `Bedrock Guardrails` contextual grounding checks, confidence scoring, and output validation with source citations (`Data Lineage` + `SageMaker Model Cards`).
-* **Data Governance & Residency (Task 5.2):** Selecting the appropriate `AWS Region` enforces regulatory **data residency**; pair with `S3 Lifecycle`/`Glacier` retention policies, `AWS Config`, `Amazon Inspector`, `AWS CloudTrail`, and `AWS Artifact`.
