@@ -234,7 +234,17 @@ def main():
         d = q.get("domain")
         if d not in by_domain:
             continue
-        if len(q.get("choices", [])) < 4 or not q.get("answer") or len(q.get("explanation", "")) < 30:
+        choices = q.get("choices", [])
+        ans_str = str(q.get("answer", "")).strip()
+        exp_str = str(q.get("explanation", "")).strip()
+        if len(choices) < 4 or not ans_str or len(exp_str) < 30:
+            continue
+        # Require standard letter-based MCQ/Multi-Response answers present in choices
+        if not re.fullmatch(r"[A-G](?:[\s,/&-]+[A-G])*", ans_str.upper()):
+            continue
+        choice_letters = {m.group(1).upper() for c in choices if (m := re.match(r"^([A-G])\)", str(c).strip()))}
+        ans_letters = re.findall(r"[A-G]", ans_str.upper())
+        if not ans_letters or any(L not in choice_letters for L in ans_letters):
             continue
         if q.get("corroboration_count", 1) == 1 and norm(q["prompt"]) in private_book_stems:
             continue

@@ -3,7 +3,7 @@
 > **Domain:** Domain 5: Security, Compliance, and Governance for AI Solutions (14% Exam Weight)  
 > **Exam Alignment:** Official AWS Certified AI Practitioner (`AIF-C01`) v1.2 (October 2026)  
 > **Question Count:** 70 Curated, Non-Repetitive Scenario Questions  
-> **Coverage Highlights:** 8 v1.2-Aligned Questions | 54 High-Frequency Corroborated Questions  
+> **Coverage Highlights:** 8 v1.2-Aligned Questions | 53 High-Frequency Corroborated Questions  
 > **Format:** Multiple Choice & Multiple Response with Collapsible Answers & Rationales Below Each Question
 
 ---
@@ -12,15 +12,15 @@
 
 | Topic | Questions |
 |:---|---:|
-| 5.1 Securing AI Systems, Data Protection & Grounding | 38 |
-| 5.2 AI Governance, Compliance & Scoping Frameworks | 32 |
+| 5.1 Securing AI Systems, Data Protection & Grounding | 37 |
+| 5.2 AI Governance, Compliance & Scoping Frameworks | 33 |
 
 ---
 
 ### Question 1
 `5.1 Securing AI Systems, Data Protection & Grounding` `High Frequency`
 
-A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers.Which solution will meet these requirements?
+A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers. Which solution will meet these requirements?
 
 - [ ] A) Create an Amazon Bedrock custom service role for each team that has access to only the team ' s customer data.
 - [ ] B) Create a custom service role that has Amazon S3 access. Ask teams to specify the customer name on each Amazon Bedrock request.
@@ -60,7 +60,7 @@ A company wants to create a chatbot by using a foundation model (FM) on Amazon B
 ### Question 3
 `5.2 AI Governance, Compliance & Scoping Frameworks` `High Frequency`
 
-A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information.Which action will reduce these risks?
+A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information. Which action will reduce these risks?
 
 - [ ] A) Create a prompt template that teaches the LLM to detect attack patterns.
 - [ ] B) Increase the temperature parameter on invocation requests to the LLM.
@@ -80,7 +80,7 @@ A company wants to use a large language model (LLM) to develop a conversational 
 ### Question 4
 `5.2 AI Governance, Compliance & Scoping Frameworks` `High Frequency`
 
-An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available.Which AWS service meets this requirement?
+An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available. Which AWS service meets this requirement?
 
 - [ ] A) AWS Audit Manager
 - [ ] B) AWS Artifact
@@ -100,7 +100,7 @@ An AI company periodically evaluates its systems and processes with the help of 
 ### Question 5
 `5.1 Securing AI Systems, Data Protection & Grounding` `v1.2 Focus` `High Frequency`
 
-A company uses foundation models (FMs) to automate daily tasks. An AI practitioner is creating system instructions that include context relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock.Which Amazon Bedrock solution will meet these requirements?
+A company uses foundation models (FMs) to automate daily tasks. An AI practitioner is creating system instructions that include context relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock. Which Amazon Bedrock solution will meet these requirements?
 
 - [ ] A) Knowledge Bases
 - [ ] B) Guardrails
@@ -141,7 +141,7 @@ An enterprise deploys autonomous AI agents in production using Amazon Bedrock Ag
 ### Question 7
 `5.1 Securing AI Systems, Data Protection & Grounding` `High Frequency`
 
-A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks.Which solution will meet this requirement?
+A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks. Which solution will meet this requirement?
 
 - [ ] A) Use Amazon Inspector to monitor SageMaker Studio.
 - [ ] B) Use Amazon Macie to monitor SageMaker Studio.
@@ -181,7 +181,7 @@ A company’s AI assistant uses prompts to answer customer questions. A user sub
 ### Question 9
 `5.1 Securing AI Systems, Data Protection & Grounding` `v1.2 Focus`
 
-A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries.Which Amazon Bedrock Guardrails filter should the team configure?
+A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries. Which Amazon Bedrock Guardrails filter should the team configure?
 
 - [ ] A) Word filters
 - [ ] B) Sensitive information filters
@@ -282,7 +282,7 @@ A company is using the Generative AI Security Scoping Matrix to assess security 
 ### Question 14
 `5.1 Securing AI Systems, Data Protection & Grounding` `High Frequency`
 
-A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found.Which solution fully automates the sensitive information detection process with the LEAST development effort?
+A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found. Which solution fully automates the sensitive information detection process with the LEAST development effort?
 
 - [ ] A) Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3.
 - [ ] B) Use Amazon SageMaker endpoints to deploy a large language model (LLM) to redact sensitive data.
@@ -302,7 +302,7 @@ A company wants to upload customer service email messages to Amazon S3 to develo
 ### Question 15
 `5.1 Securing AI Systems, Data Protection & Grounding` `High Frequency`
 
-A financial company has offices in different countries worldwide. The company requires that all API calls between generative AI applications and foundation models (FMs) must not travel across the public internet.Which AWS service should the company use?
+A financial company has offices in different countries worldwide. The company requires that all API calls between generative AI applications and foundation models (FMs) must not travel across the public internet. Which AWS service should the company use?
 
 - [ ] A) AWS PrivateLink
 - [ ] B) Amazon Q
@@ -322,7 +322,7 @@ A financial company has offices in different countries worldwide. The company re
 ### Question 16
 `5.2 AI Governance, Compliance & Scoping Frameworks` `High Frequency`
 
-A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur.Which solution meets these requirements?
+A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur. Which solution meets these requirements?
 
 - [ ] A) Use Amazon Macie to scan the model ' s output for sensitive data and set up alerts for potential violations.
 - [ ] B) Configure AWS CloudTrail to monitor the model ' s responses and create alerts for any detected personal information.
@@ -423,7 +423,7 @@ Which option describes embeddings in the context of AI?
 ### Question 21
 `5.2 AI Governance, Compliance & Scoping Frameworks` `High Frequency`
 
-A company needs to log all requests made to its Amazon Bedrock API. The company must retain the logs securely for 5 years at the lowest possible cost.Which combination of AWS service and storage class meets these requirements? (Select TWO.)
+A company needs to log all requests made to its Amazon Bedrock API. The company must retain the logs securely for 5 years at the lowest possible cost. Which combination of AWS service and storage class meets these requirements? (Select TWO.)
 
 - [ ] A) AWS CloudTrail
 - [ ] B) Amazon CloudWatch
@@ -456,7 +456,7 @@ A hospital is developing an AI system to assist doctors in diagnosing diseases b
 
 - **Correct Answer:** `A`
 - **Topic:** 5.2 AI Governance, Compliance & Scoping Frameworks
-- **Explanation:** A: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | B: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | C: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | D: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location.
+- **Explanation:** Data residency (A) is the data governance strategy that ensures sensitive or regulated data (such as patient records) is stored and processed only within specific geographic or national boundaries. Data quality (B) ensures accuracy/completeness, data discoverability (C) makes datasets searchable, and data enrichment (D) enhances data with additional context.
 </details>
 
 ---
@@ -645,7 +645,7 @@ An AI practitioner is developing a prompt for large language models (LLMs) in Am
 ### Question 32
 `5.1 Securing AI Systems, Data Protection & Grounding` `High Frequency`
 
-A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data.Which AWS service should the company use to discover sensitive data in the dataset?
+A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data. Which AWS service should the company use to discover sensitive data in the dataset?
 
 - [ ] A) Amazon Kendra
 - [ ] B) Amazon Macie
@@ -785,7 +785,7 @@ Which ML technique ensures data compliance and privacy when training AI models o
 ### Question 39
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
-A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics.Which solution will meet these requirements?
+A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics. Which solution will meet these requirements?
 
 - [ ] A) Build an application to collect data from the internet. Deploy the application on Amazon EC2 instances.
 - [ ] B) Use AWS Lambda functions to build an application. Store data that contains topic-specific information in an Amazon S3 bucket.
@@ -805,7 +805,7 @@ A company is building an educational application to teach various topics. The co
 ### Question 40
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
-A company is developing a customer service agent by using Amazon Bedrock. The company wants to ensure that the agent does not disclose personally identifiable information (PII) during conversations with users.Which Amazon Bedrock feature meets these requirements?
+A company is developing a customer service agent by using Amazon Bedrock. The company wants to ensure that the agent does not disclose personally identifiable information (PII) during conversations with users. Which Amazon Bedrock feature meets these requirements?
 
 - [ ] A) Amazon Bedrock Guardrails
 - [ ] B) Amazon Bedrock Flows
@@ -825,7 +825,7 @@ A company is developing a customer service agent by using Amazon Bedrock. The co
 ### Question 41
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
-A company needs to scan its Amazon EC2-based ML infrastructure for security vulnerabilities before deploying generative AI (GenAI) models.Which AWS service provides automated vulnerability assessment?
+A company needs to scan its Amazon EC2-based ML infrastructure for security vulnerabilities before deploying generative AI (GenAI) models. Which AWS service provides automated vulnerability assessment?
 
 - [ ] A) AWS CloudFormation
 - [ ] B) Amazon Comprehend
@@ -845,7 +845,7 @@ A company needs to scan its Amazon EC2-based ML infrastructure for security vuln
 ### Question 42
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
-A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response.Which type of prompt attack has occurred?
+A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response. Which type of prompt attack has occurred?
 
 - [ ] A) Jailbreak
 - [ ] B) Prompt leakage
@@ -865,26 +865,6 @@ A company used Amazon Bedrock to build an AI assistant. The AI assistant receive
 ### Question 43
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
-Match each AWS security and governance service to the role it plays when securing an AI or machine learning workload. Pair each service on the left with the correct description of its purpose on the right.
-
-- [ ] A) AWS IAM
-- [ ] B) AWS KMS
-- [ ] C) Amazon Macie
-- [ ] D) AWS CloudTrail
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `{"A": "3", "B": "4", "C": "1", "D": "2"}`
-- **Topic:** 5.1 Securing AI Systems, Data Protection & Grounding
-- **Explanation:** AWS IAM enforces least-privilege access control by governing which identities may perform which actions on which resources, AWS KMS creates and manages the encryption keys that protect data at rest, Amazon Macie uses machine learning to discover and classify sensitive data such as PII in Amazon S3, and AWS CloudTrail records account API activity to provide an audit trail of who did what and when. Each service maps to a distinct governance function: identity and access, key management, sensitive-data discovery, and API auditing. A common error is to confuse CloudTrail with Macie or KMS, but CloudTrail logs API calls rather than scanning data content or managing keys, while Macie inspects the data itself in S3 and KMS handles only the cryptographic keys, so each pairing is unique and unambiguous.
-</details>
-
----
-
-### Question 44
-`5.1 Securing AI Systems, Data Protection & Grounding`
-
 A data science team runs dozens of training jobs with different configurations each week. It needs to compare results and reproduce any previous run. Which MLOps practice meets this requirement?
 
 - [ ] A) Model deployment
@@ -902,7 +882,7 @@ A data science team runs dozens of training jobs with different configurations e
 
 ---
 
-### Question 45
+### Question 44
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company needs a highly scalable AWS service to monitor the performance of its production ML systems. Which AWS service meets this requirement?
@@ -922,7 +902,7 @@ A company needs a highly scalable AWS service to monitor the performance of its 
 
 ---
 
-### Question 46
+### Question 45
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is training a foundation model (FM). The company wants the FM training data to be well managed, secure, and compliant throughout the data lifecycle. The data must follow governance practices. Which option is an AWS data governance strategy for managing data across the data lifecycle?
@@ -942,7 +922,7 @@ A company is training a foundation model (FM). The company wants the FM training
 
 ---
 
-### Question 47
+### Question 46
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A bank is building an AI application on Amazon Bedrock. The application sits in a VPC that, to satisfy regulators, must be cut off from all internet traffic. Which AWS service or feature meets these requirements?
@@ -962,7 +942,7 @@ A bank is building an AI application on Amazon Bedrock. The application sits in 
 
 ---
 
-### Question 48
+### Question 47
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A security company invokes foundation models (FMs) on Amazon Bedrock and wants to limit use to approved users only. Before tightening its IAM roles and policies later, it first needs to spot any attempts to reach the models without authorization. Which AWS service should it use?
@@ -982,7 +962,7 @@ A security company invokes foundation models (FMs) on Amazon Bedrock and wants t
 
 ---
 
-### Question 49
+### Question 48
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 An AI practitioner fine-tuned a custom model on Amazon Bedrock using a dataset that contained confidential records. The practitioner must guarantee that the model's inference responses are never based on that confidential data. What should the practitioner do?
@@ -1002,7 +982,7 @@ An AI practitioner fine-tuned a custom model on Amazon Bedrock using a dataset t
 
 ---
 
-### Question 50
+### Question 49
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A global bank created an ML application that analyzes market data to surface trends. Throughout development, the bank wants ongoing checks that its policies and industry regulations are being followed. Which two AWS services help the bank assess compliance?
@@ -1023,7 +1003,7 @@ A global bank created an ML application that analyzes market data to surface tre
 
 ---
 
-### Question 51
+### Question 50
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 An AI practitioner relies on an Amazon Bedrock base model to summarize support chats and wants to keep a record of what goes into and comes out of the model for monitoring. Which approach should the practitioner take?
@@ -1043,7 +1023,7 @@ An AI practitioner relies on an Amazon Bedrock base model to summarize support c
 
 ---
 
-### Question 52
+### Question 51
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company building AI systems on AWS wants to record every access to its training datasets for auditing purposes. Which AWS service provides this logging capability?
@@ -1063,7 +1043,7 @@ A company building AI systems on AWS wants to record every access to its trainin
 
 ---
 
-### Question 53
+### Question 52
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 An insurer's support chatbot on Amazon Bedrock needs several turns to resolve a claim. How can the large language model (LLM) use content from the customer's earlier messages?
@@ -1083,7 +1063,7 @@ An insurer's support chatbot on Amazon Bedrock needs several turns to resolve a 
 
 ---
 
-### Question 54
+### Question 53
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A global logistics company is using generative AI (GenAI) models on Amazon Bedrock to automate paperwork and shipment documentation. The company wants to set up a clear AI governance process to make sure the models are used responsibly and meet company policies. Which solutions will meet these requirements? (Choose two.)
@@ -1104,7 +1084,7 @@ A global logistics company is using generative AI (GenAI) models on Amazon Bedro
 
 ---
 
-### Question 55
+### Question 54
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A call-center team manually gives customers location-based product tips and wants foundation models (FMs) to automate it. Which AWS service meets this need?
@@ -1124,7 +1104,7 @@ A call-center team manually gives customers location-based product tips and want
 
 ---
 
-### Question 56
+### Question 55
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company wants to control which publicly available foundation models (FMs) its employees can access. Which solution fits?
@@ -1144,7 +1124,7 @@ A company wants to control which publicly available foundation models (FMs) its 
 
 ---
 
-### Question 57
+### Question 56
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A company runs an application on servers in an Amazon VPC. The company’s application uses Amazon Bedrock APIs for AI features. The company does not want API calls to travel across the public internet. Which solution will meet this requirement?
@@ -1164,7 +1144,7 @@ A company runs an application on servers in an Amazon VPC. The company’s appli
 
 ---
 
-### Question 58
+### Question 57
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 26. A company wants to fine-tune an ML model that is hosted on Amazon Bedrock. The company wants to use its own sensitive data that is stored in private databases in a VPC. The data needs to stay within the company's private network. Which solution will meet these requirements?
@@ -1184,7 +1164,7 @@ A company runs an application on servers in an Amazon VPC. The company’s appli
 
 ---
 
-### Question 59
+### Question 58
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 8. Which option is a use case for generative AI models?
@@ -1204,7 +1184,7 @@ A company runs an application on servers in an Amazon VPC. The company’s appli
 
 ---
 
-### Question 60
+### Question 59
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A company is designing a data lifecycle governance workflow for the training datasets used by its generative AI project. Arrange the following steps in the correct order, from first to last.
@@ -1225,7 +1205,7 @@ A company is designing a data lifecycle governance workflow for the training dat
 
 ---
 
-### Question 61
+### Question 60
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is designing a secure AI data pipeline. Which approach best addresses ensuring only authorized users can access sensitive training data while maintaining compliance standards?
@@ -1245,7 +1225,7 @@ A company is designing a secure AI data pipeline. Which approach best addresses 
 
 ---
 
-### Question 62
+### Question 61
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A company is developing an AI solution on AWS and needs to ensure that data is encrypted during transmission between services. What is true about AWS default behavior for data encryption in transit?
@@ -1265,7 +1245,7 @@ A company is developing an AI solution on AWS and needs to ensure that data is e
 
 ---
 
-### Question 63
+### Question 62
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is preparing an AI application for deployment and must demonstrate compliance with international security and operational standards for customer trust. Which of the following frameworks best helps meet this objective?
@@ -1285,7 +1265,7 @@ A company is preparing an AI application for deployment and must demonstrate com
 
 ---
 
-### Question 64
+### Question 63
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is preparing for a regulatory audit that requires proving that encryption in transit is properly configured across AWS services. Which AWS service can help the company automatically gather and organize evidence to demonstrate encryption compliance?
@@ -1305,7 +1285,7 @@ A company is preparing for a regulatory audit that requires proving that encrypt
 
 ---
 
-### Question 65
+### Question 64
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is preparing to launch a new AI model. They need to document the model’s intended use, training data sources, ethical considerations, and performance evaluations for audit and compliance purposes. Which AWS tool best supports this requirement?
@@ -1325,7 +1305,7 @@ A company is preparing to launch a new AI model. They need to document the model
 
 ---
 
-### Question 66
+### Question 65
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company is setting up data governance for its AI models. Which strategy specifically ensures that data is stored only in authorized geographic regions for legal and compliance reasons?
@@ -1345,7 +1325,7 @@ A company is setting up data governance for its AI models. Which strategy specif
 
 ---
 
-### Question 67
+### Question 66
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company must store financial data in compliance with strict governance protocols. The data must be accessible within hours if needed for audits, but retrieval frequency is very low. Which Amazon S3 storage class provides the best balance between cost-effectiveness and governance
@@ -1365,7 +1345,7 @@ A company must store financial data in compliance with strict governance protoco
 
 ---
 
-### Question 68
+### Question 67
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A company needs to track the origin, transformation, and usage history of datasets used to train a foundation model to ensure responsible AI practices. Which AWS tool is most appropriate to document and maintain this data lineage?
@@ -1385,7 +1365,7 @@ A company needs to track the origin, transformation, and usage history of datase
 
 ---
 
-### Question 69
+### Question 68
 `5.1 Securing AI Systems, Data Protection & Grounding`
 
 A company plans to store customer data for an AI system on AWS infrastructure. They want to minimize setup work but ensure data is encrypted while moving between services. Which statement correctly describes how AWS addresses this requirement by default?
@@ -1405,7 +1385,7 @@ A company plans to store customer data for an AI system on AWS infrastructure. T
 
 ---
 
-### Question 70
+### Question 69
 `5.2 AI Governance, Compliance & Scoping Frameworks`
 
 A company using AWS services is concerned about whether their AI application's data is encrypted in transit. Which AWS service best helps verify and govern encryption settings across resources?
@@ -1421,6 +1401,26 @@ A company using AWS services is concerned about whether their AI application's d
 - **Correct Answer:** `A`
 - **Topic:** 5.2 AI Governance, Compliance & Scoping Frameworks
 - **Explanation:** **Why "AWS Config"?** AWS Config allows you to **continuously monitor** and **evaluate** AWS resource configurations, including whether encryption in transit is properly enabled. It automatically checks compliance against defined rules, such as enforcing TLS for communications. ### Incorrect Options: - **AWS Artifact** Provides access to AWS compliance reports (e.g., SOC 2, ISO) but does not actively monitor encryption settings on customer resources. - **AWS Audit Manager** Helps automate audit evidence collection for compliance programs, but it doesn’t directly monitor encryption settings resource-by-resource. - **AWS CloudTrail** Logs API activity for governance and security monitoring, but it doesn’t evaluate whether encryption settings are properly configured. ✅ **Watch out:** Both Audit Manager and Artifact "sound" compliance-related, but **only Config** actively checks if encryption in transit is enforced on your resources!
+</details>
+
+---
+
+### Question 70
+`5.2 AI Governance, Compliance & Scoping Frameworks`
+
+A company using AWS wants to ensure that their AI workloads are secure against vulnerabilities, including weak encryption settings in transit. Which AWS service should they use to automatically scan for these security issues?
+
+- [ ] A) AWS Inspector
+- [ ] B) AWS Config
+- [ ] C) AWS Audit Manager
+- [ ] D) AWS Artifact
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Topic:** 5.2 AI Governance, Compliance & Scoping Frameworks
+- **Explanation:** **Why "AWS Inspector"?** Amazon Inspector automatically scans AWS workloads (such as EC2 instances, Lambda functions, and container images) for known vulnerabilities, including configuration issues like **missing encryption in transit**. It provides continuous, automated security assessments, flagging weaknesses without manual checks. ### Incorrect Options: - **AWS Config** Monitors configuration compliance, such as whether encryption settings exist — but it doesn't scan workloads for vulnerabilities like Inspector does. - **AWS Audit Manager** Helps you automate gathering compliance evidence, but it doesn’t actually perform active vulnerability scanning. - **AWS Artifact** Offers access to AWS's compliance reports (like ISO certifications), but it does not inspect your resources or encryption practices directly. ✅ **Key exam tip:** AWS Config and Audit Manager **sound like governance tools**, but only **Inspector** actively **tests your systems** for **security vulnerabilities**, including encryption gaps!
 </details>
 
 ---

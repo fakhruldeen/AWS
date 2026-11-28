@@ -3,7 +3,7 @@
 > **Domain:** Domain 3: Applications of Foundation Models (28% Exam Weight)  
 > **Exam Alignment:** Official AWS Certified AI Practitioner (`AIF-C01`) v1.2 (October 2026)  
 > **Question Count:** 140 Curated, Non-Repetitive Scenario Questions  
-> **Coverage Highlights:** 84 v1.2-Aligned Questions | 96 High-Frequency Corroborated Questions  
+> **Coverage Highlights:** 82 v1.2-Aligned Questions | 97 High-Frequency Corroborated Questions  
 > **Format:** Multiple Choice & Multiple Response with Collapsible Answers & Rationales Below Each Question
 
 ---
@@ -12,9 +12,9 @@
 
 | Topic | Questions |
 |:---|---:|
-| 3.1 FM Design Considerations, RAG, Vector DBs & Agents | 79 |
-| 3.4 FM & AI Application Performance Evaluation | 27 |
-| 3.2 Prompt Engineering Techniques, Risks & Prompt Management | 18 |
+| 3.1 FM Design Considerations, RAG, Vector DBs & Agents | 80 |
+| 3.4 FM & AI Application Performance Evaluation | 25 |
+| 3.2 Prompt Engineering Techniques, Risks & Prompt Management | 19 |
 | 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | 16 |
 
 ---
@@ -22,7 +22,7 @@
 ### Question 1
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus` `High Frequency`
 
-A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations.Which solution will meet these requirements?
+A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations. Which solution will meet these requirements?
 
 - [ ] A) Human-in-the-loop validation by using Amazon SageMaker Ground Truth Plus
 - [ ] B) Data augmentation by using an Amazon Bedrock knowledge base
@@ -42,7 +42,7 @@ A company is building a solution to generate images for protective eyewear. The 
 ### Question 2
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-A company is using a pre-trained large language model (LLM) to build a chatbot for product recommendations. The company needs the LLM outputs to be short and written in a specific language.Which solution will align the LLM response quality with the company ' s expectations?
+A company is using a pre-trained large language model (LLM) to build a chatbot for product recommendations. The company needs the LLM outputs to be short and written in a specific language. Which solution will align the LLM response quality with the company ' s expectations?
 
 - [ ] A) Adjust the prompt.
 - [ ] B) Choose an LLM of a different size.
@@ -62,7 +62,7 @@ A company is using a pre-trained large language model (LLM) to build a chatbot f
 ### Question 3
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus` `High Frequency`
 
-A company has developed a generative text summarization application by using Amazon Bedrock. The company will use Amazon Bedrock automatic model evaluation capabilities.Which metric should the company use to evaluate the accuracy of the model?
+A company has developed a generative text summarization application by using Amazon Bedrock. The company will use Amazon Bedrock automatic model evaluation capabilities. Which metric should the company use to evaluate the accuracy of the model?
 
 - [ ] A) Area Under the ROC Curve (AUC) score
 - [ ] B) F1 score
@@ -82,7 +82,7 @@ A company has developed a generative text summarization application by using Ama
 ### Question 4
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
-A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company wants to classify the sentiment of text passages as positive or negative.Which prompt engineering strategy meets these requirements?
+A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company wants to classify the sentiment of text passages as positive or negative. Which prompt engineering strategy meets these requirements?
 
 - [ ] A) Provide examples of text passages with corresponding positive or negative labels in the prompt followed by the new text passage to be classified.
 - [ ] B) Provide a detailed explanation of sentiment analysis and how LLMs work in the prompt.
@@ -102,7 +102,7 @@ A company wants to use a large language model (LLM) on Amazon Bedrock for sentim
 ### Question 5
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
-A company has petabytes of unlabeled customer data to use for an advertisement campaign. The company wants to classify its customers into tiers to advertise and promote the company ' s products.Which methodology should the company use to meet these requirements?
+A company has petabytes of unlabeled customer data to use for an advertisement campaign. The company wants to classify its customers into tiers to advertise and promote the company ' s products. Which methodology should the company use to meet these requirements?
 
 - [ ] A) Supervised learning
 - [ ] B) Unsupervised learning
@@ -142,7 +142,7 @@ A company is implementing intelligent agents to provide conversational search ex
 ### Question 7
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-An AI practitioner has built a deep learning model to classify the types of materials in images. The AI practitioner now wants to measure the model performance.Which metric will help the AI practitioner evaluate the performance of the model?
+An AI practitioner has built a deep learning model to classify the types of materials in images. The AI practitioner now wants to measure the model performance. Which metric will help the AI practitioner evaluate the performance of the model?
 
 - [ ] A) Confusion matrix
 - [ ] B) Correlation matrix
@@ -322,7 +322,7 @@ A company is deploying AI agents on Amazon Bedrock that need to access multiple 
 ### Question 16
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
-A company is using few-shot prompting on a base model that is hosted on Amazon Bedrock. The model currently uses 10 examples in the prompt. The model is invoked once daily and is performing well. The company wants to lower the monthly cost.Which solution will meet these requirements?
+A company is using few-shot prompting on a base model that is hosted on Amazon Bedrock. The model currently uses 10 examples in the prompt. The model is invoked once daily and is performing well. The company wants to lower the monthly cost. Which solution will meet these requirements?
 
 - [ ] A) Customize the model by using fine-tuning.
 - [ ] B) Decrease the number of tokens in the prompt.
@@ -422,7 +422,7 @@ A company is building an AI application to summarize books of varying lengths. D
 ### Question 21
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
-A company needs to perform several ML tasks. The company wants to select the appropriate metric for each task.Select the correct metric from the following list for each task. Select each metric one time or not at all. (Select THREE.)
+A company needs to perform several ML tasks. The company wants to select the appropriate metric for each task. Select the correct metric from the following list for each task. Select each metric one time or not at all. (Select THREE.)
 
 - [ ] A) BERTScore
 - [ ] B) Bilingual Evaluation Understudy (BLEU)
@@ -442,7 +442,7 @@ A company needs to perform several ML tasks. The company wants to select the app
 ### Question 22
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
-An AI practitioner wants to generate a speech-to-speech agent that can receive audio input and respond with audio output in real time.Which model type will meet these requirements?
+An AI practitioner wants to generate a speech-to-speech agent that can receive audio input and respond with audio output in real time. Which model type will meet these requirements?
 
 - [ ] A) Decoder-only
 - [ ] B) Encoder-only
@@ -460,46 +460,6 @@ An AI practitioner wants to generate a speech-to-speech agent that can receive a
 ---
 
 ### Question 23
-`3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
-
-Match each foundation model evaluation metric to what it primarily measures. Pair each metric on the left with the correct description on the right.
-
-- [ ] A) ROUGE
-- [ ] B) BLEU
-- [ ] C) BERTScore
-- [ ] D) Perplexity
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `{"A": "3", "B": "1", "C": "4", "D": "2"}`
-- **Topic:** 3.4 FM & AI Application Performance Evaluation
-- **Explanation:** ROUGE is recall-oriented and is the standard choice for summarization, while BLEU emphasizes n-gram precision against references and is the classic machine translation metric, so these two are easy to swap if you only remember that both use n-gram overlap. BERTScore moves beyond exact token matching by comparing contextual embeddings to capture semantic similarity, and perplexity is an intrinsic measure of how confidently a model predicts the next token, where lower is better. The key distinction is overlap-based metrics (ROUGE and BLEU) versus an embedding-based one (BERTScore) versus an intrinsic probability measure (perplexity). A tempting error is to assume a higher perplexity signals a better model, but perplexity reflects uncertainty, so lower values indicate stronger next-token prediction.
-</details>
-
----
-
-### Question 24
-`3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
-
-An AI practitioner is using an LLM-as-a-judge in Amazon Bedrock to evaluate the quality of agent responses in a production environment. The AI practitioner wants to apply a built-in metric that assesses how thoroughly the agent responses address all parts of each prompt or question. Which metric will meet these requirements?
-
-- [ ] A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
-- [ ] B) Completeness
-- [ ] C) Following instructions
-- [ ] D) Refusal
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `B`
-- **Topic:** 3.4 FM & AI Application Performance Evaluation
-- **Explanation:** A: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | B: Correct. Aligns with exam competency: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | C: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | D: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses.
-</details>
-
----
-
-### Question 25
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A legal firm's AI assistant on Amazon Bedrock must combine the user's question, relevant contract clauses retrieved from a knowledge base, the firm's compliance rules, and the conversation history into a single model call. Which practice governs how these elements are assembled and prioritized?
@@ -519,7 +479,7 @@ A legal firm's AI assistant on Amazon Bedrock must combine the user's question, 
 
 ---
 
-### Question 26
+### Question 24
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 For AI applications, which two capabilities of Amazon Aurora with the pgvector extension are the most important?
@@ -540,7 +500,7 @@ For AI applications, which two capabilities of Amazon Aurora with the pgvector e
 
 ---
 
-### Question 27
+### Question 25
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 Which two metrics are examples of business-alignment metrics for evaluating AI applications?
@@ -561,7 +521,7 @@ Which two metrics are examples of business-alignment metrics for evaluating AI a
 
 ---
 
-### Question 28
+### Question 26
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 An AI agent assists a healthcare researcher over multiple sessions spanning several days. The agent needs to recall findings from previous sessions to avoid repeating work. Which agentic AI capability enables this?
@@ -581,7 +541,7 @@ An AI agent assists a healthcare researcher over multiple sessions spanning seve
 
 ---
 
-### Question 29
+### Question 27
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 A company uses foundation models (FMs) to automate daily tasks. An AI practitioner at the company is creating system instructions that include context that is relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock. Which Amazon Bedrock solution will meet these requirements?
@@ -601,7 +561,7 @@ A company uses foundation models (FMs) to automate daily tasks. An AI practition
 
 ---
 
-### Question 30
+### Question 28
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A company generates long-form marketing content with a foundation model and wants to evaluate quality at scale without relying on human reviewers. Which evaluation approach uses another large language model to score the outputs?
@@ -621,7 +581,7 @@ A company generates long-form marketing content with a foundation model and want
 
 ---
 
-### Question 31
+### Question 29
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 An enterprise wants managed infrastructure to deploy, scale, and monitor its AI agents in production without handling the underlying compute and networking. Which AWS service meets this requirement?
@@ -641,7 +601,7 @@ An enterprise wants managed infrastructure to deploy, scale, and monitor its AI 
 
 ---
 
-### Question 32
+### Question 30
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company runs several generative AI applications on Amazon Bedrock and wants to version its prompts, compare different prompt variants, and roll back to a previous version if quality drops. Which Amazon Bedrock feature meets these requirements?
@@ -661,7 +621,7 @@ A company runs several generative AI applications on Amazon Bedrock and wants to
 
 ---
 
-### Question 33
+### Question 31
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 How does agentic AI differ from traditional AI systems?
@@ -681,7 +641,7 @@ How does agentic AI differ from traditional AI systems?
 
 ---
 
-### Question 34
+### Question 32
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company wants an AI system that can autonomously research competitors, compile findings into a report, and email the summary to stakeholders without human intervention at each step. Which type of AI application best fits this requirement?
@@ -701,7 +661,7 @@ A company wants an AI system that can autonomously research competitors, compile
 
 ---
 
-### Question 35
+### Question 33
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which description best defines agentic AI?
@@ -721,7 +681,7 @@ Which description best defines agentic AI?
 
 ---
 
-### Question 36
+### Question 34
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company sends the same lengthy system prompt thousands of times daily with only the user query changing, and it wants to reduce latency and cost. Which FM selection criterion is most relevant?
@@ -741,7 +701,7 @@ A company sends the same lengthy system prompt thousands of times daily with onl
 
 ---
 
-### Question 37
+### Question 35
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which two Amazon Bedrock features help with content filtering and safety?
@@ -762,7 +722,7 @@ Which two Amazon Bedrock features help with content filtering and safety?
 
 ---
 
-### Question 38
+### Question 36
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company runs a large foundation model on Amazon Bedrock but finds the inference cost too high. It wants a smaller, cheaper model that retains most of the large model's quality. Which customization approach meets this requirement?
@@ -782,7 +742,7 @@ A company runs a large foundation model on Amazon Bedrock but finds the inferenc
 
 ---
 
-### Question 39
+### Question 37
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A company needs to evaluate AI-generated summaries against reference text. The company must measure semantic similarity and coverage of key information. Which metrics meet these requirements? (Choose two.)
@@ -803,7 +763,7 @@ A company needs to evaluate AI-generated summaries against reference text. The c
 
 ---
 
-### Question 40
+### Question 38
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `v1.2 Focus`
 
 Which technique trains an AI model on a labeled dataset so it adapts to a specific industry's terminology and requirements?
@@ -823,7 +783,27 @@ Which technique trains an AI model on a labeled dataset so it adapts to a specif
 
 ---
 
-### Question 41
+### Question 39
+`3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
+
+An AI practitioner is using an LLM-as-a-judge in Amazon Bedrock to evaluate the quality of agent responses in a production environment. The AI practitioner wants to apply a built-in metric that assesses how thoroughly the agent responses address all parts of each prompt or question. Which metric will meet these requirements?
+
+- [ ] A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
+- [ ] B) Completeness
+- [ ] C) Following instructions
+- [ ] D) Refusal
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Topic:** 3.4 FM & AI Application Performance Evaluation
+- **Explanation:** Completeness (B) is the built-in Amazon Bedrock LLM-as-a-judge evaluation metric that assesses how thoroughly a response addresses all parts of the user's prompt or question. ROUGE (A) is a statistical n-gram overlap metric, Following instructions (C) checks adherence to explicit formatting/behavioral instructions, and Refusal (D) checks whether the model appropriately declined unsafe or out-of-scope requests.
+</details>
+
+---
+
+### Question 40
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A company uses a generative AI assistant to help its support team and wants to measure operational efficiency gains. Which metric should it track?
@@ -843,7 +823,7 @@ A company uses a generative AI assistant to help its support team and wants to m
 
 ---
 
-### Question 42
+### Question 41
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `v1.2 Focus`
 
 A media company has a small set of 500 labeled examples pairing customer support questions with ideal responses written in the company's brand voice. They want an Amazon Bedrock text model to consistently produce responses in this voice for new questions. Which training approach should they use?
@@ -863,7 +843,7 @@ A media company has a small set of 500 labeled examples pairing customer support
 
 ---
 
-### Question 43
+### Question 42
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company wants an AI assistant that can evaluate specific data sources, call external APIs, and then generate, compare, and prioritize response options. Which Amazon Bedrock feature fits?
@@ -883,7 +863,7 @@ A company wants an AI assistant that can evaluate specific data sources, call ex
 
 ---
 
-### Question 44
+### Question 43
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A company built a text summarization solution on Amazon Bedrock and will use Amazon Bedrock Model Evaluation. Which metric should it use to measure summary quality?
@@ -903,7 +883,7 @@ A company built a text summarization solution on Amazon Bedrock and will use Ama
 
 ---
 
-### Question 45
+### Question 44
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A travel company localizes its help articles into several languages with an LLM and scores each machine translation against a human reference. Which metric is purpose-built for machine translation?
@@ -923,7 +903,7 @@ A travel company localizes its help articles into several languages with an LLM 
 
 ---
 
-### Question 46
+### Question 45
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which features of Amazon Aurora with pgvector are most important for AI applications? (Choose 2)
@@ -944,7 +924,7 @@ Which features of Amazon Aurora with pgvector are most important for AI applicat
 
 ---
 
-### Question 47
+### Question 46
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 An education company trains a custom large language model (LLM) for teenagers and wants the output to match their style, including creative spelling and shorthand. Which metric should it use to assess the output against reference examples?
@@ -964,7 +944,7 @@ An education company trains a custom large language model (LLM) for teenagers an
 
 ---
 
-### Question 48
+### Question 47
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `v1.2 Focus`
 
 A company wants more accurate answers from a generative AI application on Amazon Bedrock and wants the cheapest way to get them. Which approach fits?
@@ -984,28 +964,7 @@ A company wants more accurate answers from a generative AI application on Amazon
 
 ---
 
-### Question 49
-`3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
-
-Match each evaluation term to its correct description.
-
-- [ ] A) ROUGE
-- [ ] B) BLEU
-- [ ] C) BERTScore
-- [ ] D) LLM-as-a-judge
-- [ ] E) Human-in-the-loop evaluation
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `MEASURES RECALL-BASED OVERLAP OF WORD SEQUENCES BETWEEN GENERATED SUMMARIES AND REFERENCE SUMMARIES., MEASURES PRECISION-BASED OVERLAP OF N-GRAMS BETWEEN MACHINE-TRANSLATED TEXT AND REFERENCE TRANSLATIONS., COMPARES CONTEXTUAL EMBEDDINGS OF GENERATED AND REFERENCE TEXT TO SCORE SEMANTIC SIMILARITY., USES A SEPARATE LARGE LANGUAGE MODEL TO SCORE GENERATED RESPONSES AGAINST DEFINED QUALITY CRITERIA., INVOLVES PEOPLE DIRECTLY REVIEWING AND SCORING MODEL OUTPUTS AS PART OF THE EVALUATION PROCESS.`
-- **Topic:** 3.4 FM & AI Application Performance Evaluation
-- **Explanation:** A: This term refers to a recall-based n-gram and sequence overlap metric most often used to score summarization quality against reference text. | B: This term refers to a precision-based n-gram overlap metric most often used to score translation quality against reference text. | C: This term refers to a metric that compares contextual embeddings to measure semantic similarity rather than exact word overlap. | D: This term refers to an approach that uses a separate model to score generated responses against defined quality criteria. | E: This term refers to an evaluation approach where people directly review and score model outputs as part of the process.
-</details>
-
----
-
-### Question 50
+### Question 48
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 A company builds an app that creates children's stories with Amazon Bedrock and must keep the content appropriate for young users. Which feature fits?
@@ -1025,7 +984,7 @@ A company builds an app that creates children's stories with Amazon Bedrock and 
 
 ---
 
-### Question 51
+### Question 49
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 Which statement accurately describes how BERTScore evaluates generated text?
@@ -1045,7 +1004,7 @@ Which statement accurately describes how BERTScore evaluates generated text?
 
 ---
 
-### Question 52
+### Question 50
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company needs a foundation model that can accept both text and images as input to generate photo captions for product listings. Which foundation model selection criterion is most directly relevant to this requirement?
@@ -1065,7 +1024,7 @@ A company needs a foundation model that can accept both text and images as input
 
 ---
 
-### Question 53
+### Question 51
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 An organization wants to evaluate open-ended responses generated by a customer-support LLM for helpfulness, correctness, and tone at scale without hiring a large team of human reviewers for every test run. Which automated evaluation approach is best suited for this?
@@ -1085,7 +1044,7 @@ An organization wants to evaluate open-ended responses generated by a customer-s
 
 ---
 
-### Question 54
+### Question 52
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 An AI application sends a 20,000-token static company policy document and system instructions in every API request to Amazon Bedrock, changing only the short user question at the end. Which feature reduces both input token costs and latency without changing the model?
@@ -1105,7 +1064,7 @@ An AI application sends a 20,000-token static company policy document and system
 
 ---
 
-### Question 55
+### Question 53
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 A team maintains dozens of prompts across development, staging, and production environments in Amazon Bedrock and needs centralized versioning, testing, and rollback of prompt templates. Which feature should they use?
@@ -1125,7 +1084,7 @@ A team maintains dozens of prompts across development, staging, and production e
 
 ---
 
-### Question 56
+### Question 54
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company wants to assess the costs that are associated with using a large language model (LLM) to generate inferences. The company wants to use Amazon Bedrock to build generative AI applications. Which factor will drive the inference costs?
@@ -1145,10 +1104,10 @@ A company wants to assess the costs that are associated with using a large langu
 
 ---
 
-### Question 57
+### Question 55
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
-A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements.Which solution meets these requirements?
+A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements. Which solution meets these requirements?
 
 - [ ] A) Optimize the model ' s architecture and hyperparameters to improve the model ' s overall performance.
 - [ ] B) Increase the model ' s complexity by adding more layers to the model ' s architecture.
@@ -1165,10 +1124,10 @@ A company wants to use a pre-trained generative AI model to generate content for
 
 ---
 
-### Question 58
+### Question 56
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
-An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data.Which technique will improve the model ' s accuracy?
+An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data. Which technique will improve the model ' s accuracy?
 
 - [ ] A) Transfer learning
 - [ ] B) Federated learning
@@ -1185,7 +1144,7 @@ An AI practitioner needs to improve the accuracy of a natural language generatio
 
 ---
 
-### Question 59
+### Question 57
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A customer support AI assistant sends the same system prompt with every request to Amazon Nova Micro and causes high costs and latency. Which solution will optimize the repetitive system prompts without model changes?
@@ -1205,7 +1164,7 @@ A customer support AI assistant sends the same system prompt with every request 
 
 ---
 
-### Question 60
+### Question 58
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 A company has developed an AI assistant application for customers by using Amazon Bedrock Agents. The company notices that the agents require additional context to make informed decisions consistently. The agents are not accessing external services to complete customer travel booking requests. The company needs to ensure that the agents access additional context when necessary. Which solution will meet this requirement?
@@ -1225,7 +1184,7 @@ A company has developed an AI assistant application for customers by using Amazo
 
 ---
 
-### Question 61
+### Question 59
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company is developing a system to produce images for protective eyewear and needs to ensure maximum annotation accuracy while reducing the chance of mistakes. Which solution would be the most suitable for achieving these objectives?
@@ -1245,7 +1204,7 @@ A company is developing a system to produce images for protective eyewear and ne
 
 ---
 
-### Question 62
+### Question 60
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `v1.2 Focus`
 
 A legal technology startup wants to reuse a general-purpose foundation model that was pretrained on broad internet text, and adapt it using a smaller set of legal contracts and case law so it performs contract review tasks more accurately. Which concept best describes reusing a pretrained model's general knowledge and adapting it to a specialized domain with less domain-specific data than training from scratch?
@@ -1265,7 +1224,7 @@ A legal technology startup wants to reuse a general-purpose foundation model tha
 
 ---
 
-### Question 63
+### Question 61
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A team has a large, highly accurate foundation model but needs a much smaller model that runs cheaply at low latency in a mobile app, while retaining as much of the larger model's behavior as possible. The team plans to train the smaller model using outputs generated by the larger model as training targets. Which technique is this?
@@ -1285,7 +1244,7 @@ A team has a large, highly accurate foundation model but needs a much smaller mo
 
 ---
 
-### Question 64
+### Question 62
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `v1.2 Focus`
 
 After fine-tuning a foundation model heavily on a narrow set of internal support tickets, a team notices the model has become significantly worse at general knowledge tasks it previously handled well. Which phenomenon does this describe?
@@ -1305,7 +1264,7 @@ After fine-tuning a foundation model heavily on a narrow set of internal support
 
 ---
 
-### Question 65
+### Question 63
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 What is the main advantage of using Amazon SageMaker Neo for model deployment?
@@ -1325,7 +1284,7 @@ What is the main advantage of using Amazon SageMaker Neo for model deployment?
 
 ---
 
-### Question 66
+### Question 64
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which statement best describes model distillation in the context of foundation models?
@@ -1345,7 +1304,7 @@ Which statement best describes model distillation in the context of foundation m
 
 ---
 
-### Question 67
+### Question 65
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 An e-commerce company wants to build a recommendation engine based on customer product interaction embeddings. Which AWS service provides built-in support for vector search at scale?
@@ -1365,7 +1324,7 @@ An e-commerce company wants to build a recommendation engine based on customer p
 
 ---
 
-### Question 68
+### Question 66
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 An engineering team already operates a fleet of Amazon Aurora PostgreSQL-Compatible databases and wants to store embeddings for a new Bedrock knowledge base without introducing a new database engine for its operations staff to manage. Which AWS service should the team use as the vector store?
@@ -1385,7 +1344,7 @@ An engineering team already operates a fleet of Amazon Aurora PostgreSQL-Compati
 
 ---
 
-### Question 69
+### Question 67
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 Before deploying the ticket-triage prompt, Meridian Bank wants to compare two wordings of the same prompt against the same model to see which produces more accurate JSON output, without overwriting either wording. Which Amazon Bedrock Prompt Management capability supports this?
@@ -1405,7 +1364,7 @@ Before deploying the ticket-triage prompt, Meridian Bank wants to compare two wo
 
 ---
 
-### Question 70
+### Question 68
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which AWS services can be used to store embeddings as the vector store for a Retrieval Augmented Generation solution built with Amazon Bedrock Knowledge Bases? (Select THREE.)
@@ -1427,7 +1386,7 @@ Which AWS services can be used to store embeddings as the vector store for a Ret
 
 ---
 
-### Question 71
+### Question 69
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 An AI team is evaluating the quality of machine-generated text summaries compared to human-written summaries. Which metric should they use to best measure recall by checking how much of the key information was captured?
@@ -1447,7 +1406,7 @@ An AI team is evaluating the quality of machine-generated text summaries compare
 
 ---
 
-### Question 72
+### Question 70
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 Place the following steps of the general Amazon Bedrock Prompt Management workflow in the correct order, from first to last.
@@ -1467,7 +1426,7 @@ Place the following steps of the general Amazon Bedrock Prompt Management workfl
 
 ---
 
-### Question 73
+### Question 71
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A startup needs a foundation model only to classify short customer support tickets into three fixed categories. Choosing the smallest capable model instead of the largest available model primarily helps the startup optimize for which factor?
@@ -1487,7 +1446,7 @@ A startup needs a foundation model only to classify short customer support ticke
 
 ---
 
-### Question 74
+### Question 72
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which statement best defines Retrieval Augmented Generation (RAG)?
@@ -1507,7 +1466,7 @@ Which statement best defines Retrieval Augmented Generation (RAG)?
 
 ---
 
-### Question 75
+### Question 73
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A company is building a binary classification model to detect fraudulent transactions. They are concerned about both precision (avoiding false positives) and recall (catching all fraud cases). Which metric is most appropriate to evaluate the model’s performance?
@@ -1527,7 +1486,7 @@ A company is building a binary classification model to detect fraudulent transac
 
 ---
 
-### Question 76
+### Question 74
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 What is the benefit of fine-tuning a foundation model (FM)?
@@ -1547,7 +1506,7 @@ What is the benefit of fine-tuning a foundation model (FM)?
 
 ---
 
-### Question 77
+### Question 75
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 What is the main purpose of an AI agent, such as one built and run on Amazon Bedrock AgentCore?
@@ -1567,7 +1526,7 @@ What is the main purpose of an AI agent, such as one built and run on Amazon Bed
 
 ---
 
-### Question 78
+### Question 76
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A team is evaluating a Bedrock model's meeting-summary outputs by measuring how much overlapping content (words and phrases) appears between the generated summary and a human-written reference summary. Which metric are they using?
@@ -1587,7 +1546,7 @@ A team is evaluating a Bedrock model's meeting-summary outputs by measuring how 
 
 ---
 
-### Question 79
+### Question 77
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A retail company deployed an FM-powered customer support assistant and wants to confirm the model is meeting business goals, not just producing linguistically accurate text. Which set of measurements is most appropriate for this purpose?
@@ -1607,7 +1566,7 @@ A retail company deployed an FM-powered customer support assistant and wants to 
 
 ---
 
-### Question 80
+### Question 78
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A data science team is evaluating a foundation model's outputs and wants to capture subjective qualities such as tone, coherence, and helpfulness that are difficult to quantify with automated scoring formulas. Which evaluation approach directly addresses this need?
@@ -1627,7 +1586,7 @@ A data science team is evaluating a foundation model's outputs and wants to capt
 
 ---
 
-### Question 81
+### Question 79
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A startup wants to compare several candidate foundation models on Amazon Bedrock using built-in metrics and an automated LLM-as-a-judge workflow, without building custom evaluation infrastructure. Which approach should they use?
@@ -1647,7 +1606,7 @@ A startup wants to compare several candidate foundation models on Amazon Bedrock
 
 ---
 
-### Question 82
+### Question 80
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company already stores its product catalog in Amazon Aurora and wants to add vector search capability for product recommendations without migrating to a new database engine. Which approach best meets this need?
@@ -1667,7 +1626,7 @@ A company already stores its product catalog in Amazon Aurora and wants to add v
 
 ---
 
-### Question 83
+### Question 81
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 Which statement best describes how BERTScore differs from ROUGE and BLEU when evaluating generated text?
@@ -1687,7 +1646,7 @@ Which statement best describes how BERTScore differs from ROUGE and BLEU when ev
 
 ---
 
-### Question 84
+### Question 82
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A travel company wants a generative AI feature that can independently break a user's request into steps, call a flight-search API, call a hotel-booking API, and combine the results into a single itinerary without a human manually invoking each API. Which capability describes this system?
@@ -1707,7 +1666,7 @@ A travel company wants a generative AI feature that can independently break a us
 
 ---
 
-### Question 85
+### Question 83
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A data analyst wants to ask natural language questions about sales data stored in Amazon S3 and get answers and dashboards without writing SQL. Which AWS service fits?
@@ -1727,7 +1686,7 @@ A data analyst wants to ask natural language questions about sales data stored i
 
 ---
 
-### Question 86
+### Question 84
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A development team wants to use generative AI to create code suggestions within their IDE. Which AWS service powers this capability?
@@ -1747,7 +1706,7 @@ A development team wants to use generative AI to create code suggestions within 
 
 ---
 
-### Question 87
+### Question 85
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which feature of Amazon Bedrock allows you to create a knowledge base from company documents stored in Amazon S3?
@@ -1767,7 +1726,7 @@ Which feature of Amazon Bedrock allows you to create a knowledge base from compa
 
 ---
 
-### Question 88
+### Question 86
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 What is the purpose of a vector database in a RAG architecture?
@@ -1787,7 +1746,7 @@ What is the purpose of a vector database in a RAG architecture?
 
 ---
 
-### Question 89
+### Question 87
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which foundation model selection criterion refers to whether a model can be adapted for a specific use case, such as through fine-tuning?
@@ -1807,7 +1766,7 @@ Which foundation model selection criterion refers to whether a model can be adap
 
 ---
 
-### Question 90
+### Question 88
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 A healthcare company deploys an FM to draft clinical note summaries. Before summaries reach a patient's chart, a clinician reviews each one for accuracy and appropriateness. Which evaluation approach does this process represent?
@@ -1827,7 +1786,7 @@ A healthcare company deploys an FM to draft clinical note summaries. Before summ
 
 ---
 
-### Question 91
+### Question 89
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which technique helps reduce the cost of foundation model inference by using smaller, distilled models?
@@ -1847,7 +1806,7 @@ Which technique helps reduce the cost of foundation model inference by using sma
 
 ---
 
-### Question 92
+### Question 90
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A developer is building a RAG application on Amazon Bedrock. They notice that the model sometimes generates answers that are not supported by the retrieved documents. To reduce this, they want to enforce that the model only uses the provided context. Which Bedrock feature should they use?
@@ -1867,7 +1826,7 @@ A developer is building a RAG application on Amazon Bedrock. They notice that th
 
 ---
 
-### Question 93
+### Question 91
 `3.4 FM & AI Application Performance Evaluation` `v1.2 Focus`
 
 An e-commerce company is evaluating several foundation models for a survey summary task and has an LLM-as-a-judge evaluation in Bedrock. Which built-in metric can be used for this task?
@@ -1887,7 +1846,7 @@ An e-commerce company is evaluating several foundation models for a survey summa
 
 ---
 
-### Question 94
+### Question 92
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company needs to deploy AI agents built with various frameworks and models on a flexible infrastructure. Which Amazon Bedrock feature meets these requirements?
@@ -1907,7 +1866,7 @@ A company needs to deploy AI agents built with various frameworks and models on 
 
 ---
 
-### Question 95
+### Question 93
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company implementing a RAG solution on AWS needs to store vector embeddings so they can be efficiently searched for semantic similarity. Which of the following is a valid AWS option for storing and querying vector embeddings?
@@ -1927,7 +1886,7 @@ A company implementing a RAG solution on AWS needs to store vector embeddings so
 
 ---
 
-### Question 96
+### Question 94
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 A company building an autonomous AI agent needs its agent to call external tools, maintain memory across steps, and communicate with other agents in a standardized way. Which foundational agentic AI concept addresses standardizing how an agent connects to external tools and data sources?
@@ -1947,7 +1906,7 @@ A company building an autonomous AI agent needs its agent to call external tools
 
 ---
 
-### Question 97
+### Question 95
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 A company is using a foundation model (FM) to generate creative marketing slogans for various products. The company wants to reuse a standard template with common instructions when generating slogans for different products. However, the company needs to add short descriptions for each product. Which Amazon Bedrock solution will meet these requirements?
@@ -1967,7 +1926,7 @@ A company is using a foundation model (FM) to generate creative marketing slogan
 
 ---
 
-### Question 98
+### Question 96
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `v1.2 Focus`
 
 An AI practitioner is using Amazon Bedrock Prompt Management to create a reusable prompt. The prompt must be able to interact with external services by calling an external API. Which solution will meet this requirement?
@@ -1987,7 +1946,7 @@ An AI practitioner is using Amazon Bedrock Prompt Management to create a reusabl
 
 ---
 
-### Question 99
+### Question 97
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `v1.2 Focus`
 
 Which foundation model (FM) in Amazon Bedrock can be fine-tuned for text, image, and video comprehension?
@@ -2007,7 +1966,7 @@ Which foundation model (FM) in Amazon Bedrock can be fine-tuned for text, image,
 
 ---
 
-### Question 100
+### Question 98
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
 A company is building a chatbot to improve user experience. The company is using a large language model (LLM) from Amazon Bedrock for intent detection. The company wants to use few-shot learning to improve intent detection accuracy. Which additional data does the company need to meet these requirements?
@@ -2027,7 +1986,7 @@ A company is building a chatbot to improve user experience. The company is using
 
 ---
 
-### Question 101
+### Question 99
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 A company is building an ML model. The company collected new data and analyzed the data by creating a correlation matrix, calculating statistics, and visualizing the data. Which stage of the ML pipeline is the company currently in?
@@ -2047,10 +2006,10 @@ A company is building an ML model. The company collected new data and analyzed t
 
 ---
 
-### Question 102
+### Question 100
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-A company is developing an ML model to predict heart disease risk. The model uses patient data, such as age, cholesterol, blood pressure, smoking status, and exercise habits. The dataset includes a target value that indicates whether a patient has heart disease.Which ML technique will meet these requirements?
+A company is developing an ML model to predict heart disease risk. The model uses patient data, such as age, cholesterol, blood pressure, smoking status, and exercise habits. The dataset includes a target value that indicates whether a patient has heart disease. Which ML technique will meet these requirements?
 
 - [ ] A) Unsupervised learning
 - [ ] B) Supervised learning
@@ -2067,10 +2026,10 @@ A company is developing an ML model to predict heart disease risk. The model use
 
 ---
 
-### Question 103
+### Question 101
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-A company is making a chatbot. The chatbot uses Amazon Lex and Amazon OpenSearch Service. The chatbot uses the company ' s private data to answer questions. The company needs to convert the data into a vector representation before storing the data in a database.Which model type should the company use?
+A company is making a chatbot. The chatbot uses Amazon Lex and Amazon OpenSearch Service. The chatbot uses the company ' s private data to answer questions. The company needs to convert the data into a vector representation before storing the data in a database. Which model type should the company use?
 
 - [ ] A) Text completion model
 - [ ] B) Instruction following model
@@ -2087,7 +2046,7 @@ A company is making a chatbot. The chatbot uses Amazon Lex and Amazon OpenSearch
 
 ---
 
-### Question 104
+### Question 102
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company needs to choose a model from Amazon Bedrock to use internally. The company must identify a model that generates responses in a style that the company's employees prefer. What should the company do to meet these requirements?
@@ -2107,10 +2066,10 @@ A company needs to choose a model from Amazon Bedrock to use internally. The com
 
 ---
 
-### Question 105
+### Question 103
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
-A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process.Which prompt engineering technique meets these requirements?
+A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process. Which prompt engineering technique meets these requirements?
 
 - [ ] A) Few-shot prompting
 - [ ] B) Zero-shot prompting
@@ -2127,7 +2086,7 @@ A company wants to enhance response quality for a large language model (LLM) for
 
 ---
 
-### Question 106
+### Question 104
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
 A research company implemented a chatbot by using a foundation model (FM) from Amazon Bedrock. The chatbot searches for answers to questions from a large database of research papers. After multiple prompt engineering attempts, the company notices that the FM is performing poorly because of the complex scientific terms in the research papers. How can the company improve the performance of the chatbot?
@@ -2147,7 +2106,7 @@ A research company implemented a chatbot by using a foundation model (FM) from A
 
 ---
 
-### Question 107
+### Question 105
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
 An education provider is building a question and answer application that uses a generative AI model to explain complex concepts. The education provider wants to automatically change the style of the model response depending on who is asking the question. The education provider will give the model the age range of the user who has asked the question. Which solution meets these requirements with the LEAST implementation effort?
@@ -2167,7 +2126,7 @@ An education provider is building a question and answer application that uses a 
 
 ---
 
-### Question 108
+### Question 106
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 Which ML technique uses training data that is labeled with the correct output values?
@@ -2187,7 +2146,7 @@ Which ML technique uses training data that is labeled with the correct output va
 
 ---
 
-### Question 109
+### Question 107
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 Which option is a benefit of ongoing pre-training when fine-tuning a foundation model (FM)?
@@ -2207,7 +2166,7 @@ Which option is a benefit of ongoing pre-training when fine-tuning a foundation 
 
 ---
 
-### Question 110
+### Question 108
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which statement correctly describes embeddings in generative AI?
@@ -2227,10 +2186,10 @@ Which statement correctly describes embeddings in generative AI?
 
 ---
 
-### Question 111
+### Question 109
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
-A bank is building a chatbot to answer customer questions about opening a bank account. The chatbot will use public bank documents to generate responses. The company will use Amazon Bedrock and prompt engineering to improve the chatbot ' s responses.Which prompt engineering technique meets these requirements?
+A bank is building a chatbot to answer customer questions about opening a bank account. The chatbot will use public bank documents to generate responses. The company will use Amazon Bedrock and prompt engineering to improve the chatbot ' s responses. Which prompt engineering technique meets these requirements?
 
 - [ ] A) Complexity-based prompting
 - [ ] B) Zero-shot prompting
@@ -2247,7 +2206,7 @@ A bank is building a chatbot to answer customer questions about opening a bank a
 
 ---
 
-### Question 112
+### Question 110
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 What is the purpose of chunking in Retrieval Augmented Generation (RAG)?
@@ -2267,7 +2226,7 @@ What is the purpose of chunking in Retrieval Augmented Generation (RAG)?
 
 ---
 
-### Question 113
+### Question 111
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which AWS service or feature stores embeddings in a vector database for use with foundation models (FMs) and Retrieval Augmented Generation (RAG)?
@@ -2287,7 +2246,7 @@ Which AWS service or feature stores embeddings in a vector database for use with
 
 ---
 
-### Question 114
+### Question 112
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 An AI practitioner wants to use a foundation model (FM) to design a search application. The search application must handle queries that have text and images. Which type of FM should the AI practitioner use to power the search application?
@@ -2307,7 +2266,7 @@ An AI practitioner wants to use a foundation model (FM) to design a search appli
 
 ---
 
-### Question 115
+### Question 113
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 1. A company is training a foundation model (FM). The company wants to increase the accuracy of the model up to a specific acceptance level. Which solution will meet these requirements?
@@ -2327,7 +2286,7 @@ An AI practitioner wants to use a foundation model (FM) to design a search appli
 
 ---
 
-### Question 116
+### Question 114
 `3.4 FM & AI Application Performance Evaluation` `High Frequency`
 
 A company has built a solution by using generative AI. The solution uses large language models (LLMs) to translate training manuals from English into other languages. The company wants to evaluate the accuracy of the solution by examining the text generated for the manuals. Which model evaluation strategy meets these requirements?
@@ -2347,10 +2306,10 @@ A company has built a solution by using generative AI. The solution uses large l
 
 ---
 
-### Question 117
+### Question 115
 `3.4 FM & AI Application Performance Evaluation` `High Frequency`
 
-A company has fine-tuned an Amazon Bedrock foundation model (FM) to produce short document summaries. The company wants an automated metric that compares each model-generated summary with its human-written reference summary.Which metric will meet these requirements?
+A company has fine-tuned an Amazon Bedrock foundation model (FM) to produce short document summaries. The company wants an automated metric that compares each model-generated summary with its human-written reference summary. Which metric will meet these requirements?
 
 - [ ] A) F1 score
 - [ ] B) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
@@ -2367,7 +2326,7 @@ A company has fine-tuned an Amazon Bedrock foundation model (FM) to produce shor
 
 ---
 
-### Question 118
+### Question 116
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company is using an Amazon Titan foundation model (FM) in Amazon Bedrock. The company needs to supplement the model by using relevant data from the company's private data sources. Which solution will meet this requirement?
@@ -2387,7 +2346,7 @@ A company is using an Amazon Titan foundation model (FM) in Amazon Bedrock. The 
 
 ---
 
-### Question 119
+### Question 117
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company stores customer data in OpenSearch. The company wants an AI solution to retrieve specific customer information from the stored data. The AI solution must convert queries into data requests and generate CSV files from the results. Then, the AI solution must upload the CSV files to Amazon S3.
@@ -2407,7 +2366,7 @@ A company stores customer data in OpenSearch. The company wants an AI solution t
 
 ---
 
-### Question 120
+### Question 118
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 An airline company wants to build a conversational AI assistant to answer customer questions about flight schedules, booking, and payments. The company wants to use large language models (LLMs) and a knowledge base to create a text-based chatbot interface. Which solution will meet these requirements with the LEAST development effort?
@@ -2427,7 +2386,7 @@ An airline company wants to build a conversational AI assistant to answer custom
 
 ---
 
-### Question 121
+### Question 119
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which of the following are considered business metrics for AI model evaluation?
@@ -2448,7 +2407,7 @@ Which of the following are considered business metrics for AI model evaluation?
 
 ---
 
-### Question 122
+### Question 120
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which of the following is NOT a type of machine learning?
@@ -2468,7 +2427,7 @@ Which of the following is NOT a type of machine learning?
 
 ---
 
-### Question 123
+### Question 121
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company deployed an AI/ML solution to help customer service agents respond to frequently asked questions. The questions can change over time. The company wants to give customer service agents the ability to ask questions and receive automatically generated answers to common customer questions. Which strategy will meet these requirements MOST cost-effectively?
@@ -2488,7 +2447,7 @@ A company deployed an AI/ML solution to help customer service agents respond to 
 
 ---
 
-### Question 124
+### Question 122
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company’s employees provide product descriptions and recommendations to customers when customers call the customer service center. These recommendations are based on where the customers are located. The company wants to use foundation models (FMs) to automate this process. Which AWS service meets these requirements?
@@ -2508,7 +2467,7 @@ A company’s employees provide product descriptions and recommendations to cust
 
 ---
 
-### Question 125
+### Question 123
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
 A company is using a large language model (LLM) on Amazon Bedrock to build a chatbot. The chatbot processes customer support requests. To resolve a request, the customer and the chatbot must interact a few times. Which solution gives the LLM the ability to use content from previous customer messages?
@@ -2528,7 +2487,7 @@ A company is using a large language model (LLM) on Amazon Bedrock to build a cha
 
 ---
 
-### Question 126
+### Question 124
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which capabilities of Amazon OpenSearch Service are most relevant for AI/ML workloads? (Choose 2)
@@ -2549,7 +2508,7 @@ Which capabilities of Amazon OpenSearch Service are most relevant for AI/ML work
 
 ---
 
-### Question 127
+### Question 125
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which AWS service is designed specifically for developing generative AI applications?
@@ -2569,7 +2528,7 @@ Which AWS service is designed specifically for developing generative AI applicat
 
 ---
 
-### Question 128
+### Question 126
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 A company is introducing a new feature for its application. The feature will refine the style of output messages. The company will fine-tune a large language model (LLM) on Amazon Bedrock to implement the feature. Which type of data does the company need to meet these requirements?
@@ -2589,7 +2548,7 @@ A company is introducing a new feature for its application. The feature will ref
 
 ---
 
-### Question 129
+### Question 127
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 Which of the following is NOT a stage of the foundation model (FM) lifecycle?
@@ -2609,7 +2568,7 @@ Which of the following is NOT a stage of the foundation model (FM) lifecycle?
 
 ---
 
-### Question 130
+### Question 128
 `3.4 FM & AI Application Performance Evaluation` `High Frequency`
 
 A research group wants to test different generative AI models to create research papers. The research group has defined a prompt and needs a method to assess the models' output. The research group wants to use a team of scientists to perform the output assessments. Which solution will meet these requirements?
@@ -2629,7 +2588,7 @@ A research group wants to test different generative AI models to create research
 
 ---
 
-### Question 131
+### Question 129
 `3.4 FM & AI Application Performance Evaluation` `High Frequency`
 
 A company is evaluating several large language models (LLMs) for a text summarization task. The company needs to select a metric to evaluate the quality of the summaries that the LLMs generate. Which metric will meet this requirement?
@@ -2649,7 +2608,7 @@ A company is evaluating several large language models (LLMs) for a text summariz
 
 ---
 
-### Question 132
+### Question 130
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company wants to create a chatbot that answers questions about human resources policies. The company is using a large language model (LLM) and has a large digital documentation base. Which technique should the company use to optimize the generated responses?
@@ -2669,7 +2628,7 @@ A company wants to create a chatbot that answers questions about human resources
 
 ---
 
-### Question 133
+### Question 131
 `3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
 
 A company wants to use a large language model (LLM) to generate product descriptions. The company wants to give the model example descriptions that follow a format. Which prompt engineering technique will generate descriptions that match the format?
@@ -2689,7 +2648,7 @@ A company wants to use a large language model (LLM) to generate product descript
 
 ---
 
-### Question 134
+### Question 132
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
 A company has fine-tuned a large language model (LLM) to answer questions for a help desk. The company wants to determine if the fine-tuning has enhanced the model's accuracy. Which metric should the company use for the evaluation?
@@ -2709,10 +2668,10 @@ A company has fine-tuned a large language model (LLM) to answer questions for a 
 
 ---
 
-### Question 135
+### Question 133
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-A company maintains a large product catalog with detailed descriptions. The company wants to build an AI assistant to answer customer questions about the products. However, the company ' s labeled training data is limited.Which solution will meet these requirements with the LEAST implementation effort?
+A company maintains a large product catalog with detailed descriptions. The company wants to build an AI assistant to answer customer questions about the products. However, the company ' s labeled training data is limited. Which solution will meet these requirements with the LEAST implementation effort?
 
 - [ ] A) Use a Retrieval Augmented Generation (RAG) architecture to query the product database at runtime. Provide relevant, unmodified product descriptions as context for the foundation model (FM).
 - [ ] B) Fine-tune a foundation model (FM) on the restricted labeled data. Automatically refresh the model with novel product details weekly for accuracy.
@@ -2729,7 +2688,7 @@ A company maintains a large product catalog with detailed descriptions. The comp
 
 ---
 
-### Question 136
+### Question 134
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company wants to develop an AI application to help its employees check open customer claims, identify details for a specific claim, and access documents for a claim. Which solution meets these requirements?
@@ -2749,10 +2708,10 @@ A company wants to develop an AI application to help its employees check open cu
 
 ---
 
-### Question 137
+### Question 135
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
-A financial company stores patterns of fraudulent behavior in a database. The company uses this data to conduct investigations.The company wants to use a graph-based ML solution to develop an AI tool that helps with these investigations.Which AWS service will meet these requirements?
+A financial company stores patterns of fraudulent behavior in a database. The company uses this data to conduct investigations. The company wants to use a graph-based ML solution to develop an AI tool that helps with these investigations. Which AWS service will meet these requirements?
 
 - [ ] A) Amazon OpenSearch Service
 - [ ] B) Amazon Aurora
@@ -2769,10 +2728,10 @@ A financial company stores patterns of fraudulent behavior in a database. The co
 
 ---
 
-### Question 138
+### Question 136
 `3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF` `High Frequency`
 
-An ecommerce company is developing an AI application that categorizes product images and extracts specifications. The application will use a high-quality labeled dataset to customize a foundation model (FM) to generate accurate responses.Which ML technique will meet these requirements by using Amazon Bedrock?
+An ecommerce company is developing an AI application that categorizes product images and extracts specifications. The application will use a high-quality labeled dataset to customize a foundation model (FM) to generate accurate responses. Which ML technique will meet these requirements by using Amazon Bedrock?
 
 - [ ] A) Apply continued pre-training
 - [ ] B) Create an agent
@@ -2789,7 +2748,7 @@ An ecommerce company is developing an AI application that categorizes product im
 
 ---
 
-### Question 139
+### Question 137
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 Which task describes a use case for intelligent document processing (IDP)?
@@ -2809,7 +2768,7 @@ Which task describes a use case for intelligent document processing (IDP)?
 
 ---
 
-### Question 140
+### Question 138
 `3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
 
 A company is building a large language model (LLM) question answering chatbot. The company wants to decrease the number of actions call center employees need to take to respond to customer questions. Which business objective should the company use to evaluate the effect of the LLM chatbot?
@@ -2825,6 +2784,46 @@ A company is building a large language model (LLM) question answering chatbot. T
 - **Correct Answer:** `B`
 - **Topic:** 3.1 FM Design Considerations, RAG, Vector DBs & Agents
 - **Explanation:** [-] 65703c1 1 point over 1 year ago Selected Answer: B B is the correct answer [-] Rcosmos 1 point over 1 year ago Selected Answer: B Explicação: Se o objetivo é reduzir o número de ações dos funcionários do call center, o impacto mais direto e mensurável será na duração média da chamada. Um chatbot LLM bem implementado pode: Ajudar os atendentes com respostas rápidas e precisas. Reduzir o tempo necessário para buscar informações. Aumentar a eficiência no atendimento ao cliente. Tudo isso contribui para chamadas mais curtas e eficazes, o que é um indicativo claro de ganho de produtividade. [-] Jessiii 1 point almost 2 years ago Selected Answer: B B. Average call duration: This metric is a direct measure of how much time call center employ
+</details>
+
+---
+
+### Question 139
+`3.2 Prompt Engineering Techniques, Risks & Prompt Management` `High Frequency`
+
+A company wants to use a large language model (LLM) to generate concise, feature-specific descriptions for the company’s products. Which prompt engineering technique meets these requirements?
+
+- [ ] A) Create one prompt that covers all products. Edit the responses to make the responses more specific, concise, and tailored to each product.
+- [ ] B) Create prompts for each product category that highlight the key features. Include the desired output format and length for each prompt response.
+- [ ] C) Include a diverse range of product features in each prompt to generate creative and unique descriptions.
+- [ ] D) Provide detailed, product-specific prompts to ensure precise and customized descriptions.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Topic:** 3.2 Prompt Engineering Techniques, Risks & Prompt Management
+- **Explanation:** To generate concise, feature-specific descriptions for each product, the company should create prompts tailored to specific product categories. By highlighting the key features of each product category in the prompt, the model can focus on generating descriptions that are relevant and aligned with the unique attributes of each product. Additionally, specifying the desired output format and length ensures that the responses meet the company's requirements for conciseness and clarity. Tailored prompts help ensure the model generates relevant and accurate descriptions by focusing on the most important features of each product category. Desired output format and length ensure the responses are consistent and concise, as required.
+</details>
+
+---
+
+### Question 140
+`3.1 FM Design Considerations, RAG, Vector DBs & Agents` `High Frequency`
+
+A company is introducing a mobile app that helps users learn foreign languages. The app makes text more coherent by calling a large language model (LLM). The company collected a diverse dataset of text and supplemented the dataset with examples of more readable versions. The company wants the LLM output to resemble the provided examples. Which metric should the company use to assess whether the LLM meets these requirements?
+
+- [ ] A) Value of the loss function
+- [ ] B) Semantic robustness
+- [ ] C) Recall-Oriented Understudy for Gisting Evaluation (ROUGE) score
+- [ ] D) Latency of the text generation
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `C`
+- **Topic:** 3.1 FM Design Considerations, RAG, Vector DBs & Agents
+- **Explanation:** ROUGE is a set of metrics that evaluates the quality of summaries by comparing the overlap of n-grams, word sequences, and word pairs between the model output and reference examples. Since the company is working on a language model that improves the coherence of text and wants the output to resemble the provided examples (which are more readable versions of the original text), ROUGE is the most appropriate metric. It assesses how closely the generated text matches the reference text in terms of content and readability. ROUGE score is commonly used to evaluate the performance of models in tasks like summarization, where the goal is to ensure the generated text aligns closely with human-provided examples.
 </details>
 
 ---

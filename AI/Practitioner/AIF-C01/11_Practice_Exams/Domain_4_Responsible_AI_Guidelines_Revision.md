@@ -40,7 +40,7 @@ An AI practitioner wants to evaluate ML models. The AI practitioner wants to pro
 ### Question 2
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-A company built a deep learning model for object detection and deployed the model to production.Which AI process occurs when the model analyzes a new image to identify objects?
+A company built a deep learning model for object detection and deployed the model to production. Which AI process occurs when the model analyzes a new image to identify objects?
 
 - [ ] A) Training
 - [ ] B) Inference
@@ -80,7 +80,7 @@ A company makes forecasts each quarter to decide how to optimize operations to m
 ### Question 4
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
-A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams.Which SageMaker feature meets these requirements?
+A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams. Which SageMaker feature meets these requirements?
 
 - [ ] A) Amazon SageMaker Feature Store
 - [ ] B) Amazon SageMaker Data Wrangler
@@ -100,7 +100,7 @@ A company wants to build an ML model by using Amazon SageMaker. The company need
 ### Question 5
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
-A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements.Which solution will meet these requirements?
+A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements. Which solution will meet these requirements?
 
 - [ ] A) Configure security and compliance by using Amazon Inspector.
 - [ ] B) Generate simple metrics, reports, and examples by using Amazon SageMaker Clarify.
@@ -140,7 +140,7 @@ A company is developing a new foundation model (FM) for multilingual text genera
 ### Question 7
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-A student at a university is copying content from generative AI to write essays.Which challenge of responsible generative AI does this scenario represent?
+A student at a university is copying content from generative AI to write essays. Which challenge of responsible generative AI does this scenario represent?
 
 - [ ] A) Toxicity
 - [ ] B) Hallucinations
@@ -160,7 +160,7 @@ A student at a university is copying content from generative AI to write essays.
 ### Question 8
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model.Which technique will solve the problem?
+An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model. Which technique will solve the problem?
 
 - [ ] A) Data augmentation for imbalanced classes
 - [ ] B) Model monitoring for class distribution
@@ -240,7 +240,7 @@ A hospital developed an AI system to provide personalized treatment recommendati
 ### Question 12
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair.Which solution meets these requirements?
+A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair. Which solution meets these requirements?
 
 - [ ] A) Review the training data to check for biases. Include data from all demographics in the training data.
 - [ ] B) Use a deep learning model with many hidden layers.
@@ -280,7 +280,7 @@ Which option is a benefit of using Amazon SageMaker Model Cards to document AI m
 ### Question 14
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `v1.2 Focus`
 
-A company is deploying a generative AI (GenAI) assistant to explain policies to customers. The company wants to use Amazon Bedrock Guardrails to validate that the GenAI assistant ' s responses comply with company policies.Which Guardrails feature will meet this requirement?
+A company is deploying a generative AI (GenAI) assistant to explain policies to customers. The company wants to use Amazon Bedrock Guardrails to validate that the GenAI assistant ' s responses comply with company policies. Which Guardrails feature will meet this requirement?
 
 - [ ] A) Content filters
 - [ ] B) Automated Reasoning checks
@@ -380,7 +380,7 @@ A company has installed a security camera. The company uses an ML model to evalu
 ### Question 19
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications.Which solution will meet these requirements with the LEAST effort?
+A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications. Which solution will meet these requirements with the LEAST effort?
 
 - [ ] A) Amazon Bedrock playgrounds
 - [ ] B) Amazon SageMaker Clarify
@@ -584,7 +584,7 @@ A team building a resume-screening AI assistant wants end users to understand wh
 ### Question 29
 `4.2 Transparent & Explainable AI Models` `v1.2 Focus`
 
-A financial company is creating an AI model for customer loan applications. The company wants to demonstrate the principles of human-centered design for explainable AI. Which Amazon SageMaker AI feature meets these requirements?
+To demonstrate human-centered design for explainable AI in loan applications, which SageMaker feature supports this requirement?
 
 - [ ] A) Amazon SageMaker Model Registry
 - [ ] B) Amazon SageMaker Clarify
@@ -594,9 +594,9 @@ A financial company is creating an AI model for customer loan applications. The 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `A, B, C, D`
+- **Correct Answer:** `B`
 - **Topic:** 4.2 Transparent & Explainable AI Models
-- **Explanation:** A: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | B: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | C: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | D: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability.
+- **Explanation:** A: Incorrect. Amazon SageMaker Model Registry does not satisfy the primary objective stated in the scenario. | B: Correct. Amazon SageMaker Clarify directly addresses the requirement according to AWS documentation and best practices. | C: Incorrect. Amazon SageMaker Pipelines does not satisfy the primary objective stated in the scenario. | D: Incorrect. Amazon SageMaker Feature Store does not satisfy the primary objective stated in the scenario.
 </details>
 
 ---
@@ -624,7 +624,7 @@ A company wants to build an interactive application for children that generates 
 ### Question 31
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses.Which AWS feature or resource meets these requirements?
+An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses. Which AWS feature or resource meets these requirements?
 
 - [ ] A) Amazon Bedrock Guardrails
 - [ ] B) Amazon Bedrock Agents
@@ -642,26 +642,6 @@ An ecommerce company is deploying a chatbot. The chatbot will give users the abi
 ---
 
 ### Question 32
-`4.2 Transparent & Explainable AI Models` `High Frequency`
-
-A company is developing an ML model to make loan approvals. The company must implement a solution to detect bias in the model. The company must also be able to explain the model ' s predictions.Which solution will meet these requirements?
-
-- [ ] A) Amazon SageMaker Clarify
-- [ ] B) Amazon SageMaker Data Wrangler
-- [ ] C) Amazon SageMaker Model Cards
-- [ ] D) AWS AI Service Cards
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `A`
-- **Topic:** 4.2 Transparent & Explainable AI Models
-- **Explanation:** Amazon SageMaker Clarify is a tool that helps detect bias in machine learning models and provides explainability for model predictions. It allows users to understand the factors influencing a model's predictions and assess whether the model is fair across different demographic groups. This is exactly what the company needs for detecting bias and explaining model decisions, especially for high-stakes applications like loan approvals. Bias detection: SageMaker Clarify can analyze the training data and the model's predictions to identify and mitigate bias. Explainability: It provides features for explaining the predictions made by the model, which helps users understand the reasons behind the model's decisions.
-</details>
-
----
-
-### Question 33
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A company wants to identify harmful language in the comments section of social media posts by using an ML model. The company will not use labeled data to train the model. Which strategy should the company use to identify harmful language?
@@ -681,27 +661,7 @@ A company wants to identify harmful language in the comments section of social m
 
 ---
 
-### Question 34
-`4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
-
-Which technique can a company use to lower bias and toxicity in generative AI applications during the post-processing ML lifecycle?
-
-- [ ] A) Human-in-the-loop
-- [ ] B) Data augmentation
-- [ ] C) Feature engineering
-- [ ] D) Adversarial training
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `A`
-- **Topic:** 4.1 Responsible AI Principles, Bias Detection & Guardrails
-- **Explanation:** A: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | B: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | C: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | D: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications.
-</details>
-
----
-
-### Question 35
+### Question 33
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 An AI practitioner has trained a model on a training dataset. The model performs well on the training data. However, the model does not perform well on evaluation data. What is the MOST likely cause of this issue?
@@ -721,10 +681,10 @@ An AI practitioner has trained a model on a training dataset. The model performs
 
 ---
 
-### Question 36
+### Question 34
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
-A company wants to collaborate with several research institutes to develop an AI model. The company needs standardized documentation of model version tracking and a record of model development.Which solution meets these requirements?
+A company wants to collaborate with several research institutes to develop an AI model. The company needs standardized documentation of model version tracking and a record of model development. Which solution meets these requirements?
 
 - [ ] A) Track the model changes by using Git.
 - [ ] B) Track the model changes by using Amazon Fraud Detector.
@@ -741,7 +701,27 @@ A company wants to collaborate with several research institutes to develop an AI
 
 ---
 
-### Question 37
+### Question 35
+`4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
+
+Which technique can a company use to lower bias and toxicity in generative AI applications during the post-processing ML lifecycle?
+
+- [ ] A) Human-in-the-loop
+- [ ] B) Data augmentation
+- [ ] C) Feature engineering
+- [ ] D) Adversarial training
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Topic:** 4.1 Responsible AI Principles, Bias Detection & Guardrails
+- **Explanation:** Human-in-the-loop (HITL) review (A) can be applied during post-processing (for example, using Amazon A2I or human moderation workflows) to review, filter, and mitigate bias or toxicity in generated outputs before delivery. Data augmentation (B) and feature engineering (C) occur during pre-processing, and adversarial training (D) occurs during model training.
+</details>
+
+---
+
+### Question 36
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A bank is fine-tuning a large language model (LLM) on Amazon Bedrock to assist customers with questions about their loans. The bank wants to ensure that the model does not reveal any private customer data. Which solution meets these requirements?
@@ -761,7 +741,7 @@ A bank is fine-tuning a large language model (LLM) on Amazon Bedrock to assist c
 
 ---
 
-### Question 38
+### Question 37
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 Which AWS feature records details about ML instance data for governance and reporting?
@@ -781,7 +761,7 @@ Which AWS feature records details about ML instance data for governance and repo
 
 ---
 
-### Question 39
+### Question 38
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A large retail bank wants to develop an ML system to help the risk management team decide on loan allocations for different demographics. What must the bank do to develop an unbiased ML model?
@@ -801,7 +781,7 @@ A large retail bank wants to develop an ML system to help the risk management te
 
 ---
 
-### Question 40
+### Question 39
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 Which prompting technique can protect against prompt injection attacks?
@@ -821,7 +801,7 @@ Which prompting technique can protect against prompt injection attacks?
 
 ---
 
-### Question 41
+### Question 40
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 A company is deploying AI/ML models by using AWS services. The company wants to offer transparency into the models’ decision-making processes and provide explanations for the model outputs. Which AWS service or feature meets these requirements?
@@ -841,7 +821,7 @@ A company is deploying AI/ML models by using AWS services. The company wants to 
 
 ---
 
-### Question 42
+### Question 41
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A company is integrating AI into its employee recruitment and hiring solution. The company wants to mitigate bias risks and ensure responsible AI practices while prioritizing equitable hiring decisions. Which core dimensions of responsible AI should the company consider? (Choose two.)
@@ -862,7 +842,7 @@ A company is integrating AI into its employee recruitment and hiring solution. T
 
 ---
 
-### Question 43
+### Question 42
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 An AI practitioner is building an ML model. The AI practitioner wants to provide model transparency and explainability to stakeholders. Which solution will meet these requirements?
@@ -882,7 +862,7 @@ An AI practitioner is building an ML model. The AI practitioner wants to provide
 
 ---
 
-### Question 44
+### Question 43
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 20. A company is building a contact center application and wants to gain insights from customer conversations. The company wants to analyze and extract key information from the audio of the customer calls. Which solution meets these requirements?
@@ -902,10 +882,10 @@ An AI practitioner is building an ML model. The AI practitioner wants to provide
 
 ---
 
-### Question 45
+### Question 44
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
-A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application.The company needs to select datasets to assess the quality of the AI model ' s behavior.Which type of datasets will meet these requirements?
+A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application. The company needs to select datasets to assess the quality of the AI model ' s behavior. Which type of datasets will meet these requirements?
 
 - [ ] A) Curated datasets that have had all outliers and correlations removed
 - [ ] B) Synthetic datasets that have been generated by the newest FM
@@ -922,10 +902,10 @@ A company is building an AI application to automate business processes. The comp
 
 ---
 
-### Question 46
+### Question 45
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
-A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines.Which solution will meet these requirements?
+A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines. Which solution will meet these requirements?
 
 - [ ] A) Amazon SageMaker Catalog
 - [ ] B) Amazon SageMaker Clarify
@@ -942,10 +922,10 @@ A company is using Amazon SageMaker AI to develop AI/ML solutions. The company m
 
 ---
 
-### Question 47
+### Question 46
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
-A financial services company is deploying an AI customer support system to handle product inquiries. As the company adds new products and updates policies, the system must continue operating effectively without requiring rebuilding.Which AI characteristic is required for this use case?
+A financial services company is deploying an AI customer support system to handle product inquiries. As the company adds new products and updates policies, the system must continue operating effectively without requiring rebuilding. Which AI characteristic is required for this use case?
 
 - [ ] A) Consistency across interaction channels
 - [ ] B) Adaptability to incorporate updated information
@@ -962,7 +942,7 @@ A financial services company is deploying an AI customer support system to handl
 
 ---
 
-### Question 48
+### Question 47
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 Which component of Amazon Bedrock Studio can help secure the content that AI systems generate?
@@ -982,7 +962,7 @@ Which component of Amazon Bedrock Studio can help secure the content that AI sys
 
 ---
 
-### Question 49
+### Question 48
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 A financial institution is building an AI solution to make loan approval decisions by using a foundation model (FM). For security and audit purposes, the company needs the AI solution's decisions to be explainable. Which factor relates to the explainability of the AI solution's decisions?
@@ -1002,7 +982,7 @@ A financial institution is building an AI solution to make loan approval decisio
 
 ---
 
-### Question 50
+### Question 49
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 An ML research team develops custom ML models. The model artifacts are shared with other teams for integration into products and services. The ML team retains the model training code and data. The ML team wants to build a mechanism that the ML team can use to audit models. Which solution should the ML team use when publishing the custom ML models?
@@ -1022,7 +1002,7 @@ An ML research team develops custom ML models. The model artifacts are shared wi
 
 ---
 
-### Question 51
+### Question 50
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A company uses Amazon Bedrock for its generative AI application. The company wants to use Amazon Bedrock Guardrails to detect and filter harmful user inputs and model-generated outputs. Which content categories can the guardrails filter? (Choose two.)
@@ -1043,7 +1023,7 @@ A company uses Amazon Bedrock for its generative AI application. The company wan
 
 ---
 
-### Question 52
+### Question 51
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A medical company wants to modernize its onsite information processing application. The company wants to use generative AI to respond to medical questions from patients. Which AWS service should the company use to ensure responsible AI for the application?
@@ -1063,7 +1043,7 @@ A medical company wants to modernize its onsite information processing applicati
 
 ---
 
-### Question 53
+### Question 52
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A financial company is using AI systems to obtain customer credit scores as part of the loan application process. The company wants to expand to a new market in a different geographic area. The company must ensure that it can operate in that geographic area. Which compliance laws should the company review?
@@ -1083,7 +1063,7 @@ A financial company is using AI systems to obtain customer credit scores as part
 
 ---
 
-### Question 54
+### Question 53
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A company is building a new generative AI chatbot. The chatbot uses an Amazon Bedrock foundation model (FM) to generate responses. During testing, the company notices that the chatbot is prone to prompt injection attacks. What can the company do to secure the chatbot with the LEAST implementation effort?
@@ -1103,7 +1083,7 @@ A company is building a new generative AI chatbot. The chatbot uses an Amazon Be
 
 ---
 
-### Question 55
+### Question 54
 `4.2 Transparent & Explainable AI Models` `High Frequency`
 
 A company has developed an ML model to approve or reject loan applications. The model's decision-making process must be transparent and explainable to comply with regulatory requirements. The company must document the decision-making process for audit purposes. Which solution will meet these requirements?
@@ -1123,7 +1103,7 @@ A company has developed an ML model to approve or reject loan applications. The 
 
 ---
 
-### Question 56
+### Question 55
 `4.1 Responsible AI Principles, Bias Detection & Guardrails` `High Frequency`
 
 A company is using AI to improve its services. The company needs to ensure that the AI system is fair and explainable. The company wants to require training for members of the AI system development team. Which training will meet these requirements?
@@ -1143,7 +1123,7 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 ---
 
-### Question 57
+### Question 56
 `4.2 Transparent & Explainable AI Models`
 
 15. A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company's brand voice and messaging requirements. Which solution meets these requirements?
@@ -1163,7 +1143,7 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 ---
 
-### Question 58
+### Question 57
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 17. A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur. Which solution meets these requirements?
@@ -1183,7 +1163,7 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 ---
 
-### Question 59
+### Question 58
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 9. An AI practitioner is using a large language model (LLM) to create content for marketing campaigns. The generated content sounds plausible and factual but is incorrect. Which problem is the LLM having?
@@ -1203,10 +1183,10 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 ---
 
-### Question 60
+### Question 59
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
-A company created an AI voice model that is based on a popular presenter. The company is using the model to create advertisements. However, the presenter did not consent to the use of his voice for the model. The presenter demands that the company stop the advertisements.Which challenge of working with generative AI does this scenario demonstrate?
+A company created an AI voice model that is based on a popular presenter. The company is using the model to create advertisements. However, the presenter did not consent to the use of his voice for the model. The presenter demands that the company stop the advertisements. Which challenge of working with generative AI does this scenario demonstrate?
 
 - [ ] A) Intellectual property (IP) infringement
 - [ ] B) Lack of transparency
@@ -1223,10 +1203,10 @@ A company created an AI voice model that is based on a popular presenter. The co
 
 ---
 
-### Question 61
+### Question 60
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
-A company is building an application. The application will use a large language model (LLM) to generate citations for documents and check for plagiarized content.Which risk is the company trying to mitigate by using this application?
+A company is building an application. The application will use a large language model (LLM) to generate citations for documents and check for plagiarized content. Which risk is the company trying to mitigate by using this application?
 
 - [ ] A) Intellectual property infringement
 - [ ] B) Response manipulation
@@ -1243,7 +1223,7 @@ A company is building an application. The application will use a large language 
 
 ---
 
-### Question 62
+### Question 61
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 A company is developing a new image classification model by using a dataset of photos. The dataset must follow the AWS principles of responsible AI.Which characteristics should the dataset have to meet this requirement?
@@ -1263,10 +1243,10 @@ A company is developing a new image classification model by using a dataset of p
 
 ---
 
-### Question 63
+### Question 62
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
-A company wants to build a customer-facing generative AI application. The application must block or mask sensitive information. The application must also detect hallucinations.Which solution will meet these requirements with the LEAST operational overhead?
+A company wants to build a customer-facing generative AI application. The application must block or mask sensitive information. The application must also detect hallucinations. Which solution will meet these requirements with the LEAST operational overhead?
 
 - [ ] A) Use AWS Lambda functions to build a policy evaluator.
 - [ ] B) Select a foundation model (FM) that includes policies that remove harmful content by default.
@@ -1283,10 +1263,10 @@ A company wants to build a customer-facing generative AI application. The applic
 
 ---
 
-### Question 64
+### Question 63
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
-A company wants to use an AI model to generate labels for online news articles that the company publishes. The company selects a foundation model (FM) instead of a conventional ML model for this task.What is one advantage of using an FM instead of a conventional ML model to meet this requirement?
+A company wants to use an AI model to generate labels for online news articles that the company publishes. The company selects a foundation model (FM) instead of a conventional ML model for this task. What is one advantage of using an FM instead of a conventional ML model to meet this requirement?
 
 - [ ] A) An FM does not require training.
 - [ ] B) An FM is smaller and faster.
@@ -1303,7 +1283,7 @@ A company wants to use an AI model to generate labels for online news articles t
 
 ---
 
-### Question 65
+### Question 64
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 A machine learning team is performing a responsible-AI bias and fairness evaluation for a loan-approval model before and after it goes live. Arrange the following activities in the correct order, from first to last.
@@ -1324,10 +1304,10 @@ A machine learning team is performing a responsible-AI bias and fairness evaluat
 
 ---
 
-### Question 66
+### Question 65
 `4.2 Transparent & Explainable AI Models`
 
-A software company has deployed an AI model to translate paragraphs of text into a user ' s chosen language. The model can produce a confidence score for the translations. The company wants to incorporate its employees into a review process to validate and improve the model ' s translations.Which AWS solution will meet these requirements?
+A software company has deployed an AI model to translate paragraphs of text into a user ' s chosen language. The model can produce a confidence score for the translations. The company wants to incorporate its employees into a review process to validate and improve the model ' s translations. Which AWS solution will meet these requirements?
 
 - [ ] A) Amazon SageMaker Clarify
 - [ ] B) Amazon Augmented AI (Amazon A2I)
@@ -1344,10 +1324,10 @@ A software company has deployed an AI model to translate paragraphs of text into
 
 ---
 
-### Question 67
+### Question 66
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
-An AI practitioner is using an Amazon SageMaker notebook to train an ML prediction model for fraud detection. The company wants the model to be accurate for an unseen dataset.Which two characteristics does the AI practitioner want the model to have?
+An AI practitioner is using an Amazon SageMaker notebook to train an ML prediction model for fraud detection. The company wants the model to be accurate for an unseen dataset. Which two characteristics does the AI practitioner want the model to have?
 
 - [ ] A) High variance / high bias
 - [ ] B) High variance / low bias
@@ -1364,7 +1344,7 @@ An AI practitioner is using an Amazon SageMaker notebook to train an ML predicti
 
 ---
 
-### Question 68
+### Question 67
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 Which term is an example of output vulnerability?
@@ -1384,7 +1364,7 @@ Which term is an example of output vulnerability?
 
 ---
 
-### Question 69
+### Question 68
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 A healthcare organization uses an ML model to flag abnormal lab results. To ensure responsible AI practices, it wants medical professionals to review any prediction the model is uncertain about before the result is sent to patients. Which AWS service meets this requirement?
@@ -1404,7 +1384,7 @@ A healthcare organization uses an ML model to flag abnormal lab results. To ensu
 
 ---
 
-### Question 70
+### Question 69
 `4.1 Responsible AI Principles, Bias Detection & Guardrails`
 
 A publishing company uses a generative AI model to create illustrations for its books. The company discovers that some generated images closely resemble copyrighted artwork from other publishers. Which responsible AI concern does this represent?
@@ -1420,6 +1400,26 @@ A publishing company uses a generative AI model to create illustrations for its 
 - **Correct Answer:** `B`
 - **Topic:** 4.1 Responsible AI Principles, Bias Detection & Guardrails
 - **Explanation:** When a generative AI model produces outputs that closely resemble copyrighted works, it raises the risk of intellectual property infringement, which is a legal risk of working with generative AI that companies must address through proper data curation and output review. Model hallucination refers to generating plausible but factually incorrect content, not reproducing existing copyrighted material. Data drift describes changes in input data patterns over time. Overfitting means a model memorizes training data too closely and generalizes poorly, which is a different technical problem from IP infringement.
+</details>
+
+---
+
+### Question 70
+`4.2 Transparent & Explainable AI Models`
+
+A company deployed a generative AI model for customer segmentation, and it has run in production for a long time. The team now notices inconsistent responses and wants to evaluate the model for bias and drift. Which AWS service or feature meets this requirement?
+
+- [ ] A) Amazon SageMaker Feature Store
+- [ ] B) Amazon SageMaker Clarify
+- [ ] C) Amazon SageMaker Model Monitor
+- [ ] D) Amazon SageMaker Model Cards
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `C`
+- **Topic:** 4.2 Transparent & Explainable AI Models
+- **Explanation:** Amazon SageMaker Model Monitor continuously collects data from a deployed model and detects data drift, concept drift, and shifts in bias over time, so it can surface the inconsistencies appearing in the long-running segmentation model. Amazon SageMaker Clarify measures bias and explainability at a point in time rather than continuously monitoring production. Amazon SageMaker Feature Store manages features, and Amazon SageMaker Model Cards document model details; neither monitors a model for drift.
 </details>
 
 ---

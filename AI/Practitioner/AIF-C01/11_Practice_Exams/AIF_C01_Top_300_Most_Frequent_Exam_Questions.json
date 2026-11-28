@@ -1,7 +1,7 @@
 [
   {
     "id": "AIF-Q0007",
-    "prompt": "A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months.Which AWS solution should the company use to automate the generation of graphs?",
+    "prompt": "A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months. Which AWS solution should the company use to automate the generation of graphs?",
     "choices": [
       "A) Amazon Q in Amazon EC2",
       "B) Amazon Q Developer",
@@ -89,7 +89,7 @@
   },
   {
     "id": "AIF-Q0001",
-    "prompt": "A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly.Which evaluation metric should the company use to measure the model ' s performance?",
+    "prompt": "A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly. Which evaluation metric should the company use to measure the model ' s performance?",
     "choices": [
       "A) R-squared score",
       "B) Accuracy",
@@ -133,7 +133,7 @@
   },
   {
     "id": "AIF-Q0003",
-    "prompt": "A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images.Which solution will meet these requirements?",
+    "prompt": "A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images. Which solution will meet these requirements?",
     "choices": [
       "A) Implement moderation APIs.",
       "B) Retrain the model with a general public dataset.",
@@ -155,7 +155,7 @@
   },
   {
     "id": "AIF-Q0006",
-    "prompt": "An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort.Which strategy meets these requirements?",
+    "prompt": "An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort. Which strategy meets these requirements?",
     "choices": [
       "A) Object detection",
       "B) Anomaly detection",
@@ -199,7 +199,7 @@
   },
   {
     "id": "AIF-Q0012",
-    "prompt": "A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions.Which type of data should the company collect for this task?",
+    "prompt": "A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions. Which type of data should the company collect for this task?",
     "choices": [
       "A) Tabular data",
       "B) Text data",
@@ -221,7 +221,7 @@
   },
   {
     "id": "AIF-Q0032",
-    "prompt": "A manufacturing company wants to create product descriptions in multiple languages.Which AWS service will automate this task?",
+    "prompt": "A manufacturing company wants to create product descriptions in multiple languages. Which AWS service will automate this task?",
     "choices": [
       "A) Amazon Translate",
       "B) Amazon Transcribe",
@@ -317,7 +317,7 @@
       "D) Cost"
     ],
     "answer": "A",
-    "explanation": "A: Correct. Aligns with exam competency: Identify hallucinations in AI-generated outputs. | B: Incorrect. Does not fulfill the core requirement: Identify hallucinations in AI-generated outputs. | C: Incorrect. Does not fulfill the core requirement: Identify hallucinations in AI-generated outputs. | D: Incorrect. Does not fulfill the core requirement: Identify hallucinations in AI-generated outputs.",
+    "explanation": "Hallucinations (A) occur when a generative AI model produces fabricated, inaccurate, or non-factual outputs (such as incorrect budget figures) that appear plausible. Safety (B) refers to preventing harmful content, interpretability (C) refers to understanding how a model reaches decisions, and cost (D) refers to compute/API spend.",
     "domain": 1,
     "domain_name": "Fundamentals of AI and ML",
     "topic": "1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms",
@@ -507,7 +507,7 @@
   },
   {
     "id": "AIF-Q0004",
-    "prompt": "A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing.Which AWS service meets this requirement?",
+    "prompt": "A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing. Which AWS service meets this requirement?",
     "choices": [
       "A) Amazon Textract",
       "B) Amazon Personalize",
@@ -529,7 +529,7 @@
   },
   {
     "id": "AIF-Q0008",
-    "prompt": "A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise.Which ML model type meets these requirements?",
+    "prompt": "A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise. Which ML model type meets these requirements?",
     "choices": [
       "A) Logistic regression model",
       "B) Deep learning model built on principal components",
@@ -537,7 +537,7 @@
       "D) Neural network"
     ],
     "answer": "A",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | B: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | C: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | D: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts.",
+    "explanation": "Logistic regression (A) is an intrinsically interpretable linear classification model where each input feature has an explicit coefficient (weight) that domain experts can directly inspect and adjust. Deep learning models built on principal components (B) and neural networks (D) are black-box models whose internal weights are not directly interpretable or manually tunable by business users. K-nearest neighbors (C) is a non-parametric instance-based algorithm that does not learn explicit feature weights.",
     "domain": 1,
     "domain_name": "Fundamentals of AI and ML",
     "topic": "1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms",
@@ -551,7 +551,7 @@
   },
   {
     "id": "AIF-Q0009",
-    "prompt": "A company wants to build and deploy ML models on AWS without writing any code.Which AWS service or feature meets these requirements?",
+    "prompt": "A company wants to build and deploy ML models on AWS without writing any code. Which AWS service or feature meets these requirements?",
     "choices": [
       "A) Amazon SageMaker Canvas",
       "B) Amazon Rekognition",
@@ -595,7 +595,7 @@
   },
   {
     "id": "AIF-Q0015",
-    "prompt": "A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy.Which solution meets these requirements?",
+    "prompt": "A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy. Which solution meets these requirements?",
     "choices": [
       "A) Use Amazon SageMaker AI and iterate with the most recent data.",
       "B) Use Amazon Personalize and iterate with historical data.",
@@ -625,7 +625,7 @@
       "D) Use unsupervised learning."
     ],
     "answer": "B",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | B: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | C: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | D: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task.",
+    "explanation": "Transfer learning (B) reuses knowledge from an existing pre-trained model and adapts it to a new, related task, avoiding the cost and time of training from scratch. Changing the number of epochs (A, C) only adjusts training iterations, and unsupervised learning (D) discovers patterns in unlabeled data rather than adapting pre-trained models.",
     "domain": 1,
     "domain_name": "Fundamentals of AI and ML",
     "topic": "1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms",
@@ -815,7 +815,7 @@
   },
   {
     "id": "AIF-Q0024",
-    "prompt": "A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent.Which evaluation metric meets these requirements?",
+    "prompt": "A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent. Which evaluation metric meets these requirements?",
     "choices": [
       "A) Recall",
       "B) Accuracy",
@@ -969,7 +969,7 @@
   },
   {
     "id": "AIF-Q0029",
-    "prompt": "A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks.Which service will meet these requirements?",
+    "prompt": "A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks. Which service will meet these requirements?",
     "choices": [
       "A) Amazon Lex",
       "B) Amazon Rekognition",
@@ -1102,7 +1102,7 @@
   },
   {
     "id": "AIF-Q0040",
-    "prompt": "A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights.Which AWS service can the company use to meet this requirement?",
+    "prompt": "A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights. Which AWS service can the company use to meet this requirement?",
     "choices": [
       "A) Amazon Lex",
       "B) Amazon Comprehend",
@@ -1124,7 +1124,7 @@
   },
   {
     "id": "AIF-Q0049",
-    "prompt": "A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions.Which approach will meet these requirements?",
+    "prompt": "A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions. Which approach will meet these requirements?",
     "choices": [
       "A) Understand patterns by providing data visualization.",
       "B) Tune the model’s hyperparameters.",
@@ -1154,7 +1154,7 @@
       "D) Precision"
     ],
     "answer": "B",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | B: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | C: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | D: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality.",
+    "explanation": "BLEU (Bilingual Evaluation Understudy) (B) is the standard metric for evaluating machine translation quality by comparing n-gram overlap between machine-translated text and human reference translations. ROUGE (A) is primarily used for text summarization rather than translation, while AUC (C) and Precision (D) evaluate classification models.",
     "domain": 1,
     "domain_name": "Fundamentals of AI and ML",
     "topic": "1.3 AI/ML Development Lifecycle, MLOps & ML Metrics",
@@ -1565,7 +1565,7 @@
   },
   {
     "id": "AIF-Q0429",
-    "prompt": "A company wants to use language models to create an application for inference on edge devices. The inference must have the lowest latency possible.Which solution will meet these requirements?",
+    "prompt": "A company wants to use language models to create an application for inference on edge devices. The inference must have the lowest latency possible. Which solution will meet these requirements?",
     "choices": [
       "A) Deploy optimized small language models (SLMs) on edge devices.",
       "B) Deploy optimized large language models (LLMs) on edge devices.",
@@ -1587,7 +1587,7 @@
   },
   {
     "id": "AIF-Q0428",
-    "prompt": "A company wants to use generative AI to increase developer productivity and software development. The company wants to use Amazon Q Developer.What can Amazon Q Developer do to help the company meet these requirements?",
+    "prompt": "A company wants to use generative AI to increase developer productivity and software development. The company wants to use Amazon Q Developer. What can Amazon Q Developer do to help the company meet these requirements?",
     "choices": [
       "A) Create software snippets, reference tracking, and open-source license tracking.",
       "B) Run an application without provisioning or managing servers.",
@@ -1653,7 +1653,7 @@
   },
   {
     "id": "AIF-Q0439",
-    "prompt": "A company is developing an editorial assistant application that uses generative AI. During the pilot phase, usage is low and application performance is not a concern. The company cannot predict application usage after the application is fully deployed and wants to minimize application costs.Which solution will meet these requirements?",
+    "prompt": "A company is developing an editorial assistant application that uses generative AI. During the pilot phase, usage is low and application performance is not a concern. The company cannot predict application usage after the application is fully deployed and wants to minimize application costs. Which solution will meet these requirements?",
     "choices": [
       "A) Use GPU-powered Amazon EC2 instances.",
       "B) Use Amazon Bedrock with Provisioned Throughput.",
@@ -2026,22 +2026,22 @@
     ]
   },
   {
-    "id": "AIF-Q0700",
-    "prompt": "[AI and ML Concepts] A company is using a generative AI model to develop a digital assistant. The model's responses occasionally include undesirable and potentially harmful content. Select the correct Amazon Bedrock filter policy from the following list for each mitigation action. Each filter policy should be selected one time. (Select FOUR.) • Content filters • Contextual grounding check • Denied topics • Word filters Answer:",
+    "id": "AIF-Q0430",
+    "prompt": "A law firm wants to build an AI application by using large language models (LLMs). The application will read legal documents and extract key points from the documents. Which solution meets these requirements?",
     "choices": [
-      "A) Content filters",
-      "B) Contextual grounding check",
-      "C) Denied topics",
-      "D) Word filters"
+      "A) Build an automatic named entity recognition system.",
+      "B) Create a recommendation engine.",
+      "C) Develop a summarization chatbot.",
+      "D) Develop a multi-language translation system."
     ],
-    "answer": "A, B, D",
-    "explanation": "A: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | B: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | C: Incorrect. Does not fulfill the core requirement: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | D: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements.",
+    "answer": "C",
+    "explanation": "Explanation: A summarization chatbot is ideal for extracting key points from legal documents. Large language models (LLMs) can be used to summarize complex texts, such as legal documents, making them more accessible and understandable. Option C (Correct): \"Develop a summarization chatbot\": This is the correct answer because a summarization chatbot uses LLMs to condense and extract key information from text, which is precisely the requirement for reading and summarizing legal documents. Option A: \"Build an automatic named entity recognition system\" is incorrect because it focuses on identifying specific entities, not summarizing documents. Option B: \"Create a recommendation engine\" is incorrect as it is used to suggest products or content, not summarize text. Option D: \"Develop a multi-language translation system\" is incorrect because translation is unrelated to summarizing text. AWS AI Practitioner Reference: Using LLMs for Text Summarization on AWS: AWS supports developing summarization tools using its AI services, including Amazon Bedrock.",
     "domain": 2,
     "domain_name": "Fundamentals of Generative AI",
-    "topic": "2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs",
-    "point_tested": "point:rai_bedrock_guardrails",
-    "importance_tier": "Supplementary",
-    "corroboration_count": 1,
+    "topic": "2.2 GenAI Capabilities, Limitations & Business Value Metrics",
+    "point_tested": "point:aws_managed_ai_translate_lex_personalize",
+    "importance_tier": "Core High-Priority",
+    "corroboration_count": 9,
     "relevance_status": "In-Scope v1.2",
     "sources": [
       "Verified Practice Set"
@@ -2138,7 +2138,7 @@
   },
   {
     "id": "AIF-Q0432",
-    "prompt": "An education company wants to build a private tutor application. The application will give users the ability to enter text or provide a picture of a question. The application will respond with a written answer and an explanation of the written answer.Which model type meets these requirements?",
+    "prompt": "An education company wants to build a private tutor application. The application will give users the ability to enter text or provide a picture of a question. The application will respond with a written answer and an explanation of the written answer. Which model type meets these requirements?",
     "choices": [
       "A) Computer vision model",
       "B) Multimodal LLM",
@@ -2204,7 +2204,7 @@
   },
   {
     "id": "AIF-Q0445",
-    "prompt": "A company wants to learn about generative AI applications in an experimental environment.Which solution will meet this requirement MOST cost-effectively?",
+    "prompt": "A company wants to learn about generative AI applications in an experimental environment. Which solution will meet this requirement MOST cost-effectively?",
     "choices": [
       "A) Amazon Q Developer",
       "B) Amazon SageMaker JumpStart",
@@ -2359,7 +2359,7 @@
   },
   {
     "id": "AIF-Q0465",
-    "prompt": "A company uses an Amazon Bedrock foundation model (FM) to summarize documents for an internal use case. The company trained a custom model in Amazon Bedrock to improve the quality of the model’s summarizations. The company needs a solution to use the customized model on Amazon Bedrock.Which solution will meet this requirement?",
+    "prompt": "A company uses an Amazon Bedrock foundation model (FM) to summarize documents for an internal use case. The company trained a custom model in Amazon Bedrock to improve the quality of the model’s summarizations. The company needs a solution to use the customized model on Amazon Bedrock. Which solution will meet this requirement?",
     "choices": [
       "A) Purchase Provisioned Throughput for the custom model.",
       "B) Deploy the custom model in an Amazon SageMaker AI endpoint for real-time inference.",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "AIF-Q0534",
-    "prompt": "An airline company wants to use a generative AI model to convert a flight booking system from one coding language into another coding language. The company must select a model for this task.Which criteria should the company use to select the correct generative AI model for this task?",
+    "prompt": "An airline company wants to use a generative AI model to convert a flight booking system from one coding language into another coding language. The company must select a model for this task. Which criteria should the company use to select the correct generative AI model for this task?",
     "choices": [
       "A) Syntax, semantic understanding, and code optimization capabilities",
       "B) Code generation speed and error handling capabilities",
@@ -2909,7 +2909,7 @@
   },
   {
     "id": "AIF-Q0986",
-    "prompt": "A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations.Which solution will meet these requirements?",
+    "prompt": "A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations. Which solution will meet these requirements?",
     "choices": [
       "A) Human-in-the-loop validation by using Amazon SageMaker Ground Truth Plus",
       "B) Data augmentation by using an Amazon Bedrock knowledge base",
@@ -2961,7 +2961,7 @@
       "D) Refusal"
     ],
     "answer": "B",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | B: Correct. Aligns with exam competency: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | C: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | D: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses.",
+    "explanation": "Completeness (B) is the built-in Amazon Bedrock LLM-as-a-judge evaluation metric that assesses how thoroughly a response addresses all parts of the user's prompt or question. ROUGE (A) is a statistical n-gram overlap metric, Following instructions (C) checks adherence to explicit formatting/behavioral instructions, and Refusal (D) checks whether the model appropriately declined unsafe or out-of-scope requests.",
     "domain": 3,
     "domain_name": "Applications of Foundation Models",
     "topic": "3.4 FM & AI Application Performance Evaluation",
@@ -3327,7 +3327,7 @@
   },
   {
     "id": "AIF-Q1000",
-    "prompt": "A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements.Which solution meets these requirements?",
+    "prompt": "A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements. Which solution meets these requirements?",
     "choices": [
       "A) Optimize the model ' s architecture and hyperparameters to improve the model ' s overall performance.",
       "B) Increase the model ' s complexity by adding more layers to the model ' s architecture.",
@@ -3349,7 +3349,7 @@
   },
   {
     "id": "AIF-Q1009",
-    "prompt": "A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process.Which prompt engineering technique meets these requirements?",
+    "prompt": "A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process. Which prompt engineering technique meets these requirements?",
     "choices": [
       "A) Few-shot prompting",
       "B) Zero-shot prompting",
@@ -3968,7 +3968,7 @@
   },
   {
     "id": "AIF-Q1001",
-    "prompt": "An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data.Which technique will improve the model ' s accuracy?",
+    "prompt": "An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data. Which technique will improve the model ' s accuracy?",
     "choices": [
       "A) Transfer learning",
       "B) Federated learning",
@@ -4012,7 +4012,7 @@
   },
   {
     "id": "AIF-Q1003",
-    "prompt": "A bank is building a chatbot to answer customer questions about opening a bank account. The chatbot will use public bank documents to generate responses. The company will use Amazon Bedrock and prompt engineering to improve the chatbot ' s responses.Which prompt engineering technique meets these requirements?",
+    "prompt": "A bank is building a chatbot to answer customer questions about opening a bank account. The chatbot will use public bank documents to generate responses. The company will use Amazon Bedrock and prompt engineering to improve the chatbot ' s responses. Which prompt engineering technique meets these requirements?",
     "choices": [
       "A) Complexity-based prompting",
       "B) Zero-shot prompting",
@@ -4144,7 +4144,7 @@
   },
   {
     "id": "AIF-Q1069",
-    "prompt": "A financial company stores patterns of fraudulent behavior in a database. The company uses this data to conduct investigations.The company wants to use a graph-based ML solution to develop an AI tool that helps with these investigations.Which AWS service will meet these requirements?",
+    "prompt": "A financial company stores patterns of fraudulent behavior in a database. The company uses this data to conduct investigations. The company wants to use a graph-based ML solution to develop an AI tool that helps with these investigations. Which AWS service will meet these requirements?",
     "choices": [
       "A) Amazon OpenSearch Service",
       "B) Amazon Aurora",
@@ -4341,22 +4341,22 @@
     ]
   },
   {
-    "id": "AIF-Q1221",
-    "prompt": "Match each foundation model evaluation metric to what it primarily measures. Pair each metric on the left with the correct description on the right.",
+    "id": "AIF-Q0985",
+    "prompt": "A company is using a pre-trained large language model (LLM) to build a chatbot for product recommendations. The company needs the LLM outputs to be short and written in a specific language. Which solution will align the LLM response quality with the company ' s expectations?",
     "choices": [
-      "A) ROUGE",
-      "B) BLEU",
-      "C) BERTScore",
-      "D) Perplexity"
+      "A) Adjust the prompt.",
+      "B) Choose an LLM of a different size.",
+      "C) Increase the temperature.",
+      "D) Increase the Top K value."
     ],
-    "answer": "{\"A\": \"3\", \"B\": \"1\", \"C\": \"4\", \"D\": \"2\"}",
-    "explanation": "ROUGE is recall-oriented and is the standard choice for summarization, while BLEU emphasizes n-gram precision against references and is the classic machine translation metric, so these two are easy to swap if you only remember that both use n-gram overlap. BERTScore moves beyond exact token matching by comparing contextual embeddings to capture semantic similarity, and perplexity is an intrinsic measure of how confidently a model predicts the next token, where lower is better. The key distinction is overlap-based metrics (ROUGE and BLEU) versus an embedding-based one (BERTScore) versus an intrinsic probability measure (perplexity). A tempting error is to assume a higher perplexity signals a better model, but perplexity reflects uncertainty, so lower values indicate stronger next-token prediction.",
+    "answer": "A",
+    "explanation": "Explanation: Adjusting the prompt is the correct solution to align the LLM outputs with the company's expectations for short, specific language responses. Adjust the Prompt: Modifying the prompt can guide the LLM to produce outputs that are shorter and tailored to the desired language. A well-crafted prompt can provide specific instructions to the model, such as \"Answer in a short sentence in Spanish.\" Why Option A is Correct: Control Over Output: Adjusting the prompt allows for direct control over the style, length, and language of the LLM outputs. Flexibility: Prompt engineering is a flexible approach to refining the model’s behavior without modifying the model itself. Why Other Options are Incorrect: B. Choose an LLM of a different size: The model size does not directly impact the response length or language. C. Increase the temperature: Increases randomness in responses but does not ensure brevity or specific language. D. Increase the Top K value: Affects diversity in model output but does not align directly with response length or language specificity.",
     "domain": 3,
     "domain_name": "Applications of Foundation Models",
-    "topic": "3.4 FM & AI Application Performance Evaluation",
-    "point_tested": "point:fm_evaluation_metrics_rouge_bleu_bertscore",
-    "importance_tier": "Standard Blueprint",
-    "corroboration_count": 2,
+    "topic": "3.1 FM Design Considerations, RAG, Vector DBs & Agents",
+    "point_tested": "point:aws_managed_ai_translate_lex_personalize",
+    "importance_tier": "Core High-Priority",
+    "corroboration_count": 11,
     "relevance_status": "In-Scope v1.2",
     "sources": [
       "Verified Practice Set"
@@ -4437,8 +4437,8 @@
       "C) Configure AWS PrivateLink endpoints for the Amazon Bedrock API endpoints in the VPC that SageMaker Studio is connected to.",
       "D) Configure a new VPC for the Amazon Bedrock usage. Register the VPCs as peers."
     ],
-    "answer": "B, C",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Configure private VPC connectivity from Amazon SageMaker Studio to Amazon Bedrock using AWS PrivateLink interface endpoints. | B: Correct. Aligns with exam competency: Configure private VPC connectivity from Amazon SageMaker Studio to Amazon Bedrock using AWS PrivateLink interface endpoints. | C: Correct. Aligns with exam competency: Configure private VPC connectivity from Amazon SageMaker Studio to Amazon Bedrock using AWS PrivateLink interface endpoints. | D: Incorrect. Does not fulfill the core requirement: Configure private VPC connectivity from Amazon SageMaker Studio to Amazon Bedrock using AWS PrivateLink interface endpoints.",
+    "answer": "C",
+    "explanation": "Configuring AWS PrivateLink interface VPC endpoints for Amazon Bedrock (C) ensures that API traffic from Amazon SageMaker Studio to Amazon Bedrock stays privately within the AWS network and traverses the company's VPC without crossing the public internet. IAM (A) controls authorization rather than network routing, Amazon Macie (B) discovers sensitive data in S3 (it is not a network proxy), and Amazon Bedrock is a managed AWS service that does not run in a customer-created peered VPC (D).",
     "domain": 3,
     "domain_name": "Applications of Foundation Models",
     "topic": "3.1 FM Design Considerations, RAG, Vector DBs & Agents",
@@ -4805,7 +4805,7 @@
   },
   {
     "id": "AIF-Q1569",
-    "prompt": "A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements.Which solution will meet these requirements?",
+    "prompt": "A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements. Which solution will meet these requirements?",
     "choices": [
       "A) Configure security and compliance by using Amazon Inspector.",
       "B) Generate simple metrics, reports, and examples by using Amazon SageMaker Clarify.",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "AIF-Q1566",
-    "prompt": "A company built a deep learning model for object detection and deployed the model to production.Which AI process occurs when the model analyzes a new image to identify objects?",
+    "prompt": "A company built a deep learning model for object detection and deployed the model to production. Which AI process occurs when the model analyzes a new image to identify objects?",
     "choices": [
       "A) Training",
       "B) Inference",
@@ -4871,7 +4871,7 @@
   },
   {
     "id": "AIF-Q1571",
-    "prompt": "An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model.Which technique will solve the problem?",
+    "prompt": "An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model. Which technique will solve the problem?",
     "choices": [
       "A) Data augmentation for imbalanced classes",
       "B) Model monitoring for class distribution",
@@ -4893,7 +4893,7 @@
   },
   {
     "id": "AIF-Q1570",
-    "prompt": "A student at a university is copying content from generative AI to write essays.Which challenge of responsible generative AI does this scenario represent?",
+    "prompt": "A student at a university is copying content from generative AI to write essays. Which challenge of responsible generative AI does this scenario represent?",
     "choices": [
       "A) Toxicity",
       "B) Hallucinations",
@@ -4983,7 +4983,7 @@
   },
   {
     "id": "AIF-Q1578",
-    "prompt": "A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications.Which solution will meet these requirements with the LEAST effort?",
+    "prompt": "A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications. Which solution will meet these requirements with the LEAST effort?",
     "choices": [
       "A) Amazon Bedrock playgrounds",
       "B) Amazon SageMaker Clarify",
@@ -5049,7 +5049,7 @@
   },
   {
     "id": "AIF-Q1589",
-    "prompt": "An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses.Which AWS feature or resource meets these requirements?",
+    "prompt": "An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses. Which AWS feature or resource meets these requirements?",
     "choices": [
       "A) Amazon Bedrock Guardrails",
       "B) Amazon Bedrock Agents",
@@ -5079,7 +5079,7 @@
       "D) Adversarial training"
     ],
     "answer": "A",
-    "explanation": "A: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | B: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | C: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | D: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications.",
+    "explanation": "Human-in-the-loop (HITL) review (A) can be applied during post-processing (for example, using Amazon A2I or human moderation workflows) to review, filter, and mitigate bias or toxicity in generated outputs before delivery. Data augmentation (B) and feature engineering (C) occur during pre-processing, and adversarial training (D) occurs during model training.",
     "domain": 4,
     "domain_name": "Guidelines for Responsible AI",
     "topic": "4.1 Responsible AI Principles, Bias Detection & Guardrails",
@@ -5379,7 +5379,7 @@
   },
   {
     "id": "AIF-Q1568",
-    "prompt": "A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams.Which SageMaker feature meets these requirements?",
+    "prompt": "A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams. Which SageMaker feature meets these requirements?",
     "choices": [
       "A) Amazon SageMaker Feature Store",
       "B) Amazon SageMaker Data Wrangler",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "AIF-Q1574",
-    "prompt": "A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair.Which solution meets these requirements?",
+    "prompt": "A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair. Which solution meets these requirements?",
     "choices": [
       "A) Review the training data to check for biases. Include data from all demographics in the training data.",
       "B) Use a deep learning model with many hidden layers.",
@@ -5467,7 +5467,7 @@
   },
   {
     "id": "AIF-Q1584",
-    "prompt": "A company is developing an ML model to make loan approvals. The company must implement a solution to detect bias in the model. The company must also be able to explain the model ' s predictions.Which solution will meet these requirements?",
+    "prompt": "A company is developing an ML model to make loan approvals. The company must implement a solution to detect bias in the model. The company must also be able to explain the model ' s predictions. Which solution will meet these requirements?",
     "choices": [
       "A) Amazon SageMaker Clarify",
       "B) Amazon SageMaker Data Wrangler",
@@ -5578,7 +5578,7 @@
   },
   {
     "id": "AIF-Q1602",
-    "prompt": "A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application.The company needs to select datasets to assess the quality of the AI model ' s behavior.Which type of datasets will meet these requirements?",
+    "prompt": "A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application. The company needs to select datasets to assess the quality of the AI model ' s behavior. Which type of datasets will meet these requirements?",
     "choices": [
       "A) Curated datasets that have had all outliers and correlations removed",
       "B) Synthetic datasets that have been generated by the newest FM",
@@ -5600,7 +5600,7 @@
   },
   {
     "id": "AIF-Q1605",
-    "prompt": "A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines.Which solution will meet these requirements?",
+    "prompt": "A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines. Which solution will meet these requirements?",
     "choices": [
       "A) Amazon SageMaker Catalog",
       "B) Amazon SageMaker Clarify",
@@ -5779,7 +5779,7 @@
   },
   {
     "id": "AIF-Q1851",
-    "prompt": "An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available.Which AWS service meets this requirement?",
+    "prompt": "An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available. Which AWS service meets this requirement?",
     "choices": [
       "A) AWS Audit Manager",
       "B) AWS Artifact",
@@ -5801,7 +5801,7 @@
   },
   {
     "id": "AIF-Q1852",
-    "prompt": "A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks.Which solution will meet this requirement?",
+    "prompt": "A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks. Which solution will meet this requirement?",
     "choices": [
       "A) Use Amazon Inspector to monitor SageMaker Studio.",
       "B) Use Amazon Macie to monitor SageMaker Studio.",
@@ -5845,7 +5845,7 @@
   },
   {
     "id": "AIF-Q1856",
-    "prompt": "A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur.Which solution meets these requirements?",
+    "prompt": "A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur. Which solution meets these requirements?",
     "choices": [
       "A) Use Amazon Macie to scan the model ' s output for sensitive data and set up alerts for potential violations.",
       "B) Configure AWS CloudTrail to monitor the model ' s responses and create alerts for any detected personal information.",
@@ -5875,7 +5875,7 @@
       "D) Data enrichment"
     ],
     "answer": "A",
-    "explanation": "A: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | B: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | C: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | D: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location.",
+    "explanation": "Data residency (A) is the data governance strategy that ensures sensitive or regulated data (such as patient records) is stored and processed only within specific geographic or national boundaries. Data quality (B) ensures accuracy/completeness, data discoverability (C) makes datasets searchable, and data enrichment (D) enhances data with additional context.",
     "domain": 5,
     "domain_name": "Security, Compliance, and Governance for AI Solutions",
     "topic": "5.2 AI Governance, Compliance & Scoping Frameworks",
@@ -5934,7 +5934,7 @@
   },
   {
     "id": "AIF-Q1871",
-    "prompt": "A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data.Which AWS service should the company use to discover sensitive data in the dataset?",
+    "prompt": "A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data. Which AWS service should the company use to discover sensitive data in the dataset?",
     "choices": [
       "A) Amazon Kendra",
       "B) Amazon Macie",
@@ -6000,7 +6000,7 @@
   },
   {
     "id": "AIF-Q1894",
-    "prompt": "A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response.Which type of prompt attack has occurred?",
+    "prompt": "A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response. Which type of prompt attack has occurred?",
     "choices": [
       "A) Jailbreak",
       "B) Prompt leakage",
@@ -6022,7 +6022,7 @@
   },
   {
     "id": "AIF-Q1885",
-    "prompt": "A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics.Which solution will meet these requirements?",
+    "prompt": "A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics. Which solution will meet these requirements?",
     "choices": [
       "A) Build an application to collect data from the internet. Deploy the application on Amazon EC2 instances.",
       "B) Use AWS Lambda functions to build an application. Store data that contains topic-specific information in an Amazon S3 bucket.",
@@ -6088,7 +6088,7 @@
   },
   {
     "id": "AIF-Q1900",
-    "prompt": "A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries.Which Amazon Bedrock Guardrails filter should the team configure?",
+    "prompt": "A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries. Which Amazon Bedrock Guardrails filter should the team configure?",
     "choices": [
       "A) Word filters",
       "B) Sensitive information filters",
@@ -6287,7 +6287,7 @@
   },
   {
     "id": "AIF-Q1888",
-    "prompt": "A company is using Amazon Bedrock to process vendor invoices. The company needs to obtain compliance documentation for submission to regulatory authorities.Which AWS service meets these requirements?",
+    "prompt": "A company is using Amazon Bedrock to process vendor invoices. The company needs to obtain compliance documentation for submission to regulatory authorities. Which AWS service meets these requirements?",
     "choices": [
       "A) AWS Config",
       "B) Amazon Bedrock",
@@ -6551,7 +6551,7 @@
   },
   {
     "id": "AIF-Q1848",
-    "prompt": "A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers.Which solution will meet these requirements?",
+    "prompt": "A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers. Which solution will meet these requirements?",
     "choices": [
       "A) Create an Amazon Bedrock custom service role for each team that has access to only the team ' s customer data.",
       "B) Create a custom service role that has Amazon S3 access. Ask teams to specify the customer name on each Amazon Bedrock request.",
@@ -6573,7 +6573,7 @@
   },
   {
     "id": "AIF-Q1850",
-    "prompt": "A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information.Which action will reduce these risks?",
+    "prompt": "A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information. Which action will reduce these risks?",
     "choices": [
       "A) Create a prompt template that teaches the LLM to detect attack patterns.",
       "B) Increase the temperature parameter on invocation requests to the LLM.",
@@ -6595,7 +6595,7 @@
   },
   {
     "id": "AIF-Q1854",
-    "prompt": "A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found.Which solution fully automates the sensitive information detection process with the LEAST development effort?",
+    "prompt": "A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found. Which solution fully automates the sensitive information detection process with the LEAST development effort?",
     "choices": [
       "A) Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3.",
       "B) Use Amazon SageMaker endpoints to deploy a large language model (LLM) to redact sensitive data.",

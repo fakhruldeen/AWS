@@ -12,8 +12,8 @@
 
 | Topic | Questions |
 |:---|---:|
-| 1.2 Practical AI Use Cases & AWS Managed AI Services | 43 |
-| 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | 38 |
+| 1.2 Practical AI Use Cases & AWS Managed AI Services | 44 |
+| 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | 37 |
 | 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | 19 |
 
 ---
@@ -21,7 +21,7 @@
 ### Question 1
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `v1.2 Focus` `High Frequency`
 
-A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months.Which AWS solution should the company use to automate the generation of graphs?
+A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months. Which AWS solution should the company use to automate the generation of graphs?
 
 - [ ] A) Amazon Q in Amazon EC2
 - [ ] B) Amazon Q Developer
@@ -41,7 +41,7 @@ A company wants to display the total sales for its top-selling products across v
 ### Question 2
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly.Which evaluation metric should the company use to measure the model ' s performance?
+A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly. Which evaluation metric should the company use to measure the model ' s performance?
 
 - [ ] A) R-squared score
 - [ ] B) Accuracy
@@ -81,7 +81,7 @@ A company is building an application that needs to generate synthetic data that 
 ### Question 4
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images.Which solution will meet these requirements?
+A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images. Which solution will meet these requirements?
 
 - [ ] A) Implement moderation APIs.
 - [ ] B) Retrain the model with a general public dataset.
@@ -101,7 +101,7 @@ A company has built a chatbot that can respond to natural language questions wit
 ### Question 5
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing.Which AWS service meets this requirement?
+A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing. Which AWS service meets this requirement?
 
 - [ ] A) Amazon Textract
 - [ ] B) Amazon Personalize
@@ -141,7 +141,7 @@ A company wants to develop an educational game where users answer questions such
 ### Question 7
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
 
-An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort.Which strategy meets these requirements?
+An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort. Which strategy meets these requirements?
 
 - [ ] A) Object detection
 - [ ] B) Anomaly detection
@@ -181,27 +181,7 @@ A company is using an Amazon Nova Canvas model to generate images. The model gen
 ### Question 9
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
 
-A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise.Which ML model type meets these requirements?
-
-- [ ] A) Logistic regression model
-- [ ] B) Deep learning model built on principal components
-- [ ] C) K-nearest neighbors (k-NN) model
-- [ ] D) Neural network
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `A`
-- **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
-- **Explanation:** A: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | B: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | C: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | D: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts.
-</details>
-
----
-
-### Question 10
-`1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
-
-A company wants to build and deploy ML models on AWS without writing any code.Which AWS service or feature meets these requirements?
+A company wants to build and deploy ML models on AWS without writing any code. Which AWS service or feature meets these requirements?
 
 - [ ] A) Amazon SageMaker Canvas
 - [ ] B) Amazon Rekognition
@@ -214,6 +194,26 @@ A company wants to build and deploy ML models on AWS without writing any code.Wh
 - **Correct Answer:** `A`
 - **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
 - **Explanation:** Amazon SageMaker Canvas offers a no-code visual interface that lets users build, train, and deploy custom ML models without writing any code, which is exactly what the company needs. Amazon Rekognition (Computer Vision) and Amazon Comprehend (Natural Language Processing) are pre-built AI services that return predictions from their own models rather than letting you build and deploy your own. AWS DeepRacer is an educational tool for learning Reinforcement Learning through a simulated race car, not a service for building business ML models.
+</details>
+
+---
+
+### Question 10
+`1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
+
+A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise. Which ML model type meets these requirements?
+
+- [ ] A) Logistic regression model
+- [ ] B) Deep learning model built on principal components
+- [ ] C) K-nearest neighbors (k-NN) model
+- [ ] D) Neural network
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
+- **Explanation:** Logistic regression (A) is an intrinsically interpretable linear classification model where each input feature has an explicit coefficient (weight) that domain experts can directly inspect and adjust. Deep learning models built on principal components (B) and neural networks (D) are black-box models whose internal weights are not directly interpretable or manually tunable by business users. K-nearest neighbors (C) is a non-parametric instance-based algorithm that does not learn explicit feature weights.
 </details>
 
 ---
@@ -321,7 +321,7 @@ A company wants to build an ML model to detect abnormal patterns in sensor data.
 ### Question 16
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
 
-A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy.Which solution meets these requirements?
+A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy. Which solution meets these requirements?
 
 - [ ] A) Use Amazon SageMaker AI and iterate with the most recent data.
 - [ ] B) Use Amazon Personalize and iterate with historical data.
@@ -339,26 +339,6 @@ A food service company wants to develop an ML model to help decrease daily food 
 ---
 
 ### Question 17
-`1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
-
-A company is using domain-specific models. The company wants to avoid creating new models from the beginning. The company instead wants to adapt pre-trained models to create models for new, related tasks. Which ML strategy meets these requirements?
-
-- [ ] A) Increase the number of epochs.
-- [ ] B) Use transfer learning.
-- [ ] C) Decrease the number of epochs.
-- [ ] D) Use unsupervised learning.
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `B`
-- **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
-- **Explanation:** A: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | B: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | C: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | D: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task.
-</details>
-
----
-
-### Question 18
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `v1.2 Focus`
 
 A company has deployed a fraud-detection model and wants to track ongoing model quality metrics like accuracy and precision in production, in addition to business metrics like cost per transaction reviewed. Which concept does this practice belong to?
@@ -378,7 +358,7 @@ A company has deployed a fraud-detection model and wants to track ongoing model 
 
 ---
 
-### Question 19
+### Question 18
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
 
 Sentiment analysis is a subset of which broader field of AI?
@@ -398,7 +378,7 @@ Sentiment analysis is a subset of which broader field of AI?
 
 ---
 
-### Question 20
+### Question 19
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
 A company wants to find groups for its customers based on the customers’ demographics and buying patterns. Which algorithm should the company use to meet this requirement?
@@ -418,7 +398,7 @@ A company wants to find groups for its customers based on the customers’ demog
 
 ---
 
-### Question 21
+### Question 20
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `v1.2 Focus`
 
 Which concept describes when the statistical properties of production data change compared to training data, causing model performance to degrade?
@@ -438,7 +418,7 @@ Which concept describes when the statistical properties of production data chang
 
 ---
 
-### Question 22
+### Question 21
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `v1.2 Focus`
 
 An operations team is scoping AI projects and wants to identify which scenarios are better suited to agentic AI rather than a single-step prediction model. Which two scenarios below are best suited to agentic AI? (Select TWO.)
@@ -459,7 +439,7 @@ An operations team is scoping AI projects and wants to identify which scenarios 
 
 ---
 
-### Question 23
+### Question 22
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `v1.2 Focus`
 
 A travel company deploys a system that receives a traveler's goal, breaks it into sub-tasks such as searching flights and booking hotels, calls the relevant booking APIs on its own, and adjusts its plan when a flight becomes unavailable. Which term best describes this system?
@@ -475,6 +455,26 @@ A travel company deploys a system that receives a traveler's goal, breaks it int
 - **Correct Answer:** `A`
 - **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
 - **Explanation:** A: This is correct because agentic AI describes systems that autonomously break a goal into sub-tasks, take actions through external tools such as booking APIs, and adapt their plan based on results. | B: This is incorrect because generative AI on its own only produces content for a human to act on, whereas this system independently calls booking APIs and adapts its plan without human execution. | C: This is incorrect because the scenario involves planning and calling booking APIs, not analyzing camera footage or visual data of travelers. | D: This is incorrect because the system reacts and adapts to a single traveler's changing plan in real time, rather than processing a large queue of requests together on a fixed schedule.
+</details>
+
+---
+
+### Question 23
+`1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
+
+A company is using domain-specific models. The company wants to avoid creating new models from the beginning. The company instead wants to adapt pre-trained models to create models for new, related tasks. Which ML strategy meets these requirements?
+
+- [ ] A) Increase the number of epochs.
+- [ ] B) Use transfer learning.
+- [ ] C) Decrease the number of epochs.
+- [ ] D) Use unsupervised learning.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
+- **Explanation:** Transfer learning (B) reuses knowledge from an existing pre-trained model and adapts it to a new, related task, avoiding the cost and time of training from scratch. Changing the number of epochs (A, C) only adjusts training iterations, and unsupervised learning (D) discovers patterns in unlabeled data rather than adapting pre-trained models.
 </details>
 
 ---
@@ -502,7 +502,7 @@ A deployed model's accuracy has dropped because customer behavior in production 
 ### Question 25
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
 
-A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions.Which type of data should the company collect for this task?
+A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions. Which type of data should the company collect for this task?
 
 - [ ] A) Tabular data
 - [ ] B) Text data
@@ -622,7 +622,7 @@ A digital devices company wants to predict customer demand for memory hardware. 
 ### Question 31
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
 
-A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent.Which evaluation metric meets these requirements?
+A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent. Which evaluation metric meets these requirements?
 
 - [ ] A) Recall
 - [ ] B) Accuracy
@@ -762,7 +762,7 @@ Which option is an example of unsupervised learning?
 ### Question 38
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` `High Frequency`
 
-A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks.Which service will meet these requirements?
+A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks. Which service will meet these requirements?
 
 - [ ] A) Amazon Lex
 - [ ] B) Amazon Rekognition
@@ -802,7 +802,7 @@ A company is developing a new model to predict the prices of specific items. The
 ### Question 40
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-A manufacturing company wants to create product descriptions in multiple languages.Which AWS service will automate this task?
+A manufacturing company wants to create product descriptions in multiple languages. Which AWS service will automate this task?
 
 - [ ] A) Amazon Translate
 - [ ] B) Amazon Transcribe
@@ -943,7 +943,7 @@ A company that uses multiple ML models wants to identify changes in original mod
 ### Question 47
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights.Which AWS service can the company use to meet this requirement?
+A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights. Which AWS service can the company use to meet this requirement?
 
 - [ ] A) Amazon Lex
 - [ ] B) Amazon Comprehend
@@ -963,7 +963,7 @@ A company has thousands of customer support interactions per day and wants to an
 ### Question 48
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
 
-A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions.Which approach will meet these requirements?
+A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions. Which approach will meet these requirements?
 
 - [ ] A) Understand patterns by providing data visualization.
 - [ ] B) Tune the model’s hyperparameters.
@@ -1003,26 +1003,6 @@ An AI practitioner wants to predict the classification of flowers based on petal
 ### Question 50
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
 
-A company uses Amazon SageMaker AI to generate article summaries in multiple languages. The company needs a metric to evaluate the quality of the summary translations in multiple languages. Which evaluation metric will meet these requirements?
-
-- [ ] A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
-- [ ] B) Bilingual evaluation understudy (BLEU)
-- [ ] C) Area Under the ROC Curve (AUC)
-- [ ] D) Precision
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `B`
-- **Topic:** 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics
-- **Explanation:** A: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | B: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | C: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | D: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality.
-</details>
-
----
-
-### Question 51
-`1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
-
 What does an F1 score measure in the context of foundation model (FM) performance?
 
 - [ ] A) Model precision and recall
@@ -1040,7 +1020,7 @@ What does an F1 score measure in the context of foundation model (FM) performanc
 
 ---
 
-### Question 52
+### Question 51
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
 A documentary filmmaker wants to reach more viewers. The filmmaker wants to automatically add subtitles and voice-overs in multiple languages to their films. Which combination of steps will meet these requirements? (Choose two.)
@@ -1057,6 +1037,26 @@ A documentary filmmaker wants to reach more viewers. The filmmaker wants to auto
 - **Correct Answer:** `A`
 - **Topic:** 1.2 Practical AI Use Cases & AWS Managed AI Services
 - **Explanation:** Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages: Amazon Transcribe converts spoken dialogue to text (subtitles), and Amazon Translate can then translate these subtitles into multiple languages. Use Amazon Polly to generate voice-overs in other languages: Amazon Polly converts translated text into lifelike speech, enabling the creation of multilingual voice-overs.
+</details>
+
+---
+
+### Question 52
+`1.3 AI/ML Development Lifecycle, MLOps & ML Metrics` `High Frequency`
+
+A company uses Amazon SageMaker AI to generate article summaries in multiple languages. The company needs a metric to evaluate the quality of the summary translations in multiple languages. Which evaluation metric will meet these requirements?
+
+- [ ] A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
+- [ ] B) Bilingual evaluation understudy (BLEU)
+- [ ] C) Area Under the ROC Curve (AUC)
+- [ ] D) Precision
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Topic:** 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics
+- **Explanation:** BLEU (Bilingual Evaluation Understudy) (B) is the standard metric for evaluating machine translation quality by comparing n-gram overlap between machine-translated text and human reference translations. ROUGE (A) is primarily used for text summarization rather than translation, while AUC (C) and Precision (D) evaluate classification models.
 </details>
 
 ---
@@ -1265,7 +1265,7 @@ A hotel chain wants to read sentiment from written guest reviews. Which two AWS 
 ### Question 63
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
-A metal manufacturing company wants to capture images of finished products on its production line. The company wants to automatically detect subtle surface defects such as scratches, dents, and texture inconsistencies.Which approach will meet these requirements?
+A metal manufacturing company wants to capture images of finished products on its production line. The company wants to automatically detect subtle surface defects such as scratches, dents, and texture inconsistencies. Which approach will meet these requirements?
 
 - [ ] A) Natural language processing (NLP)
 - [ ] B) Computer vision
@@ -1446,26 +1446,6 @@ An online retailer has built a system that flags orders as potentially fraudulen
 ### Question 72
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
-Match each machine learning approach or technique on the left with the scenario on the right that best represents it. Pair each left item with exactly one right item.
-
-- [ ] A) Supervised learning (classification)
-- [ ] B) Unsupervised learning (clustering)
-- [ ] C) Reinforcement learning
-- [ ] D) Supervised learning (regression)
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `{"A": "4", "B": "1", "C": "3", "D": "2"}`
-- **Topic:** 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms
-- **Explanation:** Supervised classification (A) learns from labeled examples to assign inputs to discrete categories, which fits sorting emails into spam or not spam using previously labeled emails (4). Unsupervised clustering (B) finds structure in unlabeled data, matching customer segmentation with no predefined labels (1); reinforcement learning (C) learns through rewards and penalties, matching the robot trained by trial and error (3); and supervised regression (D) predicts a continuous numeric value, matching the house sale price prediction (2). The key distinction is the type of output and the supervision signal: classification produces a category, regression produces a number, and both require labeled data, while clustering needs no labels and reinforcement learning needs no fixed dataset at all but instead a reward signal. A tempting error is to pair the house price scenario (2) with classification, but a continuous dollar amount is a numeric prediction, which makes it regression, not a discrete class.
-</details>
-
----
-
-### Question 73
-`1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
-
 What is overfitting in machine learning?
 
 - [ ] A) When a model uses too little training data
@@ -1483,7 +1463,7 @@ What is overfitting in machine learning?
 
 ---
 
-### Question 74
+### Question 73
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics`
 
 Which of the following are key stages in a machine learning (ML) pipeline?
@@ -1504,7 +1484,7 @@ Which of the following are key stages in a machine learning (ML) pipeline?
 
 ---
 
-### Question 75
+### Question 74
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics`
 
 While evaluating a classification model in Amazon SageMaker AI, an AI practitioner needs a metric that gives the ratio of correctly classified items to the total number of items classified, whether correctly or incorrectly. Which metric meets this requirement?
@@ -1524,7 +1504,7 @@ While evaluating a classification model in Amazon SageMaker AI, an AI practition
 
 ---
 
-### Question 76
+### Question 75
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A data scientist wants to automatically find the optimal hyperparameters for a model instead of tuning them manually. Which AWS service is best suited for this task?
@@ -1544,7 +1524,7 @@ A data scientist wants to automatically find the optimal hyperparameters for a m
 
 ---
 
-### Question 77
+### Question 76
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A company wants to build an ML model to predict customer satisfaction and needs the model's tuning to be fully automated. Which AWS service meets this requirement?
@@ -1564,7 +1544,7 @@ A company wants to build an ML model to predict customer satisfaction and needs 
 
 ---
 
-### Question 78
+### Question 77
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A company wants to automatically analyze customer feedback written as text. Which AWS service is best suited for this Natural Language Processing (NLP) task?
@@ -1584,7 +1564,7 @@ A company wants to automatically analyze customer feedback written as text. Whic
 
 ---
 
-### Question 79
+### Question 78
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A bank reviews financial transaction records and assigns each one to either a personal or a business category, recording that category on the record. Which data preparation step does this describe?
@@ -1604,7 +1584,7 @@ A bank reviews financial transaction records and assigns each one to either a pe
 
 ---
 
-### Question 80
+### Question 79
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A property company wants to estimate the sale price of homes from features such as floor area, location, and number of bedrooms. Which algorithm should it use to meet this requirement?
@@ -1624,7 +1604,7 @@ A property company wants to estimate the sale price of homes from features such 
 
 ---
 
-### Question 81
+### Question 80
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 An online retailer wants to divide its customers into segments based on their buying behavior and preferences so it can tailor the app experience to each segment. Which ML technique should it use?
@@ -1644,7 +1624,7 @@ An online retailer wants to divide its customers into segments based on their bu
 
 ---
 
-### Question 82
+### Question 81
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A research lab needs to sort genetic samples into 20 categories based on their characteristics. The team requires an algorithm whose internal decision logic can be clearly documented to show how it produces each output. Which algorithm fits this need?
@@ -1664,7 +1644,7 @@ A research lab needs to sort genetic samples into 20 categories based on their c
 
 ---
 
-### Question 83
+### Question 82
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A software company wants to use AI to boost its developers' productivity when writing software. Which solution meets this requirement?
@@ -1684,7 +1664,7 @@ A software company wants to use AI to boost its developers' productivity when wr
 
 ---
 
-### Question 84
+### Question 83
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A manufacturer wants to train an ML model that flags unusual readings in its equipment sensor data, but it has no labeled examples to learn from. Which ML method meets this requirement?
@@ -1704,7 +1684,7 @@ A manufacturer wants to train an ML model that flags unusual readings in its equ
 
 ---
 
-### Question 85
+### Question 84
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A company wants to experiment with multiple foundation models before selecting one for production. Which AWS service provides access to a variety of pre-trained foundation models from different providers?
@@ -1724,7 +1704,7 @@ A company wants to experiment with multiple foundation models before selecting o
 
 ---
 
-### Question 86
+### Question 85
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics`
 
 A manufacturer needs a high-accuracy labeled image dataset for a defect-detection model and wants to keep mislabeled examples to a minimum. Which approach best meets these requirements?
@@ -1744,7 +1724,7 @@ A manufacturer needs a high-accuracy labeled image dataset for a defect-detectio
 
 ---
 
-### Question 87
+### Question 86
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A company is creating a model to label credit card transactions. The company has a large volume of sample transaction data to train the model. Most of the transaction data is unlabeled. The data does not contain confidential information. The company needs to obtain labeled sample data to fine-tune the model.
@@ -1765,7 +1745,7 @@ A company is creating a model to label credit card transactions. The company has
 
 ---
 
-### Question 88
+### Question 87
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A team is building a Computer Vision model. Which type of data is the best fit for training it?
@@ -1785,7 +1765,7 @@ A team is building a Computer Vision model. Which type of data is the best fit f
 
 ---
 
-### Question 89
+### Question 88
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 What is the primary difference between supervised and unsupervised learning?
@@ -1805,7 +1785,7 @@ What is the primary difference between supervised and unsupervised learning?
 
 ---
 
-### Question 90
+### Question 89
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A company wants a lead-scoring application that lets employees see and adjust the weight given to each input variable based on their domain expertise. Which type of ML model supports this requirement?
@@ -1825,7 +1805,7 @@ A company wants a lead-scoring application that lets employees see and adjust th
 
 ---
 
-### Question 91
+### Question 90
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 Which statement best describes Generative AI?
@@ -1845,7 +1825,7 @@ Which statement best describes Generative AI?
 
 ---
 
-### Question 92
+### Question 91
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A nonprofit is building a phone app for people with low vision. The app must understand spoken questions and reply with spoken output. Which solution meets these requirements?
@@ -1865,7 +1845,7 @@ A nonprofit is building a phone app for people with low vision. The app must und
 
 ---
 
-### Question 93
+### Question 92
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 An edtech company is building a reading app that lets students add illustrations to their stories. Which solution meets this requirement?
@@ -1885,7 +1865,7 @@ An edtech company is building a reading app that lets students add illustrations
 
 ---
 
-### Question 94
+### Question 93
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A telecom support team wants to study what customers talk about during recorded phone calls and pull out the important points. Which solution meets these requirements?
@@ -1905,7 +1885,7 @@ A telecom support team wants to study what customers talk about during recorded 
 
 ---
 
-### Question 95
+### Question 94
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A pharmacy chain wants a short overview of each new medication based on its customer reviews. Which solution meets this requirement?
@@ -1925,7 +1905,7 @@ A pharmacy chain wants a short overview of each new medication based on its cust
 
 ---
 
-### Question 96
+### Question 95
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A development team wants an AI assistant that can answer questions about their codebase, explain existing code, and help troubleshoot issues directly in their IDE. Which AWS service meets this requirement?
@@ -1945,7 +1925,7 @@ A development team wants an AI assistant that can answer questions about their c
 
 ---
 
-### Question 97
+### Question 96
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 An online learning company with large volumes of educational materials wants to use enterprise search. Which AWS service meets these requirements?
@@ -1965,7 +1945,7 @@ An online learning company with large volumes of educational materials wants to 
 
 ---
 
-### Question 98
+### Question 97
 `1.2 Practical AI Use Cases & AWS Managed AI Services`
 
 A company wants to generate spoken audio narration from its written articles. Which AWS service is the best fit?
@@ -1985,7 +1965,7 @@ A company wants to generate spoken audio narration from its written articles. Wh
 
 ---
 
-### Question 99
+### Question 98
 `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`
 
 A SaaS company collects large volumes of free-form customer feedback and wants to analyze its sentiment. Which solution meets this requirement?
@@ -2005,7 +1985,7 @@ A SaaS company collects large volumes of free-form customer feedback and wants t
 
 ---
 
-### Question 100
+### Question 99
 `1.3 AI/ML Development Lifecycle, MLOps & ML Metrics`
 
 An organization runs many ML models in production and needs to know when any of them starts behaving differently from its baseline so the team can step in. Which AWS service or feature meets these requirements?
@@ -2021,6 +2001,26 @@ An organization runs many ML models in production and needs to know when any of 
 - **Correct Answer:** `B`
 - **Topic:** 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics
 - **Explanation:** Amazon SageMaker Model Monitor continuously measures data and prediction quality for deployed models and alerts when they deviate from a baseline, letting the organization detect and resolve quality changes quickly. Amazon SageMaker Data Wrangler prepares data, Amazon SageMaker JumpStart provides pre-built models, and Amazon SageMaker HyperPod provides distributed training infrastructure; none of these monitors deployed models for quality changes.
+</details>
+
+---
+
+### Question 100
+`1.2 Practical AI Use Cases & AWS Managed AI Services`
+
+A hospital wants an AI application that reads structured patient records, extracts the relevant clinical details, and produces concise summaries. Which solution fits?
+
+- [ ] A) Use Amazon Personalize to model patient engagement and pass the output to a general model
+- [ ] B) Use Amazon Comprehend Medical to extract medical entities and relationships, then apply rule-based logic to format the summaries
+- [ ] C) Use Amazon Textract to digitize scanned documents, then run keyword extraction
+- [ ] D) Use Amazon Kendra to index the records for search, then apply a template
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Topic:** 1.2 Practical AI Use Cases & AWS Managed AI Services
+- **Explanation:** Amazon Comprehend Medical is purpose-built to extract medical entities and relationships from clinical text, and applying rule-based logic afterward formats the information into concise summaries, meeting both needs. Amazon Personalize models engagement for recommendations, Amazon Textract digitizes documents without interpreting clinical meaning, and Amazon Kendra indexes content for search rather than extracting structured clinical entities.
 </details>
 
 ---

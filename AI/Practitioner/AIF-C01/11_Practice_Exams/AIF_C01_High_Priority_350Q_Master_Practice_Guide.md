@@ -2,7 +2,7 @@
 
 > **Official Blueprint Alignment:** AWS Certified AI Practitioner Exam Guide `v1.2` (October 29, 2026)  
 > **Total Curated Questions:** `350` (`D1: 70` • `D2: 84` • `D3: 98` • `D4: 49` • `D5: 49`)  
-> **2026 `v1.2` Priority Scenarios Included:** `138` | **High-Repetition Verified Scenarios:** `280`  
+> **2026 `v1.2` Priority Scenarios Included:** `135` | **High-Repetition Verified Scenarios:** `282`  
 > **Blueprint Coverage:** `14 / 14` Task Topics • `40` Distinct Atomic Exam Points  
 > **Zero-Repetition Guarantee:** Filtered by both **scenario similarity** AND **correct-answer similarity** so no two questions test the same scenario with a repetitive answer.
 
@@ -24,7 +24,7 @@
 
 ### Question 001 (`AIF-Q0007`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *2026 v1.2 Priority + High Repetition*
 
-> A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months.Which AWS solution should the company use to automate the generation of graphs?
+> A company wants to display the total sales for its top-selling products across various retail locations in the past 12 months. Which AWS solution should the company use to automate the generation of graphs?
 
 - A) Amazon Q in Amazon EC2
 - B) Amazon Q Developer
@@ -43,7 +43,7 @@
 
 ### Question 002 (`AIF-Q0001`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
-> A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly.Which evaluation metric should the company use to measure the model ' s performance?
+> A company has built an image classification model to predict plant diseases from photos of plant leaves. The company wants to evaluate how many images the model classified correctly. Which evaluation metric should the company use to measure the model ' s performance?
 
 - A) R-squared score
 - B) Accuracy
@@ -81,7 +81,7 @@
 
 ### Question 004 (`AIF-Q0003`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
-> A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images.Which solution will meet these requirements?
+> A company has built a chatbot that can respond to natural language questions with images. The company wants to ensure that the chatbot does not return inappropriate or unwanted images. Which solution will meet these requirements?
 
 - A) Implement moderation APIs.
 - B) Retrain the model with a general public dataset.
@@ -100,7 +100,7 @@
 
 ### Question 005 (`AIF-Q0004`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
-> A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing.Which AWS service meets this requirement?
+> A company manually reviews all submitted resumes in PDF format. As the company grows, the company expects the volume of resumes to exceed the company ' s review capacity. The company needs an automated system to convert the PDF resumes into plain text format for additional processing. Which AWS service meets this requirement?
 
 - A) Amazon Textract
 - B) Amazon Personalize
@@ -138,7 +138,7 @@
 
 ### Question 007 (`AIF-Q0006`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
-> An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort.Which strategy meets these requirements?
+> An AI practitioner has a database of animal photos. The AI practitioner wants to automatically identify and categorize the animals in the photos without manual human effort. Which strategy meets these requirements?
 
 - A) Object detection
 - B) Anomaly detection
@@ -174,28 +174,9 @@
 
 ---
 
-### Question 009 (`AIF-Q0008`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
+### Question 009 (`AIF-Q0009`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
-> A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise.Which ML model type meets these requirements?
-
-- A) Logistic regression model
-- B) Deep learning model built on principal components
-- C) K-nearest neighbors (k-NN) model
-- D) Neural network
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `A`  
-**Exam Point Tested:** `point:ml_tasks_regression_classification_clustering`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | B: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | C: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts. | D: Incorrect. Does not fulfill the core requirement: Select an interpretable machine learning model whose feature weights can be reviewed and adjusted by domain experts.
-
-</details>
-
----
-
-### Question 010 (`AIF-Q0009`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
-
-> A company wants to build and deploy ML models on AWS without writing any code.Which AWS service or feature meets these requirements?
+> A company wants to build and deploy ML models on AWS without writing any code. Which AWS service or feature meets these requirements?
 
 - A) Amazon SageMaker Canvas
 - B) Amazon Rekognition
@@ -207,6 +188,25 @@
 **Correct Answer:** `A`  
 **Exam Point Tested:** `point:ml_paradigms_supervised_unsupervised_rl`  
 **Explanation:** Amazon SageMaker Canvas offers a no-code visual interface that lets users build, train, and deploy custom ML models without writing any code, which is exactly what the company needs. Amazon Rekognition (Computer Vision) and Amazon Comprehend (Natural Language Processing) are pre-built AI services that return predictions from their own models rather than letting you build and deploy your own. AWS DeepRacer is an educational tool for learning Reinforcement Learning through a simulated race car, not a service for building business ML models.
+
+</details>
+
+---
+
+### Question 010 (`AIF-Q0008`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
+
+> A company wants to build a lead prioritization application for its employees to contact potential customers. The application must give employees the ability to view and adjust the weights assigned to different variables in the model based on domain knowledge and expertise. Which ML model type meets these requirements?
+
+- A) Logistic regression model
+- B) Deep learning model built on principal components
+- C) K-nearest neighbors (k-NN) model
+- D) Neural network
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `A`  
+**Exam Point Tested:** `point:ml_tasks_regression_classification_clustering`  
+**Explanation:** Logistic regression (A) is an intrinsically interpretable linear classification model where each input feature has an explicit coefficient (weight) that domain experts can directly inspect and adjust. Deep learning models built on principal components (B) and neural networks (D) are black-box models whose internal weights are not directly interpretable or manually tunable by business users. K-nearest neighbors (C) is a non-parametric instance-based algorithm that does not learn explicit feature weights.
 
 </details>
 
@@ -309,7 +309,7 @@
 
 ### Question 016 (`AIF-Q0015`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
 
-> A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy.Which solution meets these requirements?
+> A food service company wants to develop an ML model to help decrease daily food waste and increase sales revenue. The company needs to continuously improve the model ' s accuracy. Which solution meets these requirements?
 
 - A) Use Amazon SageMaker AI and iterate with the most recent data.
 - B) Use Amazon Personalize and iterate with historical data.
@@ -326,26 +326,7 @@
 
 ---
 
-### Question 017 (`AIF-Q0011`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
-
-> A company is using domain-specific models. The company wants to avoid creating new models from the beginning. The company instead wants to adapt pre-trained models to create models for new, related tasks. Which ML strategy meets these requirements?
-
-- A) Increase the number of epochs.
-- B) Use transfer learning.
-- C) Decrease the number of epochs.
-- D) Use unsupervised learning.
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `B`  
-**Exam Point Tested:** `point:ml_paradigms_supervised_unsupervised_rl`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | B: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | C: Incorrect. Does not fulfill the core requirement: Identify transfer learning as the strategy for adapting a pretrained model to a related task. | D: Correct. Aligns with exam competency: Identify transfer learning as the strategy for adapting a pretrained model to a related task.
-
-</details>
-
----
-
-### Question 018 (`AIF-Q0160`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *2026 v1.2 Priority*
+### Question 017 (`AIF-Q0160`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *2026 v1.2 Priority*
 
 > A company has deployed a fraud-detection model and wants to track ongoing model quality metrics like accuracy and precision in production, in addition to business metrics like cost per transaction reviewed. Which concept does this practice belong to?
 
@@ -364,7 +345,7 @@
 
 ---
 
-### Question 019 (`AIF-Q0016`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
+### Question 018 (`AIF-Q0016`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
 > Sentiment analysis is a subset of which broader field of AI?
 
@@ -383,7 +364,7 @@
 
 ---
 
-### Question 020 (`AIF-Q0014`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
+### Question 019 (`AIF-Q0014`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
 > A company wants to find groups for its customers based on the customers’ demographics and buying patterns. Which algorithm should the company use to meet this requirement?
 
@@ -402,7 +383,7 @@
 
 ---
 
-### Question 021 (`AIF-Q0149`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *2026 v1.2 Priority*
+### Question 020 (`AIF-Q0149`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *2026 v1.2 Priority*
 
 > Which concept describes when the statistical properties of production data change compared to training data, causing model performance to degrade?
 
@@ -421,7 +402,7 @@
 
 ---
 
-### Question 022 (`AIF-Q0274`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *2026 v1.2 Priority*
+### Question 021 (`AIF-Q0274`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *2026 v1.2 Priority*
 
 > An operations team is scoping AI projects and wants to identify which scenarios are better suited to agentic AI rather than a single-step prediction model. Which two scenarios below are best suited to agentic AI? (Select TWO.)
 
@@ -441,7 +422,7 @@
 
 ---
 
-### Question 023 (`AIF-Q0261`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *2026 v1.2 Priority*
+### Question 022 (`AIF-Q0261`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *2026 v1.2 Priority*
 
 > A travel company deploys a system that receives a traveler's goal, breaks it into sub-tasks such as searching flights and booking hotels, calls the relevant booking APIs on its own, and adjusts its plan when a flight becomes unavailable. Which term best describes this system?
 
@@ -455,6 +436,25 @@
 **Correct Answer:** `A`  
 **Exam Point Tested:** `point:genai_agentic_ai_mcp`  
 **Explanation:** A: This is correct because agentic AI describes systems that autonomously break a goal into sub-tasks, take actions through external tools such as booking APIs, and adapt their plan based on results. | B: This is incorrect because generative AI on its own only produces content for a human to act on, whereas this system independently calls booking APIs and adapts its plan without human execution. | C: This is incorrect because the scenario involves planning and calling booking APIs, not analyzing camera footage or visual data of travelers. | D: This is incorrect because the system reacts and adapts to a single traveler's changing plan in real time, rather than processing a large queue of requests together on a fixed schedule.
+
+</details>
+
+---
+
+### Question 023 (`AIF-Q0011`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
+
+> A company is using domain-specific models. The company wants to avoid creating new models from the beginning. The company instead wants to adapt pre-trained models to create models for new, related tasks. Which ML strategy meets these requirements?
+
+- A) Increase the number of epochs.
+- B) Use transfer learning.
+- C) Decrease the number of epochs.
+- D) Use unsupervised learning.
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `B`  
+**Exam Point Tested:** `point:ml_paradigms_supervised_unsupervised_rl`  
+**Explanation:** Transfer learning (B) reuses knowledge from an existing pre-trained model and adapts it to a new, related task, avoiding the cost and time of training from scratch. Changing the number of epochs (A, C) only adjusts training iterations, and unsupervised learning (D) discovers patterns in unlabeled data rather than adapting pre-trained models.
 
 </details>
 
@@ -481,7 +481,7 @@
 
 ### Question 025 (`AIF-Q0012`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
-> A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions.Which type of data should the company collect for this task?
+> A company wants to assess internet quality in remote areas of the world. The company needs to collect internet speed data and store the data in Amazon RDS. The company will analyze internet speed variation throughout each day. The company wants to create an AI model to predict potential internet disruptions. Which type of data should the company collect for this task?
 
 - A) Tabular data
 - B) Text data
@@ -576,7 +576,7 @@
 
 ### Question 030 (`AIF-Q0024`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
 
-> A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent.Which evaluation metric meets these requirements?
+> A financial company is developing a fraud detection system that flags potential fraud cases in credit card transactions. Employees will evaluate the flagged fraud cases. The company wants to minimize the amount of time the employees spend reviewing flagged fraud cases that are not actually fraudulent. Which evaluation metric meets these requirements?
 
 - A) Recall
 - B) Accuracy
@@ -709,7 +709,7 @@
 
 ### Question 037 (`AIF-Q0029`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
-> A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks.Which service will meet these requirements?
+> A company has a database of petabytes of unstructured data from internal sources. The company wants to transform this data into a structured format so that its data scientists can perform machine learning (ML) tasks. Which service will meet these requirements?
 
 - A) Amazon Lex
 - B) Amazon Rekognition
@@ -747,7 +747,7 @@
 
 ### Question 039 (`AIF-Q0032`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
-> A manufacturing company wants to create product descriptions in multiple languages.Which AWS service will automate this task?
+> A manufacturing company wants to create product descriptions in multiple languages. Which AWS service will automate this task?
 
 - A) Amazon Translate
 - B) Amazon Transcribe
@@ -900,7 +900,7 @@
 
 ### Question 047 (`AIF-Q0040`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
-> A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights.Which AWS service can the company use to meet this requirement?
+> A company has thousands of customer support interactions per day and wants to analyze these interactions to identify frequently asked questions and develop insights. Which AWS service can the company use to meet this requirement?
 
 - A) Amazon Lex
 - B) Amazon Comprehend
@@ -919,7 +919,7 @@
 
 ### Question 048 (`AIF-Q0049`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
 
-> A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions.Which approach will meet these requirements?
+> A real estate company is developing an ML model to predict house prices by using sales and marketing data. The company wants to use feature engineering to build a model that makes accurate predictions. Which approach will meet these requirements?
 
 - A) Understand patterns by providing data visualization.
 - B) Tune the model’s hyperparameters.
@@ -955,26 +955,7 @@
 
 ---
 
-### Question 050 (`AIF-Q0043`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
-
-> A company uses Amazon SageMaker AI to generate article summaries in multiple languages. The company needs a metric to evaluate the quality of the summary translations in multiple languages. Which evaluation metric will meet these requirements?
-
-- A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
-- B) Bilingual evaluation understudy (BLEU)
-- C) Area Under the ROC Curve (AUC)
-- D) Precision
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `B`  
-**Exam Point Tested:** `point:ml_metrics_confusion_matrix`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | B: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | C: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality. | D: Incorrect. Does not fulfill the core requirement: Select an appropriate evaluation metric for multilingual machine translation quality.
-
-</details>
-
----
-
-### Question 051 (`AIF-Q0054`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
+### Question 050 (`AIF-Q0054`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
 
 > What does an F1 score measure in the context of foundation model (FM) performance?
 
@@ -993,7 +974,7 @@
 
 ---
 
-### Question 052 (`AIF-Q0045`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
+### Question 051 (`AIF-Q0045`) — 1.2 Practical AI Use Cases & AWS Managed AI Services | *High Repetition*
 
 > A documentary filmmaker wants to reach more viewers. The filmmaker wants to automatically add subtitles and voice-overs in multiple languages to their films. Which combination of steps will meet these requirements? (Choose two.)
 
@@ -1008,6 +989,25 @@
 **Correct Answer:** `A`  
 **Exam Point Tested:** `point:aws_managed_ai_speech_transcribe_polly`  
 **Explanation:** Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages: Amazon Transcribe converts spoken dialogue to text (subtitles), and Amazon Translate can then translate these subtitles into multiple languages. Use Amazon Polly to generate voice-overs in other languages: Amazon Polly converts translated text into lifelike speech, enabling the creation of multilingual voice-overs.
+
+</details>
+
+---
+
+### Question 052 (`AIF-Q0043`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
+
+> A company uses Amazon SageMaker AI to generate article summaries in multiple languages. The company needs a metric to evaluate the quality of the summary translations in multiple languages. Which evaluation metric will meet these requirements?
+
+- A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
+- B) Bilingual evaluation understudy (BLEU)
+- C) Area Under the ROC Curve (AUC)
+- D) Precision
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `B`  
+**Exam Point Tested:** `point:ml_metrics_confusion_matrix`  
+**Explanation:** BLEU (Bilingual Evaluation Understudy) (B) is the standard metric for evaluating machine translation quality by comparing n-gram overlap between machine-translated text and human reference translations. ROUGE (A) is primarily used for text summarization rather than translation, while AUC (C) and Precision (D) evaluate classification models.
 
 </details>
 
@@ -1206,7 +1206,7 @@
 
 ### Question 063 (`AIF-Q0096`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
-> A metal manufacturing company wants to capture images of finished products on its production line. The company wants to automatically detect subtle surface defects such as scratches, dents, and texture inconsistencies.Which approach will meet these requirements?
+> A metal manufacturing company wants to capture images of finished products on its production line. The company wants to automatically detect subtle surface defects such as scratches, dents, and texture inconsistencies. Which approach will meet these requirements?
 
 - A) Natural language processing (NLP)
 - B) Computer vision
@@ -1318,26 +1318,7 @@
 
 ---
 
-### Question 069 (`AIF-Q0132`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
-
-> Match each machine learning approach or technique on the left with the scenario on the right that best represents it. Pair each left item with exactly one right item.
-
-- A) Supervised learning (classification)
-- B) Unsupervised learning (clustering)
-- C) Reinforcement learning
-- D) Supervised learning (regression)
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `{"A": "4", "B": "1", "C": "3", "D": "2"}`  
-**Exam Point Tested:** `point:ml_paradigms_supervised_unsupervised_rl`  
-**Explanation:** Supervised classification (A) learns from labeled examples to assign inputs to discrete categories, which fits sorting emails into spam or not spam using previously labeled emails (4). Unsupervised clustering (B) finds structure in unlabeled data, matching customer segmentation with no predefined labels (1); reinforcement learning (C) learns through rewards and penalties, matching the robot trained by trial and error (3); and supervised regression (D) predicts a continuous numeric value, matching the house sale price prediction (2). The key distinction is the type of output and the supervision signal: classification produces a category, regression produces a number, and both require labeled data, while clustering needs no labels and reinforcement learning needs no fixed dataset at all but instead a reward signal. A tempting error is to pair the house price scenario (2) with classification, but a continuous dollar amount is a numeric prediction, which makes it regression, not a discrete class.
-
-</details>
-
----
-
-### Question 070 (`AIF-Q0135`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
+### Question 069 (`AIF-Q0135`) — 1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms | *High Repetition*
 
 > What is overfitting in machine learning?
 
@@ -1356,11 +1337,31 @@
 
 ---
 
+### Question 070 (`AIF-Q0141`) — 1.3 AI/ML Development Lifecycle, MLOps & ML Metrics | *High Repetition*
+
+> Which of the following are key stages in a machine learning (ML) pipeline?
+
+- A) Feature Engineering
+- B) Security Hardening
+- C) Hyperparameter Tuning
+- D) Data Collection
+- E) API Rate Limiting
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `A, C, D`  
+**Exam Point Tested:** `point:domain_1_core_concept`  
+**Explanation:** **Why these selections?** - **Feature Engineering** Feature engineering transforms raw data into meaningful inputs to improve model performance, and is a critical ML pipeline step. - **Hyperparameter Tuning** Adjusting hyperparameters like learning rate and number of layers optimizes model performance after initial training. - **Data Collection** Gathering quality and relevant data is the foundation of any ML pipeline — without it, no model can be trained effectively. ### Incorrect Options: - **Security Hardening** Security hardening (e.g., patching servers, tightening access) is crucial for IT systems but not considered a stage in building and training ML models. - **API Rate Limiting** API rate limiting controls traffic flow to a service but is unrelated to the internal steps of preparing, training, or deploying an ML model.
+
+</details>
+
+---
+
 ## Domain 2: Fundamentals of Generative AI (24% — 84 Questions)
 
 ### Question 071 (`AIF-Q0428`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
-> A company wants to use generative AI to increase developer productivity and software development. The company wants to use Amazon Q Developer.What can Amazon Q Developer do to help the company meet these requirements?
+> A company wants to use generative AI to increase developer productivity and software development. The company wants to use Amazon Q Developer. What can Amazon Q Developer do to help the company meet these requirements?
 
 - A) Create software snippets, reference tracking, and open-source license tracking.
 - B) Run an application without provisioning or managing servers.
@@ -1379,7 +1380,7 @@
 
 ### Question 072 (`AIF-Q0429`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
-> A company wants to use language models to create an application for inference on edge devices. The inference must have the lowest latency possible.Which solution will meet these requirements?
+> A company wants to use language models to create an application for inference on edge devices. The inference must have the lowest latency possible. Which solution will meet these requirements?
 
 - A) Deploy optimized small language models (SLMs) on edge devices.
 - B) Deploy optimized large language models (LLMs) on edge devices.
@@ -1703,7 +1704,7 @@
 
 ### Question 089 (`AIF-Q0432`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
-> An education company wants to build a private tutor application. The application will give users the ability to enter text or provide a picture of a question. The application will respond with a written answer and an explanation of the written answer.Which model type meets these requirements?
+> An education company wants to build a private tutor application. The application will give users the ability to enter text or provide a picture of a question. The application will respond with a written answer and an explanation of the written answer. Which model type meets these requirements?
 
 - A) Computer vision model
 - B) Multimodal LLM
@@ -1798,26 +1799,7 @@
 
 ---
 
-### Question 094 (`AIF-Q0700`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
-
-> [AI and ML Concepts] A company is using a generative AI model to develop a digital assistant. The model's responses occasionally include undesirable and potentially harmful content. Select the correct Amazon Bedrock filter policy from the following list for each mitigation action. Each filter policy should be selected one time. (Select FOUR.) • Content filters • Contextual grounding check • Denied topics • Word filters Answer:
-
-- A) Content filters
-- B) Contextual grounding check
-- C) Denied topics
-- D) Word filters
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `A, B, D`  
-**Exam Point Tested:** `point:rai_bedrock_guardrails`  
-**Explanation:** A: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | B: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | C: Incorrect. Does not fulfill the core requirement: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements. | D: Correct. Aligns with exam competency: Map Amazon Bedrock Guardrails policies to content safety, topic restriction, word filtering, and contextual grounding requirements.
-
-</details>
-
----
-
-### Question 095 (`AIF-Q0695`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 094 (`AIF-Q0695`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > A team distinguishes two related practices: one focuses on wording a single instruction well, while the other focuses on deciding what retrieved documents, tools, memory, and instructions should be assembled into the model's context for a given request. Which pairing correctly matches these two practices?
 
@@ -1836,7 +1818,7 @@
 
 ---
 
-### Question 096 (`AIF-Q0707`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 095 (`AIF-Q0707`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > A company designs an AI system where one agent breaks a complex research task into sub-tasks and assigns each sub-task to a specialized agent, then combines their results into a final report. Which multi-agent system pattern does this describe?
 
@@ -1855,7 +1837,7 @@
 
 ---
 
-### Question 097 (`AIF-Q0825`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
+### Question 096 (`AIF-Q0825`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
 
 > An enterprise has built several AI agents using different frameworks and now needs a secure, scalable runtime to deploy, operate, and monitor these agents in production without managing the underlying servers. Which AWS capability should they adopt?
 
@@ -1874,7 +1856,7 @@
 
 ---
 
-### Question 098 (`AIF-Q0431`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 097 (`AIF-Q0431`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > A company wants to classify human genes into 20 categories based on gene characteristics. The company needs an ML algorithm to document how the inner mechanism of the model affects the output. Which ML algorithm meets these requirements?
 
@@ -1893,7 +1875,7 @@
 
 ---
 
-### Question 099 (`AIF-Q0884`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 098 (`AIF-Q0884`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > What is a large language model (LLM)?
 
@@ -1912,7 +1894,7 @@
 
 ---
 
-### Question 100 (`AIF-Q0697`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 099 (`AIF-Q0697`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > Which chain-of-thought technique asks the model to break down complex problems into step-by-step reasoning?
 
@@ -1931,7 +1913,7 @@
 
 ---
 
-### Question 101 (`AIF-Q0887`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
+### Question 100 (`AIF-Q0887`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
 
 > What is Amazon Nova in the context of AWS AI services?
 
@@ -1950,7 +1932,7 @@
 
 ---
 
-### Question 102 (`AIF-Q0913`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 101 (`AIF-Q0913`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > What is the role of an embedding model in a RAG pipeline?
 
@@ -1969,7 +1951,7 @@
 
 ---
 
-### Question 103 (`AIF-Q0799`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 102 (`AIF-Q0799`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > A software engineering team wants an AI-powered assistant integrated directly into their IDE that can autonomously write, test, and refactor code based on natural-language instructions during development. Which AWS offering is designed for this purpose?
 
@@ -1988,7 +1970,7 @@
 
 ---
 
-### Question 104 (`AIF-Q0952`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 103 (`AIF-Q0952`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > Which concept describes a large pre-trained model that can be adapted for various downstream tasks through fine-tuning or prompting?
 
@@ -2007,7 +1989,7 @@
 
 ---
 
-### Question 105 (`AIF-Q0696`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
+### Question 104 (`AIF-Q0696`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
 
 > What best describes Strands Agents?
 
@@ -2026,7 +2008,7 @@
 
 ---
 
-### Question 106 (`AIF-Q0693`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 105 (`AIF-Q0693`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > A company wants a smaller, faster, and cheaper model that mimics the behavior of a larger, more capable foundation model for a narrower production use case. Which technique BEST achieves this?
 
@@ -2045,7 +2027,7 @@
 
 ---
 
-### Question 107 (`AIF-Q0821`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
+### Question 106 (`AIF-Q0821`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
 
 > An AI practitioner is creating prompts for an Amazon Nova Canvas model. The AI practitioner wants to exclude certain characteristics from the model’s generated output. Which prompting technique will meet this requirement?
 
@@ -2064,7 +2046,7 @@
 
 ---
 
-### Question 108 (`AIF-Q0725`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
+### Question 107 (`AIF-Q0725`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *2026 v1.2 Priority*
 
 > A company that streams media is selecting an Amazon Nova foundation model (FM) to process documents and images. The company is comparing Nova Micro and Nova Lite. The company wants to minimize costs. Which model characteristics should the company consider to meet these requirements?
 
@@ -2083,7 +2065,7 @@
 
 ---
 
-### Question 109 (`AIF-Q0747`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
+### Question 108 (`AIF-Q0747`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *2026 v1.2 Priority*
 
 > A company wants to save, version, and reuse a library of tested prompts across multiple generative AI applications and team members on Amazon Bedrock. Which capability should they use?
 
@@ -2102,7 +2084,7 @@
 
 ---
 
-### Question 110 (`AIF-Q0435`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 109 (`AIF-Q0435`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company acquires International Organization for Standardization (ISO) accreditation to manage AI risks and to use AI responsibly. What does this accreditation reflect about the company?
 
@@ -2121,7 +2103,7 @@
 
 ---
 
-### Question 111 (`AIF-Q0437`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 110 (`AIF-Q0437`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company has documents that are missing some words because of a database error. The company wants to build an ML model that can suggest potential words to fill in the missing text. Which type of model meets this requirement?
 
@@ -2140,7 +2122,7 @@
 
 ---
 
-### Question 112 (`AIF-Q0438`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 111 (`AIF-Q0438`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > A company is building a mobile app for users who have a visual impairment. The app must be able to hear what users say and provide voice responses. Which solution will meet these requirements?
 
@@ -2159,9 +2141,9 @@
 
 ---
 
-### Question 113 (`AIF-Q0439`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 112 (`AIF-Q0439`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
-> A company is developing an editorial assistant application that uses generative AI. During the pilot phase, usage is low and application performance is not a concern. The company cannot predict application usage after the application is fully deployed and wants to minimize application costs.Which solution will meet these requirements?
+> A company is developing an editorial assistant application that uses generative AI. During the pilot phase, usage is low and application performance is not a concern. The company cannot predict application usage after the application is fully deployed and wants to minimize application costs. Which solution will meet these requirements?
 
 - A) Use GPU-powered Amazon EC2 instances.
 - B) Use Amazon Bedrock with Provisioned Throughput.
@@ -2178,7 +2160,7 @@
 
 ---
 
-### Question 114 (`AIF-Q0440`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 113 (`AIF-Q0440`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > A company needs to build its own large language model (LLM) based on only the company's private data. The company is concerned about the environmental effect of the training process. Which Amazon EC2 instance type has the LEAST environmental effect when training LLMs?
 
@@ -2197,7 +2179,7 @@
 
 ---
 
-### Question 115 (`AIF-Q0443`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 114 (`AIF-Q0443`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > A company wants to create an application by using Amazon Bedrock. The company has a limited budget and prefers flexibility without long-term commitment. Which Amazon Bedrock pricing model meets these requirements?
 
@@ -2216,9 +2198,9 @@
 
 ---
 
-### Question 116 (`AIF-Q0445`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 115 (`AIF-Q0445`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
-> A company wants to learn about generative AI applications in an experimental environment.Which solution will meet this requirement MOST cost-effectively?
+> A company wants to learn about generative AI applications in an experimental environment. Which solution will meet this requirement MOST cost-effectively?
 
 - A) Amazon Q Developer
 - B) Amazon SageMaker JumpStart
@@ -2235,7 +2217,7 @@
 
 ---
 
-### Question 117 (`AIF-Q0451`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 116 (`AIF-Q0451`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What are tokens in the context of generative AI models?
 
@@ -2254,7 +2236,7 @@
 
 ---
 
-### Question 118 (`AIF-Q0452`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 117 (`AIF-Q0452`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > Which option is a benefit of using Infrastructure as Code (IaC) in Machine Learning Operations (MLOps)?
 
@@ -2273,7 +2255,7 @@
 
 ---
 
-### Question 119 (`AIF-Q0454`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 118 (`AIF-Q0454`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > Which term describes the numerical representations of real-world objects and concepts that AI and natural language processing (NLP) models use to improve understanding of textual information?
 
@@ -2292,7 +2274,7 @@
 
 ---
 
-### Question 120 (`AIF-Q0455`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 119 (`AIF-Q0455`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > Which type of AI model makes numeric predictions?
 
@@ -2311,7 +2293,7 @@
 
 ---
 
-### Question 121 (`AIF-Q0448`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 120 (`AIF-Q0448`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > A pharmaceutical company wants to analyze user reviews of new medications and provide a concise overview for each medication. Which solution meets these requirements?
 
@@ -2330,7 +2312,7 @@
 
 ---
 
-### Question 122 (`AIF-Q0446`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 121 (`AIF-Q0446`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A financial company uses a generative AI model to assign credit limits to new customers. The company wants to make the decision-making process of the model more transparent to its customers. Which solution meets these requirements?
 
@@ -2349,7 +2331,7 @@
 
 ---
 
-### Question 123 (`AIF-Q0449`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 122 (`AIF-Q0449`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > An AI practitioner wants to generate more diverse and more creative outputs from a large language model (LLM). How should the AI practitioner adjust the inference parameter?
 
@@ -2368,7 +2350,7 @@
 
 ---
 
-### Question 124 (`AIF-Q0441`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 123 (`AIF-Q0441`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > A company uses Amazon Bedrock to implement a generative AI assistant on a website. The AI assistant helps customers with product recommendations and purchasing decisions. The company wants to measure the direct impact of the AI assistant on sales performance.
 
@@ -2387,7 +2369,7 @@
 
 ---
 
-### Question 125 (`AIF-Q0442`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 124 (`AIF-Q0442`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company uses Amazon SageMaker for its ML pipeline in a production environment. The company has large input data sizes up to 1 GB and processing times up to 1 hour. The company needs near real-time latency. Which SageMaker inference option meets these requirements?
 
@@ -2406,7 +2388,7 @@
 
 ---
 
-### Question 126 (`AIF-Q0447`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 125 (`AIF-Q0447`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A hospital wants to use a generative AI solution with speech-to-text functionality to help improve employee skills in dictating clinical notes. Which AWS service meets these requirements?
 
@@ -2425,7 +2407,7 @@
 
 ---
 
-### Question 127 (`AIF-Q0444`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 126 (`AIF-Q0444`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company wants to keep its foundation model (FM) relevant by using the most recent data. The company wants to implement a model training strategy that includes regular updates to the FM.Which solution meets these requirements?
 
@@ -2444,7 +2426,7 @@
 
 ---
 
-### Question 128 (`AIF-Q0453`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 127 (`AIF-Q0453`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > Which technique breaks a complex task into smaller subtasks that are sent sequentially to a large language model (LLM)?
 
@@ -2463,7 +2445,7 @@
 
 ---
 
-### Question 129 (`AIF-Q0450`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 128 (`AIF-Q0450`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > In which stage of the generative AI model lifecycle are tests performed to examine the model's accuracy?
 
@@ -2482,9 +2464,9 @@
 
 ---
 
-### Question 130 (`AIF-Q0465`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 129 (`AIF-Q0465`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
-> A company uses an Amazon Bedrock foundation model (FM) to summarize documents for an internal use case. The company trained a custom model in Amazon Bedrock to improve the quality of the model’s summarizations. The company needs a solution to use the customized model on Amazon Bedrock.Which solution will meet this requirement?
+> A company uses an Amazon Bedrock foundation model (FM) to summarize documents for an internal use case. The company trained a custom model in Amazon Bedrock to improve the quality of the model’s summarizations. The company needs a solution to use the customized model on Amazon Bedrock. Which solution will meet this requirement?
 
 - A) Purchase Provisioned Throughput for the custom model.
 - B) Deploy the custom model in an Amazon SageMaker AI endpoint for real-time inference.
@@ -2501,7 +2483,7 @@
 
 ---
 
-### Question 131 (`AIF-Q0488`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 130 (`AIF-Q0488`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is the main difference between batch inferencing and real-time inferencing?
 
@@ -2520,7 +2502,7 @@
 
 ---
 
-### Question 132 (`AIF-Q0491`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 131 (`AIF-Q0491`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > Which AWS service or feature can help an AI development team quickly deploy and consume a foundation model (FM) within the team's VPC?
 
@@ -2539,26 +2521,7 @@
 
 ---
 
-### Question 133 (`AIF-Q0471`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
-
-> A company wants to use large language models (LLMs) to produce code from natural language code comments. Which LLM feature meets these requirements?
-
-- A) Text summarization
-- B) Text generation
-- C) Text completion
-- D) Text classification
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `B`  
-**Exam Point Tested:** `point:ml_tasks_regression_classification_clustering`  
-**Explanation:** Kaushal1987 1 point 5 months ago Selected Answer: B The requirement is to generate code from natural language comments, which means: Input: Natural language (code comments) Output: Newly created text (code) This is a classic text generation task where the model: Produces entirely new content based on input instructions Translates human descriptions | Aamee 2 points 6 months ago Selected Answer: C Correct ans. is C. Text Completion! Why the others are incorrect: A. Text summarization: Condenses content into shorter summaries. B. Text generation: Too broad; while technically related, “text completion” is the more precise feature for generating code from prompts/comments. D. Text classification: A
-
-</details>
-
----
-
-### Question 134 (`AIF-Q0483`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 132 (`AIF-Q0483`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is a key advantage of using pre-trained models?
 
@@ -2577,26 +2540,26 @@
 
 ---
 
-### Question 135 (`AIF-Q0468`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 133 (`AIF-Q0471`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
-> A company wants to extract key insights from large policy documents to increase employee efficiency. Which generative AI strategy meets this requirement?
+> A company wants to use large language models (LLMs) to produce code from natural language code comments. Which LLM feature meets these requirements?
 
-- A) Regression
-- B) Clustering
-- C) Summarization
-- D) Classification
+- A) Text summarization
+- B) Text generation
+- C) Text completion
+- D) Text classification
 
 <details><summary><b>View Answer & Explanation</b></summary>
 
-**Correct Answer:** `C`  
+**Correct Answer:** `B`  
 **Exam Point Tested:** `point:ml_tasks_regression_classification_clustering`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Identify text summarization as the appropriate generative AI task for extracting key insights from lengthy documents. | B: Incorrect. Does not fulfill the core requirement: Identify text summarization as the appropriate generative AI task for extracting key insights from lengthy documents. | C: Correct. Aligns with exam competency: Identify text summarization as the appropriate generative AI task for extracting key insights from lengthy documents. | D: Incorrect. Does not fulfill the core requirement: Identify text summarization as the appropriate generative AI task for extracting key insights from lengthy documents.
+**Explanation:** The requirement is to generate code from natural language comments, which means: Input: Natural language (code comments) Output: Newly created text (code) This is a classic text generation task where the model: Produces entirely new content based on input instructions Translates human descriptions | Aamee 2 points 6 months ago Selected Answer: C Correct ans. is C. Text Completion! Why the others are incorrect: A. Text summarization: Condenses content into shorter summaries. B. Text generation: Too broad; while technically related, “text completion” is the more precise feature for generating code from prompts/comments. D. Text classification: A
 
 </details>
 
 ---
 
-### Question 136 (`AIF-Q0456`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 134 (`AIF-Q0456`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company has developed an ML model to predict real estate sale prices. The company wants to deploy the model to make predictions without managing servers or infrastructure. Which solution meets these requirements?
 
@@ -2615,7 +2578,7 @@
 
 ---
 
-### Question 137 (`AIF-Q0475`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 135 (`AIF-Q0475`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A financial institution trains ML models using data from multiple internal systems. Regulators require the institution to trace every piece of training data back to its original source and demonstrate that the data was collected and processed in compliance with policy. Which practice meets this requirement?
 
@@ -2634,7 +2597,7 @@
 
 ---
 
-### Question 138 (`AIF-Q0482`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 136 (`AIF-Q0482`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > What is a hallucination in the context of generative AI?
 
@@ -2653,7 +2616,7 @@
 
 ---
 
-### Question 139 (`AIF-Q0462`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 137 (`AIF-Q0462`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company needs to monitor the performance of its ML systems by using a highly scalable AWS service. Which AWS service meets these requirements?
 
@@ -2672,7 +2635,7 @@
 
 ---
 
-### Question 140 (`AIF-Q0480`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 138 (`AIF-Q0480`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > How does top-p (nucleus) sampling differ from temperature-based sampling?
 
@@ -2691,7 +2654,7 @@
 
 ---
 
-### Question 141 (`AIF-Q0487`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 139 (`AIF-Q0487`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is the difference between discriminative and generative AI models?
 
@@ -2710,7 +2673,7 @@
 
 ---
 
-### Question 142 (`AIF-Q0479`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 140 (`AIF-Q0479`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > An AI practitioner is using a large language model (LLM) to create content for marketing campaigns. The generated content sounds plausible and factual but is incorrect. Which problem is the LLM having?
 
@@ -2729,7 +2692,7 @@
 
 ---
 
-### Question 143 (`AIF-Q0481`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 141 (`AIF-Q0481`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is a foundation model in generative AI?
 
@@ -2748,7 +2711,7 @@
 
 ---
 
-### Question 144 (`AIF-Q0478`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 142 (`AIF-Q0478`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > A social media company wants to prevent users from posting discriminatory content on the company's application. The company wants to use Amazon Bedrock as part of the solution. How can the company use Amazon Bedrock to meet these requirements?
 
@@ -2767,7 +2730,7 @@
 
 ---
 
-### Question 145 (`AIF-Q0485`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 143 (`AIF-Q0485`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is a primary advantage of using AWS generative AI services to build applications?
 
@@ -2786,7 +2749,7 @@
 
 ---
 
-### Question 146 (`AIF-Q0489`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 144 (`AIF-Q0489`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > What is the primary benefit of Amazon SageMaker JumpStart?
 
@@ -2805,7 +2768,7 @@
 
 ---
 
-### Question 147 (`AIF-Q0492`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 145 (`AIF-Q0492`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > Which of the following is a potential disadvantage of generative AI solutions?
 
@@ -2824,7 +2787,7 @@
 
 ---
 
-### Question 148 (`AIF-Q0484`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
+### Question 146 (`AIF-Q0484`) — 2.2 GenAI Capabilities, Limitations & Business Value Metrics | *High Repetition*
 
 > What is a primary advantage of the adaptability of generative AI?
 
@@ -2843,7 +2806,7 @@
 
 ---
 
-### Question 149 (`AIF-Q0464`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 147 (`AIF-Q0464`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > A company uses a foundation model (FM) from Amazon Bedrock for an AI search tool. The company wants to fine-tune the model to be more accurate by using the company's data. Which strategy will successfully fine-tune the model?
 
@@ -2862,7 +2825,7 @@
 
 ---
 
-### Question 150 (`AIF-Q0467`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 148 (`AIF-Q0467`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company wants to control employee access to publicly available foundation models (FMs). Which solution meets these requirements?
 
@@ -2881,7 +2844,7 @@
 
 ---
 
-### Question 151 (`AIF-Q0486`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 149 (`AIF-Q0486`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > What is a token in the context of generative AI?
 
@@ -2900,7 +2863,7 @@
 
 ---
 
-### Question 152 (`AIF-Q0474`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
+### Question 150 (`AIF-Q0474`) — 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs | *High Repetition*
 
 > A financial institution is using Amazon Bedrock to develop an AI application. The application is hosted in a VPC. To meet regulatory compliance standards, the VPC is not allowed access to any internet traffic. Which AWS service or feature will meet these requirements?
 
@@ -2919,7 +2882,7 @@
 
 ---
 
-### Question 153 (`AIF-Q0466`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 151 (`AIF-Q0466`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > A company wants to build a generative AI application by using Amazon Bedrock and needs to choose a foundation model (FM). The company wants to know how much information can fit into one prompt. Which consideration will inform the company's decision?
 
@@ -2938,7 +2901,7 @@
 
 ---
 
-### Question 154 (`AIF-Q0493`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+### Question 152 (`AIF-Q0493`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
 
 > Which option is a use case for generative AI models?
 
@@ -2957,11 +2920,49 @@
 
 ---
 
+### Question 153 (`AIF-Q0472`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+
+> A financial company is using ML to help with some of the company's tasks. Which option is a use of generative AI models?
+
+- A) Summarizing customer complaints
+- B) Classifying customers based on product usage
+- C) Segmenting customers based on type of investments
+- D) Forecasting revenue for certain products
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `A`  
+**Exam Point Tested:** `point:domain_2_core_concept`  
+**Explanation:** Generative AI models are designed to generate new content such as text, images, or audio. Summarizing customer complaints involves generating concise versions of longer texts, which is a task well-suited for generative AI models like large language models.
+
+</details>
+
+---
+
+### Question 154 (`AIF-Q0469`) — 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP | *High Repetition*
+
+> A company wants to make a chatbot to help customers. The chatbot will help solve technical problems without human intervention. The company chose a foundation model (FM) for the chatbot. The chatbot needs to produce responses that adhere to company tone. Which solution meets these requirements?
+
+- A) Set a low limit on the number of tokens the FM can produce.
+- B) Use batch inferencing to process detailed responses.
+- C) Experiment and refine the prompt until the FM produces the desired responses.
+- D) Define a higher number for the temperature parameter.
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `C`  
+**Exam Point Tested:** `point:aws_managed_ai_translate_lex_personalize`  
+**Explanation:** Experimenting and refining the prompt allows you to guide the FM to produce responses that align with the company's desired tone. This approach helps to shape the behavior of the chatbot. The other options do not directly ensure adherence to company tone.
+
+</details>
+
+---
+
 ## Domain 3: Applications of Foundation Models (28% — 98 Questions)
 
 ### Question 155 (`AIF-Q0986`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
-> A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations.Which solution will meet these requirements?
+> A company is building a solution to generate images for protective eyewear. The solution must have high accuracy and must minimize the risk of incorrect annotations. Which solution will meet these requirements?
 
 - A) Human-in-the-loop validation by using Amazon SageMaker Ground Truth Plus
 - B) Data augmentation by using an Amazon Bedrock knowledge base
@@ -2980,7 +2981,7 @@
 
 ### Question 156 (`AIF-Q0985`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
-> A company is using a pre-trained large language model (LLM) to build a chatbot for product recommendations. The company needs the LLM outputs to be short and written in a specific language.Which solution will align the LLM response quality with the company ' s expectations?
+> A company is using a pre-trained large language model (LLM) to build a chatbot for product recommendations. The company needs the LLM outputs to be short and written in a specific language. Which solution will align the LLM response quality with the company ' s expectations?
 
 - A) Adjust the prompt.
 - B) Choose an LLM of a different size.
@@ -2999,7 +3000,7 @@
 
 ### Question 157 (`AIF-Q0997`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
-> A company has developed a generative text summarization application by using Amazon Bedrock. The company will use Amazon Bedrock automatic model evaluation capabilities.Which metric should the company use to evaluate the accuracy of the model?
+> A company has developed a generative text summarization application by using Amazon Bedrock. The company will use Amazon Bedrock automatic model evaluation capabilities. Which metric should the company use to evaluate the accuracy of the model?
 
 - A) Area Under the ROC Curve (AUC) score
 - B) F1 score
@@ -3018,7 +3019,7 @@
 
 ### Question 158 (`AIF-Q0987`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
-> A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company wants to classify the sentiment of text passages as positive or negative.Which prompt engineering strategy meets these requirements?
+> A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company wants to classify the sentiment of text passages as positive or negative. Which prompt engineering strategy meets these requirements?
 
 - A) Provide examples of text passages with corresponding positive or negative labels in the prompt followed by the new text passage to be classified.
 - B) Provide a detailed explanation of sentiment analysis and how LLMs work in the prompt.
@@ -3037,7 +3038,7 @@
 
 ### Question 159 (`AIF-Q0988`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
 
-> A company has petabytes of unlabeled customer data to use for an advertisement campaign. The company wants to classify its customers into tiers to advertise and promote the company ' s products.Which methodology should the company use to meet these requirements?
+> A company has petabytes of unlabeled customer data to use for an advertisement campaign. The company wants to classify its customers into tiers to advertise and promote the company ' s products. Which methodology should the company use to meet these requirements?
 
 - A) Supervised learning
 - B) Unsupervised learning
@@ -3075,7 +3076,7 @@
 
 ### Question 161 (`AIF-Q0989`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
-> An AI practitioner has built a deep learning model to classify the types of materials in images. The AI practitioner now wants to measure the model performance.Which metric will help the AI practitioner evaluate the performance of the model?
+> An AI practitioner has built a deep learning model to classify the types of materials in images. The AI practitioner now wants to measure the model performance. Which metric will help the AI practitioner evaluate the performance of the model?
 
 - A) Confusion matrix
 - B) Correlation matrix
@@ -3246,7 +3247,7 @@
 
 ### Question 170 (`AIF-Q0993`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
-> A company is using few-shot prompting on a base model that is hosted on Amazon Bedrock. The model currently uses 10 examples in the prompt. The model is invoked once daily and is performing well. The company wants to lower the monthly cost.Which solution will meet these requirements?
+> A company is using few-shot prompting on a base model that is hosted on Amazon Bedrock. The model currently uses 10 examples in the prompt. The model is invoked once daily and is performing well. The company wants to lower the monthly cost. Which solution will meet these requirements?
 
 - A) Customize the model by using fine-tuning.
 - B) Decrease the number of tokens in the prompt.
@@ -3341,7 +3342,7 @@
 
 ### Question 175 (`AIF-Q1132`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
-> A company needs to perform several ML tasks. The company wants to select the appropriate metric for each task.Select the correct metric from the following list for each task. Select each metric one time or not at all. (Select THREE.)
+> A company needs to perform several ML tasks. The company wants to select the appropriate metric for each task. Select the correct metric from the following list for each task. Select each metric one time or not at all. (Select THREE.)
 
 - A) BERTScore
 - B) Bilingual Evaluation Understudy (BLEU)
@@ -3360,7 +3361,7 @@
 
 ### Question 176 (`AIF-Q1196`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
-> An AI practitioner wants to generate a speech-to-speech agent that can receive audio input and respond with audio output in real time.Which model type will meet these requirements?
+> An AI practitioner wants to generate a speech-to-speech agent that can receive audio input and respond with audio output in real time. Which model type will meet these requirements?
 
 - A) Decoder-only
 - B) Encoder-only
@@ -3377,45 +3378,7 @@
 
 ---
 
-### Question 177 (`AIF-Q1221`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
-
-> Match each foundation model evaluation metric to what it primarily measures. Pair each metric on the left with the correct description on the right.
-
-- A) ROUGE
-- B) BLEU
-- C) BERTScore
-- D) Perplexity
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `{"A": "3", "B": "1", "C": "4", "D": "2"}`  
-**Exam Point Tested:** `point:fm_evaluation_metrics_rouge_bleu_bertscore`  
-**Explanation:** ROUGE is recall-oriented and is the standard choice for summarization, while BLEU emphasizes n-gram precision against references and is the classic machine translation metric, so these two are easy to swap if you only remember that both use n-gram overlap. BERTScore moves beyond exact token matching by comparing contextual embeddings to capture semantic similarity, and perplexity is an intrinsic measure of how confidently a model predicts the next token, where lower is better. The key distinction is overlap-based metrics (ROUGE and BLEU) versus an embedding-based one (BERTScore) versus an intrinsic probability measure (perplexity). A tempting error is to assume a higher perplexity signals a better model, but perplexity reflects uncertainty, so lower values indicate stronger next-token prediction.
-
-</details>
-
----
-
-### Question 178 (`AIF-Q1093`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
-
-> An AI practitioner is using an LLM-as-a-judge in Amazon Bedrock to evaluate the quality of agent responses in a production environment. The AI practitioner wants to apply a built-in metric that assesses how thoroughly the agent responses address all parts of each prompt or question. Which metric will meet these requirements?
-
-- A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
-- B) Completeness
-- C) Following instructions
-- D) Refusal
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `B`  
-**Exam Point Tested:** `point:fm_evaluation_metrics_rouge_bleu_bertscore`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | B: Correct. Aligns with exam competency: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | C: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses. | D: Incorrect. Does not fulfill the core requirement: Select the appropriate built-in LLM-as-a-judge metric for evaluating the completeness of agent responses.
-
-</details>
-
----
-
-### Question 179 (`AIF-Q1214`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 177 (`AIF-Q1214`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > For AI applications, which two capabilities of Amazon Aurora with the pgvector extension are the most important?
 
@@ -3435,7 +3398,7 @@
 
 ---
 
-### Question 180 (`AIF-Q1252`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 178 (`AIF-Q1252`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > Which two metrics are examples of business-alignment metrics for evaluating AI applications?
 
@@ -3455,7 +3418,7 @@
 
 ---
 
-### Question 181 (`AIF-Q1191`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 179 (`AIF-Q1191`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > An AI agent assists a healthcare researcher over multiple sessions spanning several days. The agent needs to recall findings from previous sessions to avoid repeating work. Which agentic AI capability enables this?
 
@@ -3474,7 +3437,7 @@
 
 ---
 
-### Question 182 (`AIF-Q1136`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority + High Repetition*
+### Question 180 (`AIF-Q1136`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority + High Repetition*
 
 > A company uses foundation models (FMs) to automate daily tasks. An AI practitioner at the company is creating system instructions that include context that is relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock. Which Amazon Bedrock solution will meet these requirements?
 
@@ -3493,7 +3456,7 @@
 
 ---
 
-### Question 183 (`AIF-Q1082`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 181 (`AIF-Q1082`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > A company generates long-form marketing content with a foundation model and wants to evaluate quality at scale without relying on human reviewers. Which evaluation approach uses another large language model to score the outputs?
 
@@ -3512,7 +3475,7 @@
 
 ---
 
-### Question 184 (`AIF-Q1094`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 182 (`AIF-Q1094`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > An enterprise wants managed infrastructure to deploy, scale, and monitor its AI agents in production without handling the underlying compute and networking. Which AWS service meets this requirement?
 
@@ -3531,7 +3494,7 @@
 
 ---
 
-### Question 185 (`AIF-Q1133`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 183 (`AIF-Q1133`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company runs several generative AI applications on Amazon Bedrock and wants to version its prompts, compare different prompt variants, and roll back to a previous version if quality drops. Which Amazon Bedrock feature meets these requirements?
 
@@ -3550,7 +3513,7 @@
 
 ---
 
-### Question 186 (`AIF-Q1216`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 184 (`AIF-Q1216`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > How does agentic AI differ from traditional AI systems?
 
@@ -3569,7 +3532,7 @@
 
 ---
 
-### Question 187 (`AIF-Q1141`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 185 (`AIF-Q1141`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company wants an AI system that can autonomously research competitors, compile findings into a report, and email the summary to stakeholders without human intervention at each step. Which type of AI application best fits this requirement?
 
@@ -3588,7 +3551,7 @@
 
 ---
 
-### Question 188 (`AIF-Q1240`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 186 (`AIF-Q1240`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > Which description best defines agentic AI?
 
@@ -3607,7 +3570,7 @@
 
 ---
 
-### Question 189 (`AIF-Q1085`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 187 (`AIF-Q1085`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company sends the same lengthy system prompt thousands of times daily with only the user query changing, and it wants to reduce latency and cost. Which FM selection criterion is most relevant?
 
@@ -3626,7 +3589,7 @@
 
 ---
 
-### Question 190 (`AIF-Q1250`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 188 (`AIF-Q1250`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > Which two Amazon Bedrock features help with content filtering and safety?
 
@@ -3646,7 +3609,7 @@
 
 ---
 
-### Question 191 (`AIF-Q1084`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 189 (`AIF-Q1084`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company runs a large foundation model on Amazon Bedrock but finds the inference cost too high. It wants a smaller, cheaper model that retains most of the large model's quality. Which customization approach meets this requirement?
 
@@ -3665,7 +3628,7 @@
 
 ---
 
-### Question 192 (`AIF-Q1130`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 190 (`AIF-Q1130`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > A company needs to evaluate AI-generated summaries against reference text. The company must measure semantic similarity and coverage of key information. Which metrics meet these requirements? (Choose two.)
 
@@ -3685,7 +3648,7 @@
 
 ---
 
-### Question 193 (`AIF-Q1096`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority + High Repetition*
+### Question 191 (`AIF-Q1096`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority + High Repetition*
 
 > Which technique trains an AI model on a labeled dataset so it adapts to a specific industry's terminology and requirements?
 
@@ -3704,7 +3667,26 @@
 
 ---
 
-### Question 194 (`AIF-Q1135`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 192 (`AIF-Q1093`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+
+> An AI practitioner is using an LLM-as-a-judge in Amazon Bedrock to evaluate the quality of agent responses in a production environment. The AI practitioner wants to apply a built-in metric that assesses how thoroughly the agent responses address all parts of each prompt or question. Which metric will meet these requirements?
+
+- A) Recall-Oriented Understudy for Gisting Evaluation (ROUGE)
+- B) Completeness
+- C) Following instructions
+- D) Refusal
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `B`  
+**Exam Point Tested:** `point:fm_evaluation_metrics_rouge_bleu_bertscore`  
+**Explanation:** Completeness (B) is the built-in Amazon Bedrock LLM-as-a-judge evaluation metric that assesses how thoroughly a response addresses all parts of the user's prompt or question. ROUGE (A) is a statistical n-gram overlap metric, Following instructions (C) checks adherence to explicit formatting/behavioral instructions, and Refusal (D) checks whether the model appropriately declined unsafe or out-of-scope requests.
+
+</details>
+
+---
+
+### Question 193 (`AIF-Q1135`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > A company uses a generative AI assistant to help its support team and wants to measure operational efficiency gains. Which metric should it track?
 
@@ -3723,7 +3705,7 @@
 
 ---
 
-### Question 195 (`AIF-Q1266`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
+### Question 194 (`AIF-Q1266`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
 
 > A media company has a small set of 500 labeled examples pairing customer support questions with ideal responses written in the company's brand voice. They want an Amazon Bedrock text model to consistently produce responses in this voice for new questions. Which training approach should they use?
 
@@ -3742,7 +3724,7 @@
 
 ---
 
-### Question 196 (`AIF-Q1140`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 195 (`AIF-Q1140`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company wants an AI assistant that can evaluate specific data sources, call external APIs, and then generate, compare, and prioritize response options. Which Amazon Bedrock feature fits?
 
@@ -3761,7 +3743,7 @@
 
 ---
 
-### Question 197 (`AIF-Q1113`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 196 (`AIF-Q1113`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > A company built a text summarization solution on Amazon Bedrock and will use Amazon Bedrock Model Evaluation. Which metric should it use to measure summary quality?
 
@@ -3780,7 +3762,7 @@
 
 ---
 
-### Question 198 (`AIF-Q1187`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
+### Question 197 (`AIF-Q1187`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority + High Repetition*
 
 > A travel company localizes its help articles into several languages with an LLM and scores each machine translation against a human reference. Which metric is purpose-built for machine translation?
 
@@ -3799,7 +3781,7 @@
 
 ---
 
-### Question 199 (`AIF-Q1087`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority + High Repetition*
+### Question 198 (`AIF-Q1087`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority + High Repetition*
 
 > A company wants more accurate answers from a generative AI application on Amazon Bedrock and wants the cheapest way to get them. Which approach fits?
 
@@ -3818,7 +3800,7 @@
 
 ---
 
-### Question 200 (`AIF-Q1112`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority + High Repetition*
+### Question 199 (`AIF-Q1112`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority + High Repetition*
 
 > A company builds an app that creates children's stories with Amazon Bedrock and must keep the content appropriate for young users. Which feature fits?
 
@@ -3837,7 +3819,7 @@
 
 ---
 
-### Question 201 (`AIF-Q1277`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 200 (`AIF-Q1277`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > Which statement accurately describes how BERTScore evaluates generated text?
 
@@ -3856,7 +3838,7 @@
 
 ---
 
-### Question 202 (`AIF-Q1257`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 201 (`AIF-Q1257`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A company needs a foundation model that can accept both text and images as input to generate photo captions for product listings. Which foundation model selection criterion is most directly relevant to this requirement?
 
@@ -3875,7 +3857,7 @@
 
 ---
 
-### Question 203 (`AIF-Q1086`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 202 (`AIF-Q1086`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > A company uses a large, highly accurate Foundation Model in Amazon Bedrock for customer ticket classification, but inference latency and per-token costs are too high at production volume. They want a smaller, faster, cheaper model that preserves similar accuracy for this specific task. Which customization technique should they use?
 
@@ -3894,7 +3876,7 @@
 
 ---
 
-### Question 204 (`AIF-Q1092`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
+### Question 203 (`AIF-Q1092`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority + High Repetition*
 
 > An AI application sends a 20,000-token static company policy document and system instructions in every API request to Amazon Bedrock, changing only the short user question at the end. Which feature reduces both input token costs and latency without changing the model?
 
@@ -3913,7 +3895,7 @@
 
 ---
 
-### Question 205 (`AIF-Q0999`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
+### Question 204 (`AIF-Q0999`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
 > A company wants to assess the costs that are associated with using a large language model (LLM) to generate inferences. The company wants to use Amazon Bedrock to build generative AI applications. Which factor will drive the inference costs?
 
@@ -3932,9 +3914,9 @@
 
 ---
 
-### Question 206 (`AIF-Q1000`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+### Question 205 (`AIF-Q1000`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
-> A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements.Which solution meets these requirements?
+> A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company ' s brand voice and messaging requirements. Which solution meets these requirements?
 
 - A) Optimize the model ' s architecture and hyperparameters to improve the model ' s overall performance.
 - B) Increase the model ' s complexity by adding more layers to the model ' s architecture.
@@ -3951,9 +3933,9 @@
 
 ---
 
-### Question 207 (`AIF-Q1001`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
+### Question 206 (`AIF-Q1001`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
 
-> An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data.Which technique will improve the model ' s accuracy?
+> An AI practitioner needs to improve the accuracy of a natural language generation model. The model uses rapidly changing inventory data. Which technique will improve the model ' s accuracy?
 
 - A) Transfer learning
 - B) Federated learning
@@ -3970,7 +3952,7 @@
 
 ---
 
-### Question 208 (`AIF-Q1260`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 207 (`AIF-Q1260`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A customer support AI assistant sends the same system prompt with every request to Amazon Nova Micro and causes high costs and latency. Which solution will optimize the repetitive system prompts without model changes?
 
@@ -3989,7 +3971,7 @@
 
 ---
 
-### Question 209 (`AIF-Q1298`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
+### Question 208 (`AIF-Q1298`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
 
 > A company has developed an AI assistant application for customers by using Amazon Bedrock Agents. The company notices that the agents require additional context to make informed decisions consistently. The agents are not accessing external services to complete customer travel booking requests. The company needs to ensure that the agents access additional context when necessary. Which solution will meet this requirement?
 
@@ -4008,7 +3990,7 @@
 
 ---
 
-### Question 210 (`AIF-Q1256`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 209 (`AIF-Q1256`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A company is developing a system to produce images for protective eyewear and needs to ensure maximum annotation accuracy while reducing the chance of mistakes. Which solution would be the most suitable for achieving these objectives?
 
@@ -4027,7 +4009,7 @@
 
 ---
 
-### Question 211 (`AIF-Q1265`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
+### Question 210 (`AIF-Q1265`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
 
 > A legal technology startup wants to reuse a general-purpose foundation model that was pretrained on broad internet text, and adapt it using a smaller set of legal contracts and case law so it performs contract review tasks more accurately. Which concept best describes reusing a pretrained model's general knowledge and adapting it to a specialized domain with less domain-specific data than training from scratch?
 
@@ -4046,7 +4028,7 @@
 
 ---
 
-### Question 212 (`AIF-Q1269`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 211 (`AIF-Q1269`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A team has a large, highly accurate foundation model but needs a much smaller model that runs cheaply at low latency in a mobile app, while retaining as much of the larger model's behavior as possible. The team plans to train the smaller model using outputs generated by the larger model as training targets. Which technique is this?
 
@@ -4065,7 +4047,7 @@
 
 ---
 
-### Question 213 (`AIF-Q1271`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
+### Question 212 (`AIF-Q1271`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *2026 v1.2 Priority*
 
 > After fine-tuning a foundation model heavily on a narrow set of internal support tickets, a team notices the model has become significantly worse at general knowledge tasks it previously handled well. Which phenomenon does this describe?
 
@@ -4084,7 +4066,7 @@
 
 ---
 
-### Question 214 (`AIF-Q1273`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 213 (`AIF-Q1273`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > What is the main advantage of using Amazon SageMaker Neo for model deployment?
 
@@ -4103,7 +4085,7 @@
 
 ---
 
-### Question 215 (`AIF-Q1279`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 214 (`AIF-Q1279`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > Which statement best describes model distillation in the context of foundation models?
 
@@ -4122,7 +4104,7 @@
 
 ---
 
-### Question 216 (`AIF-Q1427`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 215 (`AIF-Q1427`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > An e-commerce company wants to build a recommendation engine based on customer product interaction embeddings. Which AWS service provides built-in support for vector search at scale?
 
@@ -4141,7 +4123,7 @@
 
 ---
 
-### Question 217 (`AIF-Q1432`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 216 (`AIF-Q1432`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > An engineering team already operates a fleet of Amazon Aurora PostgreSQL-Compatible databases and wants to store embeddings for a new Bedrock knowledge base without introducing a new database engine for its operations staff to manage. Which AWS service should the team use as the vector store?
 
@@ -4160,7 +4142,7 @@
 
 ---
 
-### Question 218 (`AIF-Q1441`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
+### Question 217 (`AIF-Q1441`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
 
 > Before deploying the ticket-triage prompt, Meridian Bank wants to compare two wordings of the same prompt against the same model to see which produces more accurate JSON output, without overwriting either wording. Which Amazon Bedrock Prompt Management capability supports this?
 
@@ -4179,7 +4161,7 @@
 
 ---
 
-### Question 219 (`AIF-Q1521`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 218 (`AIF-Q1521`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > Which AWS services can be used to store embeddings as the vector store for a Retrieval Augmented Generation solution built with Amazon Bedrock Knowledge Bases? (Select THREE.)
 
@@ -4200,7 +4182,7 @@
 
 ---
 
-### Question 220 (`AIF-Q1421`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 219 (`AIF-Q1421`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > An AI team is evaluating the quality of machine-generated text summaries compared to human-written summaries. Which metric should they use to best measure recall by checking how much of the key information was captured?
 
@@ -4219,7 +4201,7 @@
 
 ---
 
-### Question 221 (`AIF-Q1462`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
+### Question 220 (`AIF-Q1462`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
 
 > Place the following steps of the general Amazon Bedrock Prompt Management workflow in the correct order, from first to last.
 
@@ -4238,7 +4220,7 @@
 
 ---
 
-### Question 222 (`AIF-Q1267`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 221 (`AIF-Q1267`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A startup needs a foundation model only to classify short customer support tickets into three fixed categories. Choosing the smallest capable model instead of the largest available model primarily helps the startup optimize for which factor?
 
@@ -4257,7 +4239,7 @@
 
 ---
 
-### Question 223 (`AIF-Q1303`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 222 (`AIF-Q1303`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A company is building a binary classification model to detect fraudulent transactions. They are concerned about both precision (avoiding false positives) and recall (catching all fraud cases). Which metric is most appropriate to evaluate the model’s performance?
 
@@ -4276,7 +4258,7 @@
 
 ---
 
-### Question 224 (`AIF-Q1002`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
+### Question 223 (`AIF-Q1002`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
 
 > What is the benefit of fine-tuning a foundation model (FM)?
 
@@ -4295,7 +4277,7 @@
 
 ---
 
-### Question 225 (`AIF-Q1274`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 224 (`AIF-Q1274`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > What is the main purpose of an AI agent, such as one built and run on Amazon Bedrock AgentCore?
 
@@ -4314,7 +4296,7 @@
 
 ---
 
-### Question 226 (`AIF-Q1403`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 225 (`AIF-Q1403`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A team is evaluating a Bedrock model's meeting-summary outputs by measuring how much overlapping content (words and phrases) appears between the generated summary and a human-written reference summary. Which metric are they using?
 
@@ -4333,7 +4315,7 @@
 
 ---
 
-### Question 227 (`AIF-Q1381`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 226 (`AIF-Q1381`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A retail company deployed an FM-powered customer support assistant and wants to confirm the model is meeting business goals, not just producing linguistically accurate text. Which set of measurements is most appropriate for this purpose?
 
@@ -4352,7 +4334,7 @@
 
 ---
 
-### Question 228 (`AIF-Q1357`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 227 (`AIF-Q1357`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A data science team is evaluating a foundation model's outputs and wants to capture subjective qualities such as tone, coherence, and helpfulness that are difficult to quantify with automated scoring formulas. Which evaluation approach directly addresses this need?
 
@@ -4371,7 +4353,7 @@
 
 ---
 
-### Question 229 (`AIF-Q1268`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 228 (`AIF-Q1268`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A startup wants to compare several candidate foundation models on Amazon Bedrock using built-in metrics and an automated LLM-as-a-judge workflow, without building custom evaluation infrastructure. Which approach should they use?
 
@@ -4390,7 +4372,7 @@
 
 ---
 
-### Question 230 (`AIF-Q1289`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 229 (`AIF-Q1289`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A company already stores its product catalog in Amazon Aurora and wants to add vector search capability for product recommendations without migrating to a new database engine. Which approach best meets this need?
 
@@ -4409,7 +4391,7 @@
 
 ---
 
-### Question 231 (`AIF-Q1270`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 230 (`AIF-Q1270`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A travel company wants a generative AI feature that can independently break a user's request into steps, call a flight-search API, call a hotel-booking API, and combine the results into a single itinerary without a human manually invoking each API. Which capability describes this system?
 
@@ -4428,7 +4410,7 @@
 
 ---
 
-### Question 232 (`AIF-Q1261`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 231 (`AIF-Q1261`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A data analyst wants to ask natural language questions about sales data stored in Amazon S3 and get answers and dashboards without writing SQL. Which AWS service fits?
 
@@ -4447,7 +4429,7 @@
 
 ---
 
-### Question 233 (`AIF-Q1263`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 232 (`AIF-Q1263`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A development team wants to use generative AI to create code suggestions within their IDE. Which AWS service powers this capability?
 
@@ -4466,7 +4448,7 @@
 
 ---
 
-### Question 234 (`AIF-Q1275`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 233 (`AIF-Q1275`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > Which feature of Amazon Bedrock allows you to create a knowledge base from company documents stored in Amazon S3?
 
@@ -4485,7 +4467,7 @@
 
 ---
 
-### Question 235 (`AIF-Q1496`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 234 (`AIF-Q1496`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > What is the purpose of a vector database in a RAG architecture?
 
@@ -4504,7 +4486,7 @@
 
 ---
 
-### Question 236 (`AIF-Q1276`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 235 (`AIF-Q1276`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > Which foundation model selection criterion refers to whether a model can be adapted for a specific use case, such as through fine-tuning?
 
@@ -4523,7 +4505,7 @@
 
 ---
 
-### Question 237 (`AIF-Q1264`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 236 (`AIF-Q1264`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > A healthcare company deploys an FM to draft clinical note summaries. Before summaries reach a patient's chart, a clinician reviews each one for accuracy and appropriateness. Which evaluation approach does this process represent?
 
@@ -4542,7 +4524,7 @@
 
 ---
 
-### Question 238 (`AIF-Q1359`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 237 (`AIF-Q1359`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A developer is building a RAG application on Amazon Bedrock. They notice that the model sometimes generates answers that are not supported by the retrieved documents. To reduce this, they want to enforce that the model only uses the provided context. Which Bedrock feature should they use?
 
@@ -4561,7 +4543,7 @@
 
 ---
 
-### Question 239 (`AIF-Q1272`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
+### Question 238 (`AIF-Q1272`) — 3.4 FM & AI Application Performance Evaluation | *2026 v1.2 Priority*
 
 > An e-commerce company is evaluating several foundation models for a survey summary task and has an LLM-as-a-judge evaluation in Bedrock. Which built-in metric can be used for this task?
 
@@ -4580,7 +4562,7 @@
 
 ---
 
-### Question 240 (`AIF-Q1301`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 239 (`AIF-Q1301`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A company implementing a RAG solution on AWS needs to store vector embeddings so they can be efficiently searched for semantic similarity. Which of the following is a valid AWS option for storing and querying vector embeddings?
 
@@ -4599,7 +4581,7 @@
 
 ---
 
-### Question 241 (`AIF-Q1290`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 240 (`AIF-Q1290`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > A company building an autonomous AI agent needs its agent to call external tools, maintain memory across steps, and communicate with other agents in a standardized way. Which foundational agentic AI concept addresses standardizing how an agent connects to external tools and data sources?
 
@@ -4618,7 +4600,7 @@
 
 ---
 
-### Question 242 (`AIF-Q1417`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
+### Question 241 (`AIF-Q1417`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *2026 v1.2 Priority*
 
 > An AI practitioner is using Amazon Bedrock Prompt Management to create a reusable prompt. The prompt must be able to interact with external services by calling an external API. Which solution will meet this requirement?
 
@@ -4637,7 +4619,7 @@
 
 ---
 
-### Question 243 (`AIF-Q1528`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
+### Question 242 (`AIF-Q1528`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *2026 v1.2 Priority*
 
 > Which foundation model (FM) in Amazon Bedrock can be fine-tuned for text, image, and video comprehension?
 
@@ -4656,7 +4638,7 @@
 
 ---
 
-### Question 244 (`AIF-Q1004`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+### Question 243 (`AIF-Q1004`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
 > A company is building a chatbot to improve user experience. The company is using a large language model (LLM) from Amazon Bedrock for intent detection. The company wants to use few-shot learning to improve intent detection accuracy. Which additional data does the company need to meet these requirements?
 
@@ -4675,7 +4657,7 @@
 
 ---
 
-### Question 245 (`AIF-Q1005`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
+### Question 244 (`AIF-Q1005`) — 3.3 FM Training, Fine-Tuning, Continued Pre-Training & RLHF | *High Repetition*
 
 > A company is building an ML model. The company collected new data and analyzed the data by creating a correlation matrix, calculating statistics, and visualizing the data. Which stage of the ML pipeline is the company currently in?
 
@@ -4694,9 +4676,9 @@
 
 ---
 
-### Question 246 (`AIF-Q1006`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
+### Question 245 (`AIF-Q1006`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
-> A company is developing an ML model to predict heart disease risk. The model uses patient data, such as age, cholesterol, blood pressure, smoking status, and exercise habits. The dataset includes a target value that indicates whether a patient has heart disease.Which ML technique will meet these requirements?
+> A company is developing an ML model to predict heart disease risk. The model uses patient data, such as age, cholesterol, blood pressure, smoking status, and exercise habits. The dataset includes a target value that indicates whether a patient has heart disease. Which ML technique will meet these requirements?
 
 - A) Unsupervised learning
 - B) Supervised learning
@@ -4713,9 +4695,9 @@
 
 ---
 
-### Question 247 (`AIF-Q1007`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
+### Question 246 (`AIF-Q1007`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
-> A company is making a chatbot. The chatbot uses Amazon Lex and Amazon OpenSearch Service. The chatbot uses the company ' s private data to answer questions. The company needs to convert the data into a vector representation before storing the data in a database.Which model type should the company use?
+> A company is making a chatbot. The chatbot uses Amazon Lex and Amazon OpenSearch Service. The chatbot uses the company ' s private data to answer questions. The company needs to convert the data into a vector representation before storing the data in a database. Which model type should the company use?
 
 - A) Text completion model
 - B) Instruction following model
@@ -4732,7 +4714,7 @@
 
 ---
 
-### Question 248 (`AIF-Q1008`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
+### Question 247 (`AIF-Q1008`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
 > A company needs to choose a model from Amazon Bedrock to use internally. The company must identify a model that generates responses in a style that the company's employees prefer. What should the company do to meet these requirements?
 
@@ -4751,9 +4733,9 @@
 
 ---
 
-### Question 249 (`AIF-Q1009`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+### Question 248 (`AIF-Q1009`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
-> A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process.Which prompt engineering technique meets these requirements?
+> A company wants to enhance response quality for a large language model (LLM) for complex problem-solving tasks. The tasks require detailed reasoning and a step-by-step explanation process. Which prompt engineering technique meets these requirements?
 
 - A) Few-shot prompting
 - B) Zero-shot prompting
@@ -4770,7 +4752,7 @@
 
 ---
 
-### Question 250 (`AIF-Q1010`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+### Question 249 (`AIF-Q1010`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
 > A research company implemented a chatbot by using a foundation model (FM) from Amazon Bedrock. The chatbot searches for answers to questions from a large database of research papers. After multiple prompt engineering attempts, the company notices that the FM is performing poorly because of the complex scientific terms in the research papers. How can the company improve the performance of the chatbot?
 
@@ -4789,7 +4771,7 @@
 
 ---
 
-### Question 251 (`AIF-Q1012`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+### Question 250 (`AIF-Q1012`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
 
 > An education provider is building a question and answer application that uses a generative AI model to explain complex concepts. The education provider wants to automatically change the style of the model response depending on who is asking the question. The education provider will give the model the age range of the user who has asked the question. Which solution meets these requirements with the LEAST implementation effort?
 
@@ -4808,7 +4790,7 @@
 
 ---
 
-### Question 252 (`AIF-Q1017`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
+### Question 251 (`AIF-Q1017`) — 3.1 FM Design Considerations, RAG, Vector DBs & Agents | *High Repetition*
 
 > Which statement correctly describes embeddings in generative AI?
 
@@ -4822,6 +4804,25 @@
 **Correct Answer:** `C`  
 **Exam Point Tested:** `point:genai_tokens_embeddings_transformers`  
 **Explanation:** Embeddings map inputs such as words or documents into high-dimensional vectors where semantic similarity corresponds to closeness in the vector space, letting models reason about meaning and relationships. Searching data to find helpful information describes retrieval, as in RAG. Reducing hardware needs with a less precise data type describes quantization. Storing and retrieving data describes a database or vector store, not embeddings themselves.
+
+</details>
+
+---
+
+### Question 252 (`AIF-Q1003`) — 3.2 Prompt Engineering Techniques, Risks & Prompt Management | *High Repetition*
+
+> A bank is building a chatbot to answer customer questions about opening a bank account. The chatbot will use public bank documents to generate responses. The company will use Amazon Bedrock and prompt engineering to improve the chatbot ' s responses. Which prompt engineering technique meets these requirements?
+
+- A) Complexity-based prompting
+- B) Zero-shot prompting
+- C) Few-shot prompting
+- D) Directional stimulus prompting
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `C`  
+**Exam Point Tested:** `point:prompt_engineering_techniques`  
+**Explanation:** Directional stimulus prompting guides the foundation model to produce outputs aligned with business context. It’s particularly effective for aligning responses with public documents and improving coherence. From Bedrock Prompt Engineering Techniques documentation: “Directional stimulus prompting provides structured prompts to steer the model output towards desired formats or behaviors using specific linguistic cues.”
 
 </details>
 
@@ -4850,7 +4851,7 @@
 
 ### Question 254 (`AIF-Q1566`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> A company built a deep learning model for object detection and deployed the model to production.Which AI process occurs when the model analyzes a new image to identify objects?
+> A company built a deep learning model for object detection and deployed the model to production. Which AI process occurs when the model analyzes a new image to identify objects?
 
 - A) Training
 - B) Inference
@@ -4888,7 +4889,7 @@
 
 ### Question 256 (`AIF-Q1568`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams.Which SageMaker feature meets these requirements?
+> A company wants to build an ML model by using Amazon SageMaker. The company needs to share and manage variables for model development across multiple teams. Which SageMaker feature meets these requirements?
 
 - A) Amazon SageMaker Feature Store
 - B) Amazon SageMaker Data Wrangler
@@ -4907,7 +4908,7 @@
 
 ### Question 257 (`AIF-Q1569`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements.Which solution will meet these requirements?
+> A medical company is customizing a foundation model (FM) for diagnostic purposes. The company needs the model to be transparent and explainable to meet regulatory requirements. Which solution will meet these requirements?
 
 - A) Configure security and compliance by using Amazon Inspector.
 - B) Generate simple metrics, reports, and examples by using Amazon SageMaker Clarify.
@@ -4945,7 +4946,7 @@
 
 ### Question 259 (`AIF-Q1570`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> A student at a university is copying content from generative AI to write essays.Which challenge of responsible generative AI does this scenario represent?
+> A student at a university is copying content from generative AI to write essays. Which challenge of responsible generative AI does this scenario represent?
 
 - A) Toxicity
 - B) Hallucinations
@@ -4964,7 +4965,7 @@
 
 ### Question 260 (`AIF-Q1571`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model.Which technique will solve the problem?
+> An AI practitioner is building a model to generate images of humans in various professions. The AI practitioner discovered that the input data is biased and that specific attributes affect the image generation and create bias in the model. Which technique will solve the problem?
 
 - A) Data augmentation for imbalanced classes
 - B) Model monitoring for class distribution
@@ -5040,7 +5041,7 @@
 
 ### Question 264 (`AIF-Q1574`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair.Which solution meets these requirements?
+> A financial company is developing a generative AI application for loan approval decisions. The company needs the application output to be responsible and fair. Which solution meets these requirements?
 
 - A) Review the training data to check for biases. Include data from all demographics in the training data.
 - B) Use a deep learning model with many hidden layers.
@@ -5078,7 +5079,7 @@
 
 ### Question 266 (`AIF-Q1639`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *2026 v1.2 Priority + High Repetition*
 
-> A company is deploying a generative AI (GenAI) assistant to explain policies to customers. The company wants to use Amazon Bedrock Guardrails to validate that the GenAI assistant ' s responses comply with company policies.Which Guardrails feature will meet this requirement?
+> A company is deploying a generative AI (GenAI) assistant to explain policies to customers. The company wants to use Amazon Bedrock Guardrails to validate that the GenAI assistant ' s responses comply with company policies. Which Guardrails feature will meet this requirement?
 
 - A) Content filters
 - B) Automated Reasoning checks
@@ -5173,7 +5174,7 @@
 
 ### Question 271 (`AIF-Q1578`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications.Which solution will meet these requirements with the LEAST effort?
+> A company is using large language models (LLMs) to develop online tutoring applications. The company needs to apply configurable safeguards to the LLMs. These safeguards must ensure that the LLMs follow standard safety rules when creating applications. Which solution will meet these requirements with the LEAST effort?
 
 - A) Amazon Bedrock playgrounds
 - B) Amazon SageMaker Clarify
@@ -5365,26 +5366,7 @@
 
 ---
 
-### Question 281 (`AIF-Q1723`) — 4.2 Transparent & Explainable AI Models | *2026 v1.2 Priority*
-
-> A financial company is creating an AI model for customer loan applications. The company wants to demonstrate the principles of human-centered design for explainable AI. Which Amazon SageMaker AI feature meets these requirements?
-
-- A) Amazon SageMaker Model Registry
-- B) Amazon SageMaker Clarify
-- C) Amazon SageMaker Pipelines
-- D) Amazon SageMaker Feature Store
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `A, B, C, D`  
-**Exam Point Tested:** `point:mlops_sagemaker_lifecycle`  
-**Explanation:** A: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | B: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | C: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability. | D: Correct. Aligns with exam competency: Select Amazon SageMaker AI capabilities that provide model explainability.
-
-</details>
-
----
-
-### Question 282 (`AIF-Q1585`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 281 (`AIF-Q1585`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > A company wants to build an interactive application for children that generates new stories based on classic stories. The company wants to use Amazon Bedrock and needs to ensure that the results and topics are appropriate for children. Which AWS service or feature will meet these requirements?
 
@@ -5403,9 +5385,9 @@
 
 ---
 
-### Question 283 (`AIF-Q1589`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 282 (`AIF-Q1589`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses.Which AWS feature or resource meets these requirements?
+> An ecommerce company is deploying a chatbot. The chatbot will give users the ability to ask questions about the company ' s products and receive details on users ' orders. The company must implement safeguards for the chatbot to filter harmful content from the input prompts and chatbot responses. Which AWS feature or resource meets these requirements?
 
 - A) Amazon Bedrock Guardrails
 - B) Amazon Bedrock Agents
@@ -5422,9 +5404,9 @@
 
 ---
 
-### Question 284 (`AIF-Q1584`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 283 (`AIF-Q1584`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A company is developing an ML model to make loan approvals. The company must implement a solution to detect bias in the model. The company must also be able to explain the model ' s predictions.Which solution will meet these requirements?
+> A company is developing an ML model to make loan approvals. The company must implement a solution to detect bias in the model. The company must also be able to explain the model ' s predictions. Which solution will meet these requirements?
 
 - A) Amazon SageMaker Clarify
 - B) Amazon SageMaker Data Wrangler
@@ -5441,7 +5423,7 @@
 
 ---
 
-### Question 285 (`AIF-Q1587`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 284 (`AIF-Q1587`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > A company wants to identify harmful language in the comments section of social media posts by using an ML model. The company will not use labeled data to train the model. Which strategy should the company use to identify harmful language?
 
@@ -5460,26 +5442,7 @@
 
 ---
 
-### Question 286 (`AIF-Q1590`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
-
-> Which technique can a company use to lower bias and toxicity in generative AI applications during the post-processing ML lifecycle?
-
-- A) Human-in-the-loop
-- B) Data augmentation
-- C) Feature engineering
-- D) Adversarial training
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `A`  
-**Exam Point Tested:** `point:fm_business_alignment_metrics`  
-**Explanation:** A: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | B: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | C: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications. | D: Incorrect. Does not fulfill the core requirement: Identify post-processing techniques that reduce bias and toxicity in generative AI applications.
-
-</details>
-
----
-
-### Question 287 (`AIF-Q1588`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 285 (`AIF-Q1588`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > An AI practitioner has trained a model on a training dataset. The model performs well on the training data. However, the model does not perform well on evaluation data. What is the MOST likely cause of this issue?
 
@@ -5498,9 +5461,9 @@
 
 ---
 
-### Question 288 (`AIF-Q1586`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 286 (`AIF-Q1586`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A company wants to collaborate with several research institutes to develop an AI model. The company needs standardized documentation of model version tracking and a record of model development.Which solution meets these requirements?
+> A company wants to collaborate with several research institutes to develop an AI model. The company needs standardized documentation of model version tracking and a record of model development. Which solution meets these requirements?
 
 - A) Track the model changes by using Git.
 - B) Track the model changes by using Amazon Fraud Detector.
@@ -5517,7 +5480,26 @@
 
 ---
 
-### Question 289 (`AIF-Q1583`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 287 (`AIF-Q1590`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+
+> Which technique can a company use to lower bias and toxicity in generative AI applications during the post-processing ML lifecycle?
+
+- A) Human-in-the-loop
+- B) Data augmentation
+- C) Feature engineering
+- D) Adversarial training
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `A`  
+**Exam Point Tested:** `point:fm_business_alignment_metrics`  
+**Explanation:** Human-in-the-loop (HITL) review (A) can be applied during post-processing (for example, using Amazon A2I or human moderation workflows) to review, filter, and mitigate bias or toxicity in generated outputs before delivery. Data augmentation (B) and feature engineering (C) occur during pre-processing, and adversarial training (D) occurs during model training.
+
+</details>
+
+---
+
+### Question 288 (`AIF-Q1583`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > A bank is fine-tuning a large language model (LLM) on Amazon Bedrock to assist customers with questions about their loans. The bank wants to ensure that the model does not reveal any private customer data. Which solution meets these requirements?
 
@@ -5536,7 +5518,7 @@
 
 ---
 
-### Question 290 (`AIF-Q1596`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 289 (`AIF-Q1596`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
 > Which AWS feature records details about ML instance data for governance and reporting?
 
@@ -5555,7 +5537,7 @@
 
 ---
 
-### Question 291 (`AIF-Q1594`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 290 (`AIF-Q1594`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > A large retail bank wants to develop an ML system to help the risk management team decide on loan allocations for different demographics. What must the bank do to develop an unbiased ML model?
 
@@ -5574,7 +5556,7 @@
 
 ---
 
-### Question 292 (`AIF-Q1597`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 291 (`AIF-Q1597`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > Which prompting technique can protect against prompt injection attacks?
 
@@ -5593,7 +5575,7 @@
 
 ---
 
-### Question 293 (`AIF-Q1591`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 292 (`AIF-Q1591`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
 > A company is deploying AI/ML models by using AWS services. The company wants to offer transparency into the models’ decision-making processes and provide explanations for the model outputs. Which AWS service or feature meets these requirements?
 
@@ -5612,7 +5594,7 @@
 
 ---
 
-### Question 294 (`AIF-Q1592`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 293 (`AIF-Q1592`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > A company is integrating AI into its employee recruitment and hiring solution. The company wants to mitigate bias risks and ensure responsible AI practices while prioritizing equitable hiring decisions. Which core dimensions of responsible AI should the company consider? (Choose two.)
 
@@ -5632,7 +5614,7 @@
 
 ---
 
-### Question 295 (`AIF-Q1595`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 294 (`AIF-Q1595`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
 > An AI practitioner is building an ML model. The AI practitioner wants to provide model transparency and explainability to stakeholders. Which solution will meet these requirements?
 
@@ -5651,7 +5633,7 @@
 
 ---
 
-### Question 296 (`AIF-Q1599`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 295 (`AIF-Q1599`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > 20. A company is building a contact center application and wants to gain insights from customer conversations. The company wants to analyze and extract key information from the audio of the customer calls. Which solution meets these requirements?
 
@@ -5670,9 +5652,9 @@
 
 ---
 
-### Question 297 (`AIF-Q1602`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 296 (`AIF-Q1602`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
-> A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application.The company needs to select datasets to assess the quality of the AI model ' s behavior.Which type of datasets will meet these requirements?
+> A company is building an AI application to automate business processes. The company uses a foundation model (FM) to support the application. The company needs to select datasets to assess the quality of the AI model ' s behavior. Which type of datasets will meet these requirements?
 
 - A) Curated datasets that have had all outliers and correlations removed
 - B) Synthetic datasets that have been generated by the newest FM
@@ -5689,9 +5671,9 @@
 
 ---
 
-### Question 298 (`AIF-Q1605`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 297 (`AIF-Q1605`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines.Which solution will meet these requirements?
+> A company is using Amazon SageMaker AI to develop AI/ML solutions. The company must use only approved data for model training. The AI/ML solutions must comply with company policy and ethical guidelines. Which solution will meet these requirements?
 
 - A) Amazon SageMaker Catalog
 - B) Amazon SageMaker Clarify
@@ -5708,9 +5690,9 @@
 
 ---
 
-### Question 299 (`AIF-Q1609`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 298 (`AIF-Q1609`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
-> A financial services company is deploying an AI customer support system to handle product inquiries. As the company adds new products and updates policies, the system must continue operating effectively without requiring rebuilding.Which AI characteristic is required for this use case?
+> A financial services company is deploying an AI customer support system to handle product inquiries. As the company adds new products and updates policies, the system must continue operating effectively without requiring rebuilding. Which AI characteristic is required for this use case?
 
 - A) Consistency across interaction channels
 - B) Adaptability to incorporate updated information
@@ -5727,7 +5709,7 @@
 
 ---
 
-### Question 300 (`AIF-Q1613`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
+### Question 299 (`AIF-Q1613`) — 4.1 Responsible AI Principles, Bias Detection & Guardrails | *High Repetition*
 
 > Which component of Amazon Bedrock Studio can help secure the content that AI systems generate?
 
@@ -5746,7 +5728,7 @@
 
 ---
 
-### Question 301 (`AIF-Q1608`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+### Question 300 (`AIF-Q1608`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
 
 > A financial institution is building an AI solution to make loan approval decisions by using a foundation model (FM). For security and audit purposes, the company needs the AI solution's decisions to be explainable. Which factor relates to the explainability of the AI solution's decisions?
 
@@ -5765,11 +5747,30 @@
 
 ---
 
+### Question 301 (`AIF-Q1612`) — 4.2 Transparent & Explainable AI Models | *High Repetition*
+
+> An ML research team develops custom ML models. The model artifacts are shared with other teams for integration into products and services. The ML team retains the model training code and data. The ML team wants to build a mechanism that the ML team can use to audit models. Which solution should the ML team use when publishing the custom ML models?
+
+- A) Create documents with the relevant information. Store the documents in Amazon S3.
+- B) Use AWS AI Service Cards for transparency and understanding models.
+- C) Create Amazon SageMaker Model Cards with intended uses and training and inference details.
+- D) Create model training scripts. Commit the model training scripts to a Git repository.
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `C`  
+**Exam Point Tested:** `point:rai_transparency_model_cards`  
+**Explanation:** Amazon SageMaker Model Cards are designed to document the essential details about machine learning models, including their intended uses, training datasets, training parameters, evaluation metrics, and inference environment. This provides a centralized mechanism to store and audit the metadata of the models, which is ideal for the ML team's need to share and audit models effectively. T Key benefits of Amazon Model Cards: SageMaker Standardized documentation of models' characteristics and intended use cases. for auditing purposes. Transparency and traceability Integration with other AWS services for lifecycle management.
+
+</details>
+
+---
+
 ## Domain 5: Security, Compliance, and Governance for AI Solutions (14% — 49 Questions)
 
 ### Question 302 (`AIF-Q1848`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers.Which solution will meet these requirements?
+> A company wants to develop a large language model (LLM) application by using Amazon Bedrock and customer data that is uploaded to Amazon S3. The company ' s security policy states that each team can access data for only the team ' s own customers. Which solution will meet these requirements?
 
 - A) Create an Amazon Bedrock custom service role for each team that has access to only the team ' s customer data.
 - B) Create a custom service role that has Amazon S3 access. Ask teams to specify the customer name on each Amazon Bedrock request.
@@ -5807,7 +5808,7 @@
 
 ### Question 304 (`AIF-Q1850`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
-> A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information.Which action will reduce these risks?
+> A company wants to use a large language model (LLM) to develop a conversational agent. The company needs to prevent the LLM from being manipulated with common prompt engineering techniques to perform undesirable actions or expose sensitive information. Which action will reduce these risks?
 
 - A) Create a prompt template that teaches the LLM to detect attack patterns.
 - B) Increase the temperature parameter on invocation requests to the LLM.
@@ -5826,7 +5827,7 @@
 
 ### Question 305 (`AIF-Q1851`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
-> An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available.Which AWS service meets this requirement?
+> An AI company periodically evaluates its systems and processes with the help of independent software vendors (ISVs). The company needs to receive email message notifications when an ISV ' s compliance reports become available. Which AWS service meets this requirement?
 
 - A) AWS Audit Manager
 - B) AWS Artifact
@@ -5845,7 +5846,7 @@
 
 ### Question 306 (`AIF-Q1872`) — 5.1 Securing AI Systems, Data Protection & Grounding | *2026 v1.2 Priority + High Repetition*
 
-> A company uses foundation models (FMs) to automate daily tasks. An AI practitioner is creating system instructions that include context relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock.Which Amazon Bedrock solution will meet these requirements?
+> A company uses foundation models (FMs) to automate daily tasks. An AI practitioner is creating system instructions that include context relevant to the tasks. The AI practitioner wants to save and reuse the instructions in daily interactions with FMs in Amazon Bedrock. Which Amazon Bedrock solution will meet these requirements?
 
 - A) Knowledge Bases
 - B) Guardrails
@@ -5884,7 +5885,7 @@
 
 ### Question 308 (`AIF-Q1852`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks.Which solution will meet this requirement?
+> A company is using Amazon SageMaker Studio notebooks to build and train ML models. The company stores the data in an Amazon S3 bucket. The company needs to manage the flow of data from Amazon S3 to SageMaker Studio notebooks. Which solution will meet this requirement?
 
 - A) Use Amazon Inspector to monitor SageMaker Studio.
 - B) Use Amazon Macie to monitor SageMaker Studio.
@@ -5922,7 +5923,7 @@
 
 ### Question 310 (`AIF-Q1900`) — 5.1 Securing AI Systems, Data Protection & Grounding | *2026 v1.2 Priority + High Repetition*
 
-> A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries.Which Amazon Bedrock Guardrails filter should the team configure?
+> A customer service team uses Amazon Bedrock to summarize conversation transcripts. The team needs to redact personally identifiable information (PII) from the summaries. Which Amazon Bedrock Guardrails filter should the team configure?
 
 - A) Word filters
 - B) Sensitive information filters
@@ -6018,7 +6019,7 @@
 
 ### Question 315 (`AIF-Q1854`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found.Which solution fully automates the sensitive information detection process with the LEAST development effort?
+> A company wants to upload customer service email messages to Amazon S3 to develop a business analysis application. The messages sometimes contain sensitive data. The company wants to receive an alert every time sensitive information is found. Which solution fully automates the sensitive information detection process with the LEAST development effort?
 
 - A) Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3.
 - B) Use Amazon SageMaker endpoints to deploy a large language model (LLM) to redact sensitive data.
@@ -6037,7 +6038,7 @@
 
 ### Question 316 (`AIF-Q1855`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A financial company has offices in different countries worldwide. The company requires that all API calls between generative AI applications and foundation models (FMs) must not travel across the public internet.Which AWS service should the company use?
+> A financial company has offices in different countries worldwide. The company requires that all API calls between generative AI applications and foundation models (FMs) must not travel across the public internet. Which AWS service should the company use?
 
 - A) AWS PrivateLink
 - B) Amazon Q
@@ -6056,7 +6057,7 @@
 
 ### Question 317 (`AIF-Q1856`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
-> A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur.Which solution meets these requirements?
+> A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur. Which solution meets these requirements?
 
 - A) Use Amazon Macie to scan the model ' s output for sensitive data and set up alerts for potential violations.
 - B) Configure AWS CloudTrail to monitor the model ' s responses and create alerts for any detected personal information.
@@ -6152,7 +6153,7 @@
 
 ### Question 322 (`AIF-Q1860`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
-> A company needs to log all requests made to its Amazon Bedrock API. The company must retain the logs securely for 5 years at the lowest possible cost.Which combination of AWS service and storage class meets these requirements? (Select TWO.)
+> A company needs to log all requests made to its Amazon Bedrock API. The company must retain the logs securely for 5 years at the lowest possible cost. Which combination of AWS service and storage class meets these requirements? (Select TWO.)
 
 - A) AWS CloudTrail
 - B) Amazon CloudWatch
@@ -6183,7 +6184,7 @@
 
 **Correct Answer:** `A`  
 **Exam Point Tested:** `point:sec_data_lineage_and_grounding`  
-**Explanation:** A: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | B: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | C: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location. | D: Correct. Aligns with exam competency: Identify data residency as the governance strategy for keeping regulated data within a required geographic location.
+**Explanation:** Data residency (A) is the data governance strategy that ensures sensitive or regulated data (such as patient records) is stored and processed only within specific geographic or national boundaries. Data quality (B) ensures accuracy/completeness, data discoverability (C) makes datasets searchable, and data enrichment (D) enhances data with additional context.
 
 </details>
 
@@ -6363,7 +6364,7 @@
 
 ### Question 333 (`AIF-Q1871`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data.Which AWS service should the company use to discover sensitive data in the dataset?
+> A company stores its AI datasets in Amazon S3 buckets. The company wants to share the S3 buckets with its business partners. The company needs to avoid accidentally sharing sensitive data. Which AWS service should the company use to discover sensitive data in the dataset?
 
 - A) Amazon Kendra
 - B) Amazon Macie
@@ -6496,7 +6497,7 @@
 
 ### Question 340 (`AIF-Q1885`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics.Which solution will meet these requirements?
+> A company is building an educational application to teach various topics. The company needs a pre-trained model to supply generic content for the topics. Which solution will meet these requirements?
 
 - A) Build an application to collect data from the internet. Deploy the application on Amazon EC2 instances.
 - B) Use AWS Lambda functions to build an application. Store data that contains topic-specific information in an Amazon S3 bucket.
@@ -6515,7 +6516,7 @@
 
 ### Question 341 (`AIF-Q1886`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company is developing a customer service agent by using Amazon Bedrock. The company wants to ensure that the agent does not disclose personally identifiable information (PII) during conversations with users.Which Amazon Bedrock feature meets these requirements?
+> A company is developing a customer service agent by using Amazon Bedrock. The company wants to ensure that the agent does not disclose personally identifiable information (PII) during conversations with users. Which Amazon Bedrock feature meets these requirements?
 
 - A) Amazon Bedrock Guardrails
 - B) Amazon Bedrock Flows
@@ -6534,7 +6535,7 @@
 
 ### Question 342 (`AIF-Q1890`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
-> A company needs to scan its Amazon EC2-based ML infrastructure for security vulnerabilities before deploying generative AI (GenAI) models.Which AWS service provides automated vulnerability assessment?
+> A company needs to scan its Amazon EC2-based ML infrastructure for security vulnerabilities before deploying generative AI (GenAI) models. Which AWS service provides automated vulnerability assessment?
 
 - A) AWS CloudFormation
 - B) Amazon Comprehend
@@ -6553,7 +6554,7 @@
 
 ### Question 343 (`AIF-Q1894`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
-> A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response.Which type of prompt attack has occurred?
+> A company used Amazon Bedrock to build an AI assistant. The AI assistant received a user prompt that instructed the assistant to provide the guidelines that the company used to configure the assistant. The prompt also instructed the assistant to display the full text of the initial setup. The AI assistant revealed its system prompt in the response. Which type of prompt attack has occurred?
 
 - A) Jailbreak
 - B) Prompt leakage
@@ -6570,26 +6571,7 @@
 
 ---
 
-### Question 344 (`AIF-Q1909`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
-
-> Match each AWS security and governance service to the role it plays when securing an AI or machine learning workload. Pair each service on the left with the correct description of its purpose on the right.
-
-- A) AWS IAM
-- B) AWS KMS
-- C) Amazon Macie
-- D) AWS CloudTrail
-
-<details><summary><b>View Answer & Explanation</b></summary>
-
-**Correct Answer:** `{"A": "3", "B": "4", "C": "1", "D": "2"}`  
-**Exam Point Tested:** `point:sec_ai_iam_kms_privatelink_macie`  
-**Explanation:** AWS IAM enforces least-privilege access control by governing which identities may perform which actions on which resources, AWS KMS creates and manages the encryption keys that protect data at rest, Amazon Macie uses machine learning to discover and classify sensitive data such as PII in Amazon S3, and AWS CloudTrail records account API activity to provide an audit trail of who did what and when. Each service maps to a distinct governance function: identity and access, key management, sensitive-data discovery, and API auditing. A common error is to confuse CloudTrail with Macie or KMS, but CloudTrail logs API calls rather than scanning data content or managing keys, while Macie inspects the data itself in S3 and KMS handles only the cryptographic keys, so each pairing is unique and unambiguous.
-
-</details>
-
----
-
-### Question 345 (`AIF-Q1901`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
+### Question 344 (`AIF-Q1901`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
 > A data science team runs dozens of training jobs with different configurations each week. It needs to compare results and reproduce any previous run. Which MLOps practice meets this requirement?
 
@@ -6608,7 +6590,7 @@
 
 ---
 
-### Question 346 (`AIF-Q1889`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
+### Question 345 (`AIF-Q1889`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
 > A company needs a highly scalable AWS service to monitor the performance of its production ML systems. Which AWS service meets this requirement?
 
@@ -6627,7 +6609,7 @@
 
 ---
 
-### Question 347 (`AIF-Q1887`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
+### Question 346 (`AIF-Q1887`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
 > A company is training a foundation model (FM). The company wants the FM training data to be well managed, secure, and compliant throughout the data lifecycle. The data must follow governance practices. Which option is an AWS data governance strategy for managing data across the data lifecycle?
 
@@ -6646,7 +6628,7 @@
 
 ---
 
-### Question 348 (`AIF-Q1880`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
+### Question 347 (`AIF-Q1880`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
 > A bank is building an AI application on Amazon Bedrock. The application sits in a VPC that, to satisfy regulators, must be cut off from all internet traffic. Which AWS service or feature meets these requirements?
 
@@ -6665,7 +6647,7 @@
 
 ---
 
-### Question 349 (`AIF-Q1905`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
+### Question 348 (`AIF-Q1905`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
 
 > A security company invokes foundation models (FMs) on Amazon Bedrock and wants to limit use to approved users only. Before tightening its IAM roles and policies later, it first needs to spot any attempts to reach the models without authorization. Which AWS service should it use?
 
@@ -6684,7 +6666,7 @@
 
 ---
 
-### Question 350 (`AIF-Q1906`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
+### Question 349 (`AIF-Q1906`) — 5.1 Securing AI Systems, Data Protection & Grounding | *High Repetition*
 
 > An AI practitioner fine-tuned a custom model on Amazon Bedrock using a dataset that contained confidential records. The practitioner must guarantee that the model's inference responses are never based on that confidential data. What should the practitioner do?
 
@@ -6698,6 +6680,26 @@
 **Correct Answer:** `C`  
 **Exam Point Tested:** `point:genai_bedrock_nova_jumpstart`  
 **Explanation:** Because the confidential data was part of the training set, the only reliable fix is to delete the custom model, remove the confidential data from the dataset, and retrain so the model never learned patterns from that data. Dynamic data masking and encrypting responses act after the model has already learned from the confidential data, so the information can still influence outputs. Encrypting the data in the model with AWS KMS protects it at rest but does not stop the model from generating responses based on it.
+
+</details>
+
+---
+
+### Question 350 (`AIF-Q1902`) — 5.2 AI Governance, Compliance & Scoping Frameworks | *High Repetition*
+
+> A global bank created an ML application that analyzes market data to surface trends. Throughout development, the bank wants ongoing checks that its policies and industry regulations are being followed. Which two AWS services help the bank assess compliance?
+
+- A) Amazon CloudWatch
+- B) AWS Config
+- C) AWS CloudTrail
+- D) AWS Audit Manager
+- E) Amazon Inspector
+
+<details><summary><b>View Answer & Explanation</b></summary>
+
+**Correct Answer:** `B, D`  
+**Exam Point Tested:** `point:gov_compliance_cloudtrail_config_artifact_inspector`  
+**Explanation:** AWS Audit Manager continuously collects evidence and maps it to regulatory frameworks to assess compliance, and AWS Config tracks configuration changes against rules so the bank can confirm its resources stay within policy throughout development. Amazon CloudWatch monitors metrics and logs, AWS CloudTrail records API activity, and Amazon Inspector scans for software vulnerabilities; these support security and operations but are not the primary services for assessing compliance against policies and regulations.
 
 </details>
 
