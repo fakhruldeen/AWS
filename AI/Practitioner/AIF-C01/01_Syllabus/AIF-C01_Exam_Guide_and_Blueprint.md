@@ -2,6 +2,7 @@
 
 > **Document:** AWS Certified AI Practitioner Exam Guide (`AIF-C01`)  
 > **Official Version:** 1.2 (October 29, 2026)  
+> **Official AWS Live Docs:** [HTML Guide](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html) • [Official PDF](https://docs.aws.amazon.com/pdfs/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.pdf)  
 > **Target Certification:** AWS Certified AI Practitioner  
 > **Course Track:** `AI/Practitioner/AIF-C01/`  
 > **Passing Score:** 700 / 1000 (Scaled score across 50 scored + 15 unscored questions)  
