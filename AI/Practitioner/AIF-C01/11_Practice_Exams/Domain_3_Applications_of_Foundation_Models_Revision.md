@@ -2271,10 +2271,10 @@ An AI practitioner wants to use a foundation model (FM) to design a search appli
 
 1. A company is training a foundation model (FM). The company wants to increase the accuracy of the model up to a specific acceptance level. Which solution will meet these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Decrease the batch size."}
-- [ ] B) {"correct": true, "label": "B", "text": "Increase the epochs."}
-- [ ] C) {"correct": false, "label": "C", "text": "Decrease the epochs."}
-- [ ] D) {"correct": false, "label": "D", "text": "Increase the temperature parameter."}
+- [ ] A) Decrease the batch size.
+- [ ] B) Increase the epochs.
+- [ ] C) Decrease the epochs.
+- [ ] D) Increase the temperature parameter.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>

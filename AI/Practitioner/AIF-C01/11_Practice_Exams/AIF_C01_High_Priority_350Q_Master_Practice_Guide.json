@@ -844,10 +844,10 @@
     "id": "AIF-Q0028",
     "prompt": "10. A company wants to classify human genes into 20 categories based on gene characteristics. The company needs an ML algorithm to document how the inner mechanism of the model affects the output. Which ML algorithm meets these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Decision trees\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Linear regression\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Logistic regression\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Neural networks\"}"
+      "A) Decision trees",
+      "B) Linear regression",
+      "C) Logistic regression",
+      "D) Neural networks"
     ],
     "answer": "A",
     "explanation": "Explanation: Decision trees are an interpretable machine learning algorithm that clearly documents the decision-making process by showing how each input feature affects the output. This transparency is particularly useful when explaining how the model arrives at a certain decision, making it suitable for classifying genes into categories. Option A (Correct): \"Decision trees\": This is the correct answer because decision trees provide a clear and interpretable representation of how input features influence the model's output, making it ideal for understanding the inner mechanisms affecting predictions. Option B: \"Linear regression\" is incorrect because it is used for regression tasks, not classification. Option C: \"Logistic regression\" is incorrect as it does not provide the same level of interpretability in documenting decision-making processes. Option D: \"Neural networks\" is incorrect because they are often considered \"black boxes\" and do not easily explain how they arrive at their outputs. AWS AI Practitioner Reference: Interpretable Machine Learning Models on AWS: AWS supports using interpretable models, such as decision trees, for tasks that require clear documentation of how input data affects output decisions.",
@@ -1085,10 +1085,10 @@
     "id": "AIF-Q0038",
     "prompt": "15. A company is building an ML model to analyze archived data. The company must perform inference on large datasets that are multiple GBs in size. The company does not need to access the model predictions immediately. Which Amazon SageMaker inference option will meet these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Batch transform\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Real-time inference\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Serverless inference\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Asynchronous inference\"}"
+      "A) Batch transform",
+      "B) Real-time inference",
+      "C) Serverless inference",
+      "D) Asynchronous inference"
     ],
     "answer": "A",
     "explanation": "Explanation: Batch transform in Amazon SageMaker is designed for offline processing of large datasets. It is ideal for scenarios where immediate predictions are not required, and the inference can be done on large datasets that are multiple gigabytes in size. This method processes data in batches, making it suitable for analyzing archived data without the need for real-time access to predictions. Option A (Correct): \"Batch transform\": This is the correct answer because batch transform is optimized for handling large datasets and is suitable when immediate access to predictions is not required. Option B: \"Real-time inference\" is incorrect because it is used for low-latency, real-time prediction needs, which is not required in this case. Option C: \"Serverless inference\" is incorrect because it is designed for small-scale, intermittent inference requests, not for large batch processing. Option D: \"Asynchronous inference\" is incorrect because it is used when immediate predictions are required, but with high throughput, whereas batch transform is more suitable for very large datasets. AWS AI Practitioner Reference: Batch Transform on AWS SageMaker: AWS recommends using batch transform for large datasets when real-time processing is not needed, ensuring cost-effectiveness and scalability.",
@@ -1446,10 +1446,10 @@
     "id": "AIF-Q0058",
     "prompt": "18. A company uses Amazon SageMaker for its ML pipeline in a production environment. The company has large input data sizes up to 1 GB and processing times up to 1 hour. The company needs near real-time latency. Which SageMaker inference option meets these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Real-time inference\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Serverless inference\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Asynchronous inference\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Batch transform\"}"
+      "A) Real-time inference",
+      "B) Serverless inference",
+      "C) Asynchronous inference",
+      "D) Batch transform"
     ],
     "answer": "A",
     "explanation": "Explanation: Real-time inference is designed to provide immediate, low-latency predictions, which is necessary when the company requires near real-time latency for its ML models. This option is optimal when there is a need for fast responses, even with large input data sizes and substantial processing times. Option A (Correct): \"Real-time inference\": This is the correct answer because it supports low-latency requirements, which are essential for real-time applications where quick response times are needed. Option B: \"Serverless inference\" is incorrect because it is more suited for intermittent, small-scale inference workloads, not for continuous, large-scale, low-latency needs. Option C: \"Asynchronous inference\" is incorrect because it is used for workloads that do not require immediate responses. Option D: \"Batch transform\" is incorrect as it is intended for offline, large-batch processing where immediate response is not necessary. AWS AI Practitioner Reference: Amazon SageMaker Inference Options: AWS documentation describes real-time inference as the best solution for applications that require immediate prediction results with low latency.",
@@ -7078,10 +7078,10 @@
     "id": "AIF-Q1599",
     "prompt": "20. A company is building a contact center application and wants to gain insights from customer conversations. The company wants to analyze and extract key information from the audio of the customer calls. Which solution meets these requirements?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Build a conversational chatbot by using Amazon Lex.\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Transcribe call recordings by using Amazon Transcribe.\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Extract information from call recordings by using Amazon SageMaker Model Monitor.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Create classification labels by using Amazon Comprehend.\"}"
+      "A) Build a conversational chatbot by using Amazon Lex.",
+      "B) Transcribe call recordings by using Amazon Transcribe.",
+      "C) Extract information from call recordings by using Amazon SageMaker Model Monitor.",
+      "D) Create classification labels by using Amazon Comprehend."
     ],
     "answer": "B",
     "explanation": "Explanation: Amazon Transcribe is the correct solution for converting audio from customer calls into text, allowing the company to analyze and extract key information from the conversations. Amazon Transcribe: It is a fully managed automatic speech recognition (ASR) service that converts speech into text, making it easier to perform text-based analysis on audio data. After transcribing the audio, further analysis can be performed using other AWS services like Amazon Comprehend to extract insights such as sentiment, key phrases, or entities. Why Option B is Correct: Conversion to Text: Transcribing audio recordings is the first step in gaining insights from spoken conversations, allowing for further processing. Enables Further Analysis: Once the audio is transcribed into text, other tools and services can be used to analyze the content more deeply. Why Other Options are Incorrect: A. Amazon Lex: Is used for building conversational interfaces, not for transcribing or analyzing audio from customer calls. C. Amazon SageMaker Model Monitor: Monitors ML models for bias and data drift, not for audio analysis. D. Amazon Comprehend: Can analyze text but cannot transcribe audio; it would be used after transcription is completed.",
@@ -7850,10 +7850,10 @@
     "id": "AIF-Q1865",
     "prompt": "12. A financial institution is using Amazon Bedrock to develop an AI application. The application is hosted in a VPC. To meet regulatory compliance standards, the VPC is not allowed access to any internet traffic. Which AWS service or feature will meet these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"AWS PrivateLink\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Amazon Macie\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Amazon CloudFront\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Internet gateway\"}"
+      "A) AWS PrivateLink",
+      "B) Amazon Macie",
+      "C) Amazon CloudFront",
+      "D) Internet gateway"
     ],
     "answer": "A",
     "explanation": "Explanation: AWS PrivateLink enables private connectivity between VPCs and AWS services without exposing traffic to the public internet. This feature is critical for meeting regulatory compliance standards that require isolation from public internet traffic. Option A (Correct): \"AWS PrivateLink\": This is the correct answer because it allows secure access to Amazon Bedrock and other AWS services from a VPC without internet access, ensuring compliance with regulatory standards. Option B: \"Amazon Macie\" is incorrect because it is a security service for data classification and protection, not for managing private network traffic. Option C: \"Amazon CloudFront\" is incorrect because it is a content delivery network service and does not provide private network connectivity. Option D: \"Internet gateway\" is incorrect as it enables internet access, which violates the VPC's no-internet-traffic policy. AWS AI Practitioner Reference: AWS PrivateLink Documentation: AWS highlights PrivateLink as a solution for connecting VPCs to AWS services privately, which is essential for organizations with strict regulatory requirements.",
@@ -7874,10 +7874,10 @@
     "id": "AIF-Q1866",
     "prompt": "13. A security company is using Amazon Bedrock to run foundation models (FMs). The company wants to ensure that only authorized users invoke the models. The company needs to identify any unauthorized access attempts to set appropriate AWS Identity and Access Management (IAM) policies and roles for future iterations of the FMs. Which AWS service should the company use to identify unauthorized users that are trying to access Amazon Bedrock?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"AWS Audit Manager\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"AWS CloudTrail\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Amazon Fraud Detector\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"AWS Trusted Advisor\"}"
+      "A) AWS Audit Manager",
+      "B) AWS CloudTrail",
+      "C) Amazon Fraud Detector",
+      "D) AWS Trusted Advisor"
     ],
     "answer": "B",
     "explanation": "Explanation: AWS CloudTrail is a service that enables governance, compliance, and operational and risk auditing of your AWS account. It tracks API calls and identifies unauthorized access attempts to AWS resources, including Amazon Bedrock. AWS CloudTrail: Provides detailed logs of all API calls made within an AWS account, including those to Amazon Bedrock. Can identify unauthorized access attempts by logging and monitoring the API calls, which helps in setting appropriate IAM policies and roles. Why Option B is Correct: Monitoring and Security: CloudTrail logs all access requests and helps detect unauthorized access attempts. Auditing and Compliance: The logs can be used to audit user activity and enforce security measures. Why Other Options are Incorrect: A. AWS Audit Manager: Used for automating audit preparation, not for tracking real-time unauthorized access attempts. C. Amazon Fraud Detector: Designed to detect fraudulent online activities, not unauthorized access to AWS services. D. AWS Trusted Advisor: Provides best practice recommendations for AWS resources, not access monitoring. Thus, B is the correct answer for identifying unauthorized users attempting to access Amazon Bedrock.",
@@ -7898,11 +7898,11 @@
     "id": "AIF-Q1867",
     "prompt": "16. A company wants to deploy a conversational chatbot to answer customer questions. The chatbot is based on a fine-tuned Amazon SageMaker JumpStart model. The application must comply with multiple regulatory frameworks. Which capabilities can the company show compliance for? (Select TWO.)",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Auto scaling inference endpoints\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Threat detection\"}",
-      "C) {\"correct\": true, \"label\": \"C\", \"text\": \"Data protection\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Cost optimization\"}",
-      "E) {\"correct\": false, \"label\": \"E\", \"text\": \"Loosely coupled microservices\"}"
+      "A) Auto scaling inference endpoints",
+      "B) Threat detection",
+      "C) Data protection",
+      "D) Cost optimization",
+      "E) Loosely coupled microservices"
     ],
     "answer": "A, B, C",
     "explanation": "Explanation: To comply with multiple regulatory frameworks, the company must ensure data protection and threat detection. Data protection involves safeguarding sensitive customer information, while threat detection identifies and mitigates security threats to the application. Option C (Correct): \"Data protection\": This is correct because data protection is critical for compliance with privacy and security regulations. Option B (Correct): \"Threat detection\": This is correct because detecting and mitigating threats is essential to maintaining the security posture required for regulatory compliance. Option A: \"Auto scaling inference endpoints\" is incorrect because auto-scaling does not directly relate to regulatory compliance. Option D: \"Cost optimization\" is incorrect because it is focused on managing expenses, not compliance. Option E: \"Loosely coupled microservices\" is incorrect because this architectural approach does not directly address compliance requirements. AWS AI Practitioner Reference: AWS Compliance Capabilities: AWS offers services and tools, such as data protection and threat detection, to help companies meet regulatory requirements for security and privacy.",
@@ -7923,10 +7923,10 @@
     "id": "AIF-Q1868",
     "prompt": "21. An AI practitioner is using an Amazon Bedrock base model to summarize session chats from the customer service department. The AI practitioner wants to store invocation logs to monitor model input and output data. Which strategy should the AI practitioner use?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Configure AWS CloudTrail as the logs destination for the model.\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Enable invocation logging in Amazon Bedrock.\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Configure AWS Audit Manager as the logs destination for the model.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Configure model invocation logging in Amazon EventBridge.\"}"
+      "A) Configure AWS CloudTrail as the logs destination for the model.",
+      "B) Enable invocation logging in Amazon Bedrock.",
+      "C) Configure AWS Audit Manager as the logs destination for the model.",
+      "D) Configure model invocation logging in Amazon EventBridge."
     ],
     "answer": "B",
     "explanation": "Explanation: Amazon Bedrock provides an option to enable invocation logging to capture and store the input and output data of the models used. This is essential for monitoring and auditing purposes, particularly when handling customer data. Option B (Correct): \"Enable invocation logging in Amazon Bedrock\": This is the correct answer as it directly enables the logging of all model invocations, ensuring transparency and traceability. Option A: \"Configure AWS CloudTrail\" is incorrect because CloudTrail logs API calls but does not provide specific logging for model inputs and outputs. Option C: \"Configure AWS Audit Manager\" is incorrect as Audit Manager is used for compliance reporting, not specific invocation logging for AI models. Option D: \"Configure model invocation logging in Amazon EventBridge\" is incorrect as EventBridge is for event-driven architectures, not specifically designed for logging AI model inputs and outputs. AWS AI Practitioner Reference: Amazon Bedrock Logging Capabilities: AWS emphasizes using built-in logging features in Bedrock to maintain data integrity and transparency in model operations.",
@@ -7947,10 +7947,10 @@
     "id": "AIF-Q1869",
     "prompt": "9. An AI practitioner trained a custom model on Amazon Bedrock by using a training dataset that contains confidential data. The AI practitioner wants to ensure that the custom model does not generate inference responses based on confidential data. How should the AI practitioner prevent responses based on confidential data?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Delete the custom model. Remove the confidential data from the training dataset. Retrain the custom model.\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Mask the confidential data in the inference responses by using dynamic data masking.\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Encrypt the confidential data in the inference responses by using Amazon SageMaker.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Encrypt the confidential data in the custom model by using AWS Key Management Service (AWS KMS).\"}"
+      "A) Delete the custom model. Remove the confidential data from the training dataset. Retrain the custom model.",
+      "B) Mask the confidential data in the inference responses by using dynamic data masking.",
+      "C) Encrypt the confidential data in the inference responses by using Amazon SageMaker.",
+      "D) Encrypt the confidential data in the custom model by using AWS Key Management Service (AWS KMS)."
     ],
     "answer": "A",
     "explanation": "Explanation: When a model is trained on a dataset containing confidential or sensitive data, the model may inadvertently learn patterns from this data, which could then be reflected in its inference responses. To ensure that a model does not generate responses based on confidential data, the most effective approach is to remove the confidential data from the training dataset and then retrain the model. Explanation of Each Option: Option A (Correct): \"Delete the custom model. Remove the confidential data from the training dataset. Retrain the custom model.\" This option is correct because it directly addresses the core issue: the model has been trained on confidential data. The only way to ensure that the model does not produce inferences based on this data is to remove the confidential information from the training dataset and then retrain the model from scratch. Simply deleting the model and retraining it ensures that no confidential data is learned or retained by the model. This approach follows the best practices recommended by AWS for handling sensitive data when using machine learning services like Amazon Bedrock. Option B: \"Mask the confidential data in the inference responses by using dynamic data masking.” This option is incorrect because dynamic data masking is typically used to mask or obfuscate sensitive data in a database. It does not address the core problem of the model being trained on confidential data. Masking data in inference responses does not prevent the model from using confidential data it learned during training. Option C: \"Encrypt the confidential data in the inference responses by using Amazon SageMaker.” This option is incorrect because encrypting the inference responses does not prevent the model from generating outputs based on confidential data. Encryption only secures the data at rest or in transit but does not affect the model's underlying knowledge or training process. Option D: \"Encrypt the confidential data in the custom model by using AWS Key Management Service (AWS KMS).” This option is incorrect as well because encrypting the data within the model does not prevent the model from generating responses based on the confidential data it learned during training. AWS KMS can encrypt data, but it does not modify the learning that the model has already performed. AWS AI Practitioner Reference: Data Handling Best Practices in AWS Machine Learning: AWS advises practitioners to carefully handle training data, especially when it involves sensitive or confidential information. This includes preprocessing steps like data anonymization or removal of sensitive data before using it to train machine learning models. Amazon Bedrock and Model Training Security: Amazon Bedrock provides foundational models and customization capabilities, but any training involving sensitive data should follow best practices, such as removing or anonymizing confidential data to prevent unintended data leakage.",
@@ -8091,10 +8091,10 @@
     "id": "AIF-Q1877",
     "prompt": "18. A company is building a large language model (LLM) question answering chatbot. The company wants to decrease the number of actions call center employees need to take to respond to customer questions. Which business objective should the company use to evaluate the effect of the LLM chatbot?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Website engagement rate\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Average call duration\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Corporate social responsibility\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Regulatory compliance\"}"
+      "A) Website engagement rate",
+      "B) Average call duration",
+      "C) Corporate social responsibility",
+      "D) Regulatory compliance"
     ],
     "answer": "B",
     "explanation": "Explanation: The business objective to evaluate the effect of an LLM chatbot aimed at reducing the actions required by call center employees should be average call duration. Average Call Duration: This metric measures the time taken to handle a customer call or query. A successful LLM chatbot should reduce the call duration by efficiently providing answers, minimizing the need for human intervention. By decreasing the average call duration, the company can improve call center efficiency, reduce costs, and enhance the user experience. Why Option B is Correct: Direct Impact: The objective aligns directly with the goal of reducing the number of actions call center employees must take. Operational Efficiency: Reducing call duration is a clear indicator of the chatbot's effectiveness in assisting customers without human help. Why Other Options are Incorrect: A. Website engagement rate: Is unrelated to call center operations. C. Corporate social responsibility: Does not relate to call center efficiency. D. Regulatory compliance: Is important but does not measure the effectiveness of a chatbot in reducing employee actions.",
@@ -8115,10 +8115,10 @@
     "id": "AIF-Q1878",
     "prompt": "28. A company wants to use AI to protect its application from threats. The AI solution needs to check if an IP address is from a suspicious source. Which solution meets these requirements?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Build a speech recognition system.\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Create a natural language processing (NLP) named entity recognition system.\"}",
-      "C) {\"correct\": true, \"label\": \"C\", \"text\": \"Develop an anomaly detection system.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Create a fraud forecasting system.\"}"
+      "A) Build a speech recognition system.",
+      "B) Create a natural language processing (NLP) named entity recognition system.",
+      "C) Develop an anomaly detection system.",
+      "D) Create a fraud forecasting system."
     ],
     "answer": "C",
     "explanation": "Explanation: An anomaly detection system is suitable for identifying unusual patterns or behaviors, such as suspicious IP addresses, which might indicate a potential threat. Anomaly Detection: Anomaly detection uses machine learning algorithms to identify deviations from normal behavior, such as unexpected traffic from a suspicious IP address. This is a common approach for identifying potential threats or malicious activity in cybersecurity applications. Why Option C is Correct: Detects Suspicious Behavior: An anomaly detection system can monitor and detect IP addresses that exhibit unusual or suspicious patterns. Real-time Monitoring: Provides continuous analysis of network traffic to identify potential security threats. Why Other Options are Incorrect: A. Speech recognition system: Is unrelated to detecting suspicious IP addresses. B. NLP named entity recognition: Focuses on identifying entities in text, not IP address analysis. D. Fraud forecasting system: Generally used for predicting fraud, not directly applicable to identifying suspicious IPs. Thus, C is the correct answer for detecting suspicious IP addresses.",
@@ -8139,10 +8139,10 @@
     "id": "AIF-Q1879",
     "prompt": "29. A company wants to create a new solution by using AWS Glue. The company has minimal programming experience with AWS Glue. Which AWS service can help the company use AWS Glue?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Amazon Q Developer\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"AWS Config\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Amazon Personalize\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Amazon Comprehend\"}"
+      "A) Amazon Q Developer",
+      "B) AWS Config",
+      "C) Amazon Personalize",
+      "D) Amazon Comprehend"
     ],
     "answer": "A",
     "explanation": "Explanation: AWS Glue is a serverless data integration service that enables users to extract, transform, and load (ETL) data. For a company with minimal programming experience, Amazon Q Developer provides an AI-powered assistant that can generate code, explain AWS services, and guide users through tasks like creating AWS Glue jobs. This makes it an ideal tool to help the company use AWS Glue effectively. Exact Extract from AWS AI Documents: From the AWS Documentation on Amazon Q Developer: \"Amazon Q Developer is an AI-powered assistant that helps developers by generating code, answering questions about AWS services, and providing step-by-step guidance for tasks such as building ETL pipelines with AWS Glue. It is designed to assist users with varying levels of expertise, including those with minimal programming experience.\" (Source: AWS Documentation, Amazon Q Developer Overview) Detailed Option A: Amazon Q Developer This is the correct answer. Amazon Q Developer can assist the company by generating AWS Glue scripts, explaining Glue concepts, and providing guidance on setting up ETL jobs, which is particularly helpful for users with limited programming experience. Option B: AWS Config AWS Config is used for tracking and managing resource configurations and compliance, not for assisting with coding or using services like AWS Glue. This option is incorrect. Option C: Amazon Personalize Amazon Personalize is a machine learning service for building recommendation systems, not for assisting with data integration or AWS Glue. This option is irrelevant. Option D: Amazon Comprehend Amazon Comprehend is an NLP service for analyzing text, not for helping users write code or use AWS Glue. This option does not meet the requirements. Reference: AWS Documentation: Amazon Q Developer Overview ( AWS Glue Developer Guide: Introduction to AWS Glue ( AWS AI Practitioner Learning Path: Module on AWS Developer Tools and Services",
@@ -8328,30 +8328,6 @@
     "priority_tag": "High Repetition"
   },
   {
-    "id": "AIF-Q1880",
-    "prompt": "A bank is building an AI application on Amazon Bedrock. The application sits in a VPC that, to satisfy regulators, must be cut off from all internet traffic. Which AWS service or feature meets these requirements?",
-    "choices": [
-      "A) Internet gateway",
-      "B) Amazon Macie",
-      "C) AWS PrivateLink",
-      "D) Amazon CloudFront"
-    ],
-    "answer": "C",
-    "explanation": "AWS PrivateLink creates private connectivity between a VPC and AWS services such as Amazon Bedrock, so traffic stays on the AWS network and never reaches the public internet, which satisfies the no-internet compliance requirement. An internet gateway does the opposite of what is required by giving the VPC a path to the public internet. Amazon Macie discovers and protects sensitive data in Amazon S3 and does not provide private connectivity. Amazon CloudFront is a content delivery network that serves content over the internet.",
-    "domain": 5,
-    "domain_name": "Security, Compliance, and Governance for AI Solutions",
-    "topic": "5.1 Securing AI Systems, Data Protection & Grounding",
-    "point_tested": "point:sec_ai_iam_kms_privatelink_macie",
-    "importance_tier": "Standard Blueprint",
-    "corroboration_count": 2,
-    "relevance_status": "In-Scope v1.2",
-    "sources": [
-      "Verified Practice Set"
-    ],
-    "guide_number": 347,
-    "priority_tag": "High Repetition"
-  },
-  {
     "id": "AIF-Q1905",
     "prompt": "A security company invokes foundation models (FMs) on Amazon Bedrock and wants to limit use to approved users only. Before tightening its IAM roles and policies later, it first needs to spot any attempts to reach the models without authorization. Which AWS service should it use?",
     "choices": [
@@ -8372,31 +8348,7 @@
     "sources": [
       "Verified Practice Set"
     ],
-    "guide_number": 348,
-    "priority_tag": "High Repetition"
-  },
-  {
-    "id": "AIF-Q1906",
-    "prompt": "An AI practitioner fine-tuned a custom model on Amazon Bedrock using a dataset that contained confidential records. The practitioner must guarantee that the model's inference responses are never based on that confidential data. What should the practitioner do?",
-    "choices": [
-      "A) Mask the confidential data in the inference responses with dynamic data masking",
-      "B) Encrypt the confidential data in the inference responses with Amazon SageMaker AI",
-      "C) Delete the custom model, remove the confidential data from the training dataset, and retrain the model",
-      "D) Encrypt the confidential data in the custom model with AWS Key Management Service (AWS KMS)"
-    ],
-    "answer": "C",
-    "explanation": "Because the confidential data was part of the training set, the only reliable fix is to delete the custom model, remove the confidential data from the dataset, and retrain so the model never learned patterns from that data. Dynamic data masking and encrypting responses act after the model has already learned from the confidential data, so the information can still influence outputs. Encrypting the data in the model with AWS KMS protects it at rest but does not stop the model from generating responses based on it.",
-    "domain": 5,
-    "domain_name": "Security, Compliance, and Governance for AI Solutions",
-    "topic": "5.1 Securing AI Systems, Data Protection & Grounding",
-    "point_tested": "point:genai_bedrock_nova_jumpstart",
-    "importance_tier": "Standard Blueprint",
-    "corroboration_count": 2,
-    "relevance_status": "In-Scope v1.2",
-    "sources": [
-      "Verified Practice Set"
-    ],
-    "guide_number": 349,
+    "guide_number": 347,
     "priority_tag": "High Repetition"
   },
   {
@@ -8415,6 +8367,54 @@
     "domain_name": "Security, Compliance, and Governance for AI Solutions",
     "topic": "5.2 AI Governance, Compliance & Scoping Frameworks",
     "point_tested": "point:gov_compliance_cloudtrail_config_artifact_inspector",
+    "importance_tier": "Standard Blueprint",
+    "corroboration_count": 2,
+    "relevance_status": "In-Scope v1.2",
+    "sources": [
+      "Verified Practice Set"
+    ],
+    "guide_number": 348,
+    "priority_tag": "High Repetition"
+  },
+  {
+    "id": "AIF-Q1897",
+    "prompt": "A company will move customer service emails into Amazon S3 for an analytics application. Because some emails hold sensitive data, the company wants an alert whenever such data appears. Which solution fully automates this detection with the LEAST development effort?",
+    "choices": [
+      "A) Build several custom regex patterns and run them in a custom application to detect sensitive data",
+      "B) Configure Amazon Macie to detect sensitive information in the documents uploaded to Amazon S3",
+      "C) Deploy a large language model (LLM) on Amazon SageMaker endpoints to redact sensitive data",
+      "D) Ask customers not to share sensitive information in their emails"
+    ],
+    "answer": "B",
+    "explanation": "Amazon Macie is a managed service that uses machine learning to automatically discover sensitive data such as PII in Amazon S3 and can raise alerts when it is found, meeting the requirement with the least development effort. Building custom regex patterns in a custom application and deploying an LLM on Amazon SageMaker endpoints both require significant development and maintenance. Asking customers not to share sensitive information does not detect or alert on anything.",
+    "domain": 5,
+    "domain_name": "Security, Compliance, and Governance for AI Solutions",
+    "topic": "5.1 Securing AI Systems, Data Protection & Grounding",
+    "point_tested": "point:rai_bedrock_guardrails",
+    "importance_tier": "Standard Blueprint",
+    "corroboration_count": 2,
+    "relevance_status": "In-Scope v1.2",
+    "sources": [
+      "Verified Practice Set"
+    ],
+    "guide_number": 349,
+    "priority_tag": "High Repetition"
+  },
+  {
+    "id": "AIF-Q1908",
+    "prompt": "An insurer's support chatbot on Amazon Bedrock needs several turns to resolve a claim. How can the large language model (LLM) use content from the customer's earlier messages?",
+    "choices": [
+      "A) Turn on model invocation logging to collect the messages",
+      "B) Use Amazon Personalize to store the conversation history",
+      "C) Include the previous messages in the model prompt",
+      "D) Use Provisioned Throughput for the LLM"
+    ],
+    "answer": "C",
+    "explanation": "Including the previous messages in the model prompt gives the LLM the conversation history it needs, so it can keep context across turns and respond coherently. Model invocation logging records requests for monitoring but does not feed history back into the model. Amazon Personalize is a recommendation service, not a way to supply prompt context. Provisioned Throughput sets capacity and does not add conversation context.",
+    "domain": 5,
+    "domain_name": "Security, Compliance, and Governance for AI Solutions",
+    "topic": "5.1 Securing AI Systems, Data Protection & Grounding",
+    "point_tested": "point:aws_managed_ai_translate_lex_personalize",
     "importance_tier": "Standard Blueprint",
     "corroboration_count": 2,
     "relevance_status": "In-Scope v1.2",

@@ -1986,10 +1986,10 @@ A company has signed up for Amazon Bedrock access to build applications. The com
 
 13. What does an F1 score measure in the context of foundation model (FM) performance?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Model precision and recall"}
-- [ ] B) {"correct": false, "label": "B", "text": "Model speed in generating responses"}
-- [ ] C) {"correct": false, "label": "C", "text": "Financial cost of operating the model"}
-- [ ] D) {"correct": false, "label": "D", "text": "Energy efficiency of the model's computations"}
+- [ ] A) Model precision and recall
+- [ ] B) Model speed in generating responses
+- [ ] C) Financial cost of operating the model
+- [ ] D) Energy efficiency of the model's computations
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>

@@ -867,10 +867,10 @@ An AI practitioner is building an ML model. The AI practitioner wants to provide
 
 20. A company is building a contact center application and wants to gain insights from customer conversations. The company wants to analyze and extract key information from the audio of the customer calls. Which solution meets these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Build a conversational chatbot by using Amazon Lex."}
-- [ ] B) {"correct": true, "label": "B", "text": "Transcribe call recordings by using Amazon Transcribe."}
-- [ ] C) {"correct": false, "label": "C", "text": "Extract information from call recordings by using Amazon SageMaker Model Monitor."}
-- [ ] D) {"correct": false, "label": "D", "text": "Create classification labels by using Amazon Comprehend."}
+- [ ] A) Build a conversational chatbot by using Amazon Lex.
+- [ ] B) Transcribe call recordings by using Amazon Transcribe.
+- [ ] C) Extract information from call recordings by using Amazon SageMaker Model Monitor.
+- [ ] D) Create classification labels by using Amazon Comprehend.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -1128,10 +1128,10 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 15. A company wants to use a pre-trained generative AI model to generate content for its marketing campaigns. The company needs to ensure that the generated content aligns with the company's brand voice and messaging requirements. Which solution meets these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Optimize the model's architecture and hyperparameters to improve the model's overall performance."}
-- [ ] B) {"correct": false, "label": "B", "text": "Increase the model's complexity by adding more layers to the model's architecture."}
-- [ ] C) {"correct": true, "label": "C", "text": "Create effective prompts that provide clear instructions and context to guide the model's generation."}
-- [ ] D) {"correct": false, "label": "D", "text": "Select a large, diverse dataset to pre-train a new generative model."}
+- [ ] A) Optimize the model's architecture and hyperparameters to improve the model's overall performance.
+- [ ] B) Increase the model's complexity by adding more layers to the model's architecture.
+- [ ] C) Create effective prompts that provide clear instructions and context to guide the model's generation.
+- [ ] D) Select a large, diverse dataset to pre-train a new generative model.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -1148,10 +1148,10 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 17. A medical company deployed a disease detection model on Amazon Bedrock. To comply with privacy policies, the company wants to prevent the model from including personal patient information in its responses. The company also wants to receive notification when policy violations occur. Which solution meets these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Use Amazon Macie to scan the model's output for sensitive data and set up alerts for potential violations."}
-- [ ] B) {"correct": false, "label": "B", "text": "Configure AWS CloudTrail to monitor the model's responses and create alerts for any detected personal information."}
-- [ ] C) {"correct": true, "label": "C", "text": "Use Guardrails for Amazon Bedrock to filter content. Set up Amazon CloudWatch alarms for notification of policy violations."}
-- [ ] D) {"correct": false, "label": "D", "text": "Implement Amazon SageMaker Model Monitor to detect data drift and receive alerts when model quality degrades."}
+- [ ] A) Use Amazon Macie to scan the model's output for sensitive data and set up alerts for potential violations.
+- [ ] B) Configure AWS CloudTrail to monitor the model's responses and create alerts for any detected personal information.
+- [ ] C) Use Guardrails for Amazon Bedrock to filter content. Set up Amazon CloudWatch alarms for notification of policy violations.
+- [ ] D) Implement Amazon SageMaker Model Monitor to detect data drift and receive alerts when model quality degrades.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -1168,10 +1168,10 @@ A company is using AI to improve its services. The company needs to ensure that 
 
 9. An AI practitioner is using a large language model (LLM) to create content for marketing campaigns. The generated content sounds plausible and factual but is incorrect. Which problem is the LLM having?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Data leakage"}
-- [ ] B) {"correct": true, "label": "B", "text": "Hallucination"}
-- [ ] C) {"correct": false, "label": "C", "text": "Overfitting"}
-- [ ] D) {"correct": false, "label": "D", "text": "Underfitting"}
+- [ ] A) Data leakage
+- [ ] B) Hallucination
+- [ ] C) Overfitting
+- [ ] D) Underfitting
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>

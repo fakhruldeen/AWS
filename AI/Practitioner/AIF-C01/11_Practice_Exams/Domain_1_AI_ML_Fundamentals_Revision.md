@@ -744,10 +744,10 @@ Which option is an example of unsupervised learning?
 
 10. A company wants to classify human genes into 20 categories based on gene characteristics. The company needs an ML algorithm to document how the inner mechanism of the model affects the output. Which ML algorithm meets these requirements?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Decision trees"}
-- [ ] B) {"correct": false, "label": "B", "text": "Linear regression"}
-- [ ] C) {"correct": false, "label": "C", "text": "Logistic regression"}
-- [ ] D) {"correct": false, "label": "D", "text": "Neural networks"}
+- [ ] A) Decision trees
+- [ ] B) Linear regression
+- [ ] C) Logistic regression
+- [ ] D) Neural networks
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -925,10 +925,10 @@ A company that uses multiple ML models wants to identify changes in original mod
 
 15. A company is building an ML model to analyze archived data. The company must perform inference on large datasets that are multiple GBs in size. The company does not need to access the model predictions immediately. Which Amazon SageMaker inference option will meet these requirements?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Batch transform"}
-- [ ] B) {"correct": false, "label": "B", "text": "Real-time inference"}
-- [ ] C) {"correct": false, "label": "C", "text": "Serverless inference"}
-- [ ] D) {"correct": false, "label": "D", "text": "Asynchronous inference"}
+- [ ] A) Batch transform
+- [ ] B) Real-time inference
+- [ ] C) Serverless inference
+- [ ] D) Asynchronous inference
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -1226,10 +1226,10 @@ A news agency publishes articles in English. The agency wants to make articles a
 
 18. A company uses Amazon SageMaker for its ML pipeline in a production environment. The company has large input data sizes up to 1 GB and processing times up to 1 hour. The company needs near real-time latency. Which SageMaker inference option meets these requirements?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Real-time inference"}
-- [ ] B) {"correct": false, "label": "B", "text": "Serverless inference"}
-- [ ] C) {"correct": false, "label": "C", "text": "Asynchronous inference"}
-- [ ] D) {"correct": false, "label": "D", "text": "Batch transform"}
+- [ ] A) Real-time inference
+- [ ] B) Serverless inference
+- [ ] C) Asynchronous inference
+- [ ] D) Batch transform
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>

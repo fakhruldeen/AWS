@@ -949,10 +949,10 @@
     "id": "AIF-Q0028",
     "prompt": "10. A company wants to classify human genes into 20 categories based on gene characteristics. The company needs an ML algorithm to document how the inner mechanism of the model affects the output. Which ML algorithm meets these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Decision trees\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Linear regression\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Logistic regression\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Neural networks\"}"
+      "A) Decision trees",
+      "B) Linear regression",
+      "C) Logistic regression",
+      "D) Neural networks"
     ],
     "answer": "A",
     "explanation": "Explanation: Decision trees are an interpretable machine learning algorithm that clearly documents the decision-making process by showing how each input feature affects the output. This transparency is particularly useful when explaining how the model arrives at a certain decision, making it suitable for classifying genes into categories. Option A (Correct): \"Decision trees\": This is the correct answer because decision trees provide a clear and interpretable representation of how input features influence the model's output, making it ideal for understanding the inner mechanisms affecting predictions. Option B: \"Linear regression\" is incorrect because it is used for regression tasks, not classification. Option C: \"Logistic regression\" is incorrect as it does not provide the same level of interpretability in documenting decision-making processes. Option D: \"Neural networks\" is incorrect because they are often considered \"black boxes\" and do not easily explain how they arrive at their outputs. AWS AI Practitioner Reference: Interpretable Machine Learning Models on AWS: AWS supports using interpretable models, such as decision trees, for tasks that require clear documentation of how input data affects output decisions.",
@@ -1082,10 +1082,10 @@
     "id": "AIF-Q0038",
     "prompt": "15. A company is building an ML model to analyze archived data. The company must perform inference on large datasets that are multiple GBs in size. The company does not need to access the model predictions immediately. Which Amazon SageMaker inference option will meet these requirements?",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Batch transform\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Real-time inference\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Serverless inference\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Asynchronous inference\"}"
+      "A) Batch transform",
+      "B) Real-time inference",
+      "C) Serverless inference",
+      "D) Asynchronous inference"
     ],
     "answer": "A",
     "explanation": "Explanation: Batch transform in Amazon SageMaker is designed for offline processing of large datasets. It is ideal for scenarios where immediate predictions are not required, and the inference can be done on large datasets that are multiple gigabytes in size. This method processes data in batches, making it suitable for analyzing archived data without the need for real-time access to predictions. Option A (Correct): \"Batch transform\": This is the correct answer because batch transform is optimized for handling large datasets and is suitable when immediate access to predictions is not required. Option B: \"Real-time inference\" is incorrect because it is used for low-latency, real-time prediction needs, which is not required in this case. Option C: \"Serverless inference\" is incorrect because it is designed for small-scale, intermittent inference requests, not for large batch processing. Option D: \"Asynchronous inference\" is incorrect because it is used when immediate predictions are required, but with high throughput, whereas batch transform is more suitable for very large datasets. AWS AI Practitioner Reference: Batch Transform on AWS SageMaker: AWS recommends using batch transform for large datasets when real-time processing is not needed, ensuring cost-effectiveness and scalability.",
@@ -4036,10 +4036,10 @@
     "id": "AIF-Q1018",
     "prompt": "1. A company is training a foundation model (FM). The company wants to increase the accuracy of the model up to a specific acceptance level. Which solution will meet these requirements?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Decrease the batch size.\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Increase the epochs.\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Decrease the epochs.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Increase the temperature parameter.\"}"
+      "A) Decrease the batch size.",
+      "B) Increase the epochs.",
+      "C) Decrease the epochs.",
+      "D) Increase the temperature parameter."
     ],
     "answer": "B",
     "explanation": "Explanation: Increasing the number of epochs during model training allows the model to learn from the data over more iterations, potentially improving its accuracy up to a certain point. This is a common practice when attempting to reach a specific level of accuracy. Option B (Correct): \"Increase the epochs\": This is the correct answer because increasing epochs allows the model to learn more from the data, which can lead to higher accuracy. Option A: \"Decrease the batch size\" is incorrect as it mainly affects training speed and may lead to overfitting but does not directly relate to achieving a specific accuracy level. Option C: \"Decrease the epochs\" is incorrect as it would reduce the training time, possibly preventing the model from reaching the desired accuracy. Option D: \"Increase the temperature parameter\" is incorrect because temperature affects the randomness of predictions, not model accuracy. AWS AI Practitioner Reference: Model Training Best Practices on AWS: AWS suggests adjusting training parameters, like the number of epochs, to improve model performance.",
@@ -5891,11 +5891,11 @@
     "id": "AIF-Q1867",
     "prompt": "16. A company wants to deploy a conversational chatbot to answer customer questions. The chatbot is based on a fine-tuned Amazon SageMaker JumpStart model. The application must comply with multiple regulatory frameworks. Which capabilities can the company show compliance for? (Select TWO.)",
     "choices": [
-      "A) {\"correct\": true, \"label\": \"A\", \"text\": \"Auto scaling inference endpoints\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"Threat detection\"}",
-      "C) {\"correct\": true, \"label\": \"C\", \"text\": \"Data protection\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Cost optimization\"}",
-      "E) {\"correct\": false, \"label\": \"E\", \"text\": \"Loosely coupled microservices\"}"
+      "A) Auto scaling inference endpoints",
+      "B) Threat detection",
+      "C) Data protection",
+      "D) Cost optimization",
+      "E) Loosely coupled microservices"
     ],
     "answer": "A, B, C",
     "explanation": "Explanation: To comply with multiple regulatory frameworks, the company must ensure data protection and threat detection. Data protection involves safeguarding sensitive customer information, while threat detection identifies and mitigates security threats to the application. Option C (Correct): \"Data protection\": This is correct because data protection is critical for compliance with privacy and security regulations. Option B (Correct): \"Threat detection\": This is correct because detecting and mitigating threats is essential to maintaining the security posture required for regulatory compliance. Option A: \"Auto scaling inference endpoints\" is incorrect because auto-scaling does not directly relate to regulatory compliance. Option D: \"Cost optimization\" is incorrect because it is focused on managing expenses, not compliance. Option E: \"Loosely coupled microservices\" is incorrect because this architectural approach does not directly address compliance requirements. AWS AI Practitioner Reference: AWS Compliance Capabilities: AWS offers services and tools, such as data protection and threat detection, to help companies meet regulatory requirements for security and privacy.",
@@ -6068,10 +6068,10 @@
     "id": "AIF-Q1878",
     "prompt": "28. A company wants to use AI to protect its application from threats. The AI solution needs to check if an IP address is from a suspicious source. Which solution meets these requirements?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"Build a speech recognition system.\"}",
-      "B) {\"correct\": false, \"label\": \"B\", \"text\": \"Create a natural language processing (NLP) named entity recognition system.\"}",
-      "C) {\"correct\": true, \"label\": \"C\", \"text\": \"Develop an anomaly detection system.\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"Create a fraud forecasting system.\"}"
+      "A) Build a speech recognition system.",
+      "B) Create a natural language processing (NLP) named entity recognition system.",
+      "C) Develop an anomaly detection system.",
+      "D) Create a fraud forecasting system."
     ],
     "answer": "C",
     "explanation": "Explanation: An anomaly detection system is suitable for identifying unusual patterns or behaviors, such as suspicious IP addresses, which might indicate a potential threat. Anomaly Detection: Anomaly detection uses machine learning algorithms to identify deviations from normal behavior, such as unexpected traffic from a suspicious IP address. This is a common approach for identifying potential threats or malicious activity in cybersecurity applications. Why Option C is Correct: Detects Suspicious Behavior: An anomaly detection system can monitor and detect IP addresses that exhibit unusual or suspicious patterns. Real-time Monitoring: Provides continuous analysis of network traffic to identify potential security threats. Why Other Options are Incorrect: A. Speech recognition system: Is unrelated to detecting suspicious IP addresses. B. NLP named entity recognition: Focuses on identifying entities in text, not IP address analysis. D. Fraud forecasting system: Generally used for predicting fraud, not directly applicable to identifying suspicious IPs. Thus, C is the correct answer for detecting suspicious IP addresses.",
@@ -6267,10 +6267,10 @@
     "id": "AIF-Q1866",
     "prompt": "13. A security company is using Amazon Bedrock to run foundation models (FMs). The company wants to ensure that only authorized users invoke the models. The company needs to identify any unauthorized access attempts to set appropriate AWS Identity and Access Management (IAM) policies and roles for future iterations of the FMs. Which AWS service should the company use to identify unauthorized users that are trying to access Amazon Bedrock?",
     "choices": [
-      "A) {\"correct\": false, \"label\": \"A\", \"text\": \"AWS Audit Manager\"}",
-      "B) {\"correct\": true, \"label\": \"B\", \"text\": \"AWS CloudTrail\"}",
-      "C) {\"correct\": false, \"label\": \"C\", \"text\": \"Amazon Fraud Detector\"}",
-      "D) {\"correct\": false, \"label\": \"D\", \"text\": \"AWS Trusted Advisor\"}"
+      "A) AWS Audit Manager",
+      "B) AWS CloudTrail",
+      "C) Amazon Fraud Detector",
+      "D) AWS Trusted Advisor"
     ],
     "answer": "B",
     "explanation": "Explanation: AWS CloudTrail is a service that enables governance, compliance, and operational and risk auditing of your AWS account. It tracks API calls and identifies unauthorized access attempts to AWS resources, including Amazon Bedrock. AWS CloudTrail: Provides detailed logs of all API calls made within an AWS account, including those to Amazon Bedrock. Can identify unauthorized access attempts by logging and monitoring the API calls, which helps in setting appropriate IAM policies and roles. Why Option B is Correct: Monitoring and Security: CloudTrail logs all access requests and helps detect unauthorized access attempts. Auditing and Compliance: The logs can be used to audit user activity and enforce security measures. Why Other Options are Incorrect: A. AWS Audit Manager: Used for automating audit preparation, not for tracking real-time unauthorized access attempts. C. Amazon Fraud Detector: Designed to detect fraudulent online activities, not unauthorized access to AWS services. D. AWS Trusted Advisor: Provides best practice recommendations for AWS resources, not access monitoring. Thus, B is the correct answer for identifying unauthorized users attempting to access Amazon Bedrock.",

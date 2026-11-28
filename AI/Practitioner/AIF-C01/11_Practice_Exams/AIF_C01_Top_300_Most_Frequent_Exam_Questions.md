@@ -784,10 +784,10 @@ A company is developing a new model to predict the prices of specific items. The
 
 10. A company wants to classify human genes into 20 categories based on gene characteristics. The company needs an ML algorithm to document how the inner mechanism of the model affects the output. Which ML algorithm meets these requirements?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Decision trees"}
-- [ ] B) {"correct": false, "label": "B", "text": "Linear regression"}
-- [ ] C) {"correct": false, "label": "C", "text": "Logistic regression"}
-- [ ] D) {"correct": false, "label": "D", "text": "Neural networks"}
+- [ ] A) Decision trees
+- [ ] B) Linear regression
+- [ ] C) Logistic regression
+- [ ] D) Neural networks
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -893,10 +893,10 @@ A medical company wants to develop an AI application that can access structured 
 
 15. A company is building an ML model to analyze archived data. The company must perform inference on large datasets that are multiple GBs in size. The company does not need to access the model predictions immediately. Which Amazon SageMaker inference option will meet these requirements?
 
-- [ ] A) {"correct": true, "label": "A", "text": "Batch transform"}
-- [ ] B) {"correct": false, "label": "B", "text": "Real-time inference"}
-- [ ] C) {"correct": false, "label": "C", "text": "Serverless inference"}
-- [ ] D) {"correct": false, "label": "D", "text": "Asynchronous inference"}
+- [ ] A) Batch transform
+- [ ] B) Real-time inference
+- [ ] C) Serverless inference
+- [ ] D) Asynchronous inference
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -3311,10 +3311,10 @@ A bank is building a chatbot to answer customer questions about opening a bank a
 
 1. A company is training a foundation model (FM). The company wants to increase the accuracy of the model up to a specific acceptance level. Which solution will meet these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Decrease the batch size."}
-- [ ] B) {"correct": true, "label": "B", "text": "Increase the epochs."}
-- [ ] C) {"correct": false, "label": "C", "text": "Decrease the epochs."}
-- [ ] D) {"correct": false, "label": "D", "text": "Increase the temperature parameter."}
+- [ ] A) Decrease the batch size.
+- [ ] B) Increase the epochs.
+- [ ] C) Decrease the epochs.
+- [ ] D) Increase the temperature parameter.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -4830,11 +4830,11 @@ A hospital is developing an AI system to assist doctors in diagnosing diseases b
 
 16. A company wants to deploy a conversational chatbot to answer customer questions. The chatbot is based on a fine-tuned Amazon SageMaker JumpStart model. The application must comply with multiple regulatory frameworks. Which capabilities can the company show compliance for? (Select TWO.)
 
-- [ ] A) {"correct": true, "label": "A", "text": "Auto scaling inference endpoints"}
-- [ ] B) {"correct": true, "label": "B", "text": "Threat detection"}
-- [ ] C) {"correct": true, "label": "C", "text": "Data protection"}
-- [ ] D) {"correct": false, "label": "D", "text": "Cost optimization"}
-- [ ] E) {"correct": false, "label": "E", "text": "Loosely coupled microservices"}
+- [ ] A) Auto scaling inference endpoints
+- [ ] B) Threat detection
+- [ ] C) Data protection
+- [ ] D) Cost optimization
+- [ ] E) Loosely coupled microservices
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -4975,10 +4975,10 @@ A company’s AI assistant uses prompts to answer customer questions. A user sub
 
 28. A company wants to use AI to protect its application from threats. The AI solution needs to check if an IP address is from a suspicious source. Which solution meets these requirements?
 
-- [ ] A) {"correct": false, "label": "A", "text": "Build a speech recognition system."}
-- [ ] B) {"correct": false, "label": "B", "text": "Create a natural language processing (NLP) named entity recognition system."}
-- [ ] C) {"correct": true, "label": "C", "text": "Develop an anomaly detection system."}
-- [ ] D) {"correct": false, "label": "D", "text": "Create a fraud forecasting system."}
+- [ ] A) Build a speech recognition system.
+- [ ] B) Create a natural language processing (NLP) named entity recognition system.
+- [ ] C) Develop an anomaly detection system.
+- [ ] D) Create a fraud forecasting system.
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
@@ -5138,10 +5138,10 @@ A financial company uses AWS to host its generative AI models. The company must 
 
 13. A security company is using Amazon Bedrock to run foundation models (FMs). The company wants to ensure that only authorized users invoke the models. The company needs to identify any unauthorized access attempts to set appropriate AWS Identity and Access Management (IAM) policies and roles for future iterations of the FMs. Which AWS service should the company use to identify unauthorized users that are trying to access Amazon Bedrock?
 
-- [ ] A) {"correct": false, "label": "A", "text": "AWS Audit Manager"}
-- [ ] B) {"correct": true, "label": "B", "text": "AWS CloudTrail"}
-- [ ] C) {"correct": false, "label": "C", "text": "Amazon Fraud Detector"}
-- [ ] D) {"correct": false, "label": "D", "text": "AWS Trusted Advisor"}
+- [ ] A) AWS Audit Manager
+- [ ] B) AWS CloudTrail
+- [ ] C) Amazon Fraud Detector
+- [ ] D) AWS Trusted Advisor
 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
