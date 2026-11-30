@@ -1,10 +1,13 @@
-# AIF-C01 Top 300 Most Frequent Exam Questions
+# AIF-C01 Top 300 Most Frequent Exam Questions (+ v1.2 Syllabus Gap-Closure Supplement)
 
-> **Exam Alignment:** Official AWS Certified AI Practitioner (`AIF-C01`) v1.2 (October 2026)  
-> **Question Count:** 300 Diversity-Capped, High-Corroboration Questions  
+> **Exam Alignment:** Official AWS Certified AI Practitioner (`AIF-C01`) v1.2 (October 29, 2026)  
+> **Total Question Count:** 314 Questions (**300** Core High-Frequency + **14** Official v1.2 Syllabus Gap-Closure Supplement)  
+> **Syllabus Coverage:** 100% of Official v1.2 Tasks, Services & Concepts Covered  
 > **CLI Practice:** `python3 scripts/aws_revision_runner.py --cert AIF --top-300`
 
 ---
+
+## Section 1: Top 300 Most Frequent Exam Questions (Questions 1–300)
 
 ### Question 1 (`Domain 1` — `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms`)
 
@@ -5418,6 +5421,283 @@ A company wants to upload customer service email messages to Amazon S3 to develo
 
 - **Correct Answer:** `A`
 - **Explanation:** The verified answer is A. Configure Amazon Macie to detect sensitive information in the documents that are uploaded to Amazon S3. The data is stored in Amazon S3, and the company wants automated sensitive information detection with the least development effort. AWS documentation states that Amazon Macie can automate discovery, logging, and reporting of sensitive data in an Amazon S3 data estate. Macie can use automated sensitive data discovery or sensitive data discovery jobs, and it can analyze S3 objects using AWS-managed data identifiers, custom data identifiers, or both. This fits the requirement better than a custom ML or regex-based approach because Macie is purpose-built for discovering sensitive data in S3. AWS states that managed data identifiers can detect many types of sensitive data, including personally identifiable information, financial information, and credentials. Macie also produces sensitive data findings and discovery results, which can be monitored and processed by other AWS services. Option B is incorrect because deploying an LLM on SageMaker would require model selection, deployment, prompt design, testing, security controls, and possibly custom redaction logic. That is not the least development effort. Option C is incorrect because manually developing regex patterns is brittle and maintenance-heavy. It also requires custom development and does not fully automate sensitive information detection across many data types. Option D is incorrect because asking customers not to share sensitive data is not a technical control and cannot guarantee detection or alerting. Because the documents are in Amazon S3 and sensitive data detection must be automated, Amazon Macie is the correct solution.
+</details>
+
+---
+
+## Section 2: Official v1.2 Syllabus Gap-Closure Supplement (Questions 301–314)
+
+> These 14 targeted questions close every remaining missing or thin topic from the **Official AWS AIF-C01 Exam Guide v1.2 (October 29, 2026)** so this document provides **100% end-to-end syllabus coverage**.
+
+| Q# | Domain / Task | v1.2 Syllabus Topic Covered |
+|---:|:---|:---|
+| 301 | Domain 1 — Task 1.1 | Convolutional Neural Networks (CNNs) for computer vision |
+| 302 | Domain 1 — Task 1.1 | Recurrent Neural Networks (RNN / LSTM) for sequential time-series |
+| 303 | Domain 1 — Task 1.1 | Variational Autoencoders (VAEs) & probabilistic latent space |
+| 304 | Domain 1 — Task 1.1 | Generative Adversarial Networks (GANs) — Generator vs. Discriminator |
+| 305 | Domain 2 — Task 2.2 | GenAI Business Metrics (`ARPU` & `CLV`) |
+| 306 | Domain 3 — Task 3.1 | Amazon RDS for PostgreSQL (`pgvector`) as a RAG vector store |
+| 307 | Domain 3 — Task 3.2 | Amazon Bedrock Prompt Management (versioning & template lifecycle) |
+| 308 | Domain 4 — Task 4.1 | Automated Reasoning checks in Amazon Bedrock Guardrails |
+| 309 | Domain 4 — Task 4.1 | Environmental & sustainability considerations (right-sizing & Inferentia) |
+| 310 | Domain 4 — Task 4.2 | Human-centered design for Explainable AI (XAI) |
+| 311 | Domain 4 — Task 4.2 | Responsible AI trade-off: Safety/Security vs. Transparency |
+| 312 | Domain 5 — Task 5.1 | Policy in Amazon Bedrock AgentCore (Cedar deterministic guardrails) |
+| 313 | Domain 5 — Task 5.1 | Confidence scoring, output validation & RAG hallucination grounding |
+| 314 | Domain 3 — Task 3.4 | BERTScore semantic similarity evaluation vs. ROUGE/BLEU |
+
+---
+
+### Question 301 (`Domain 1` — `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` — `v1.2 Supplement`)
+
+A manufacturing company wants to inspect high-resolution camera images of circuit boards on an assembly line to detect microscopic soldering defects automatically. Which neural network architecture is specifically designed to extract spatial hierarchies and features from image data?
+
+- [ ] A) Convolutional Neural Network (CNN)
+- [ ] B) Recurrent Neural Network (RNN)
+- [ ] C) Linear Regression
+- [ ] D) K-Means Clustering
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** Convolutional Neural Networks (CNNs) (A) use convolutional filters and pooling layers to capture spatial hierarchies (edges, textures, shapes) in grid-like image data, making them the standard deep learning architecture for computer vision tasks such as defect detection. RNNs (B) are designed for sequential/time-series data, Linear Regression (C) predicts continuous numerical values, and K-Means (D) is an unsupervised clustering algorithm.
+</details>
+
+---
+
+### Question 302 (`Domain 1` — `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` — `v1.2 Supplement`)
+
+An energy utility wants to predict hourly electricity load across a regional grid using sequential sensor readings where past readings strongly influence future demand. Which deep learning architecture is specifically designed to maintain internal state across sequential time-series inputs?
+
+- [ ] A) Convolutional Neural Network (CNN)
+- [ ] B) Recurrent Neural Network (RNN) / Long Short-Term Memory (LSTM)
+- [ ] C) Variational Autoencoder (VAE)
+- [ ] D) Decision Tree
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Explanation:** Recurrent Neural Networks (RNNs) and their gated variant, Long Short-Term Memory (LSTM) networks (B), maintain hidden states across time steps to capture temporal dependencies in sequential and time-series data. CNNs (A) specialize in spatial image features, VAEs (C) learn probabilistic latent representations for generation/anomaly detection, and Decision Trees (D) do not inherently model sequential hidden state.
+</details>
+
+---
+
+### Question 303 (`Domain 1` — `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` — `v1.2 Supplement`)
+
+A research team wants a generative neural network that compresses input data into a continuous probabilistic latent space (mean and variance) and then decodes samples from that distribution to generate new, smoothly varying data points or detect anomalies. Which architecture fits this description?
+
+- [ ] A) Variational Autoencoder (VAE)
+- [ ] B) Support Vector Machine (SVM)
+- [ ] C) Random Forest
+- [ ] D) K-Nearest Neighbors (k-NN)
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** A Variational Autoencoder (VAE) (A) uses an encoder to map inputs into a probabilistic latent distribution (mean and variance) and a decoder to reconstruct or sample new outputs from that latent space. SVM (B), Random Forest (C), and k-NN (D) are discriminative/classical ML algorithms, not probabilistic latent-space generative models.
+</details>
+
+---
+
+### Question 304 (`Domain 1` — `1.1 Basic AI/ML Concepts, Data Types & Learning Paradigms` — `v1.2 Supplement`)
+
+A gaming studio trains two competing neural networks: one network creates synthetic character textures from random noise, while a second network tries to distinguish the synthetic textures from real artist-drawn textures until the outputs become photorealistic. Which generative architecture is the studio using?
+
+- [ ] A) Transformer
+- [ ] B) Generative Adversarial Network (GAN)
+- [ ] C) Recurrent Neural Network (RNN)
+- [ ] D) Naive Bayes
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Explanation:** A Generative Adversarial Network (GAN) (B) consists of a Generator and a Discriminator trained in a zero-sum adversarial game until the generator produces synthetic outputs indistinguishable from real data. Transformers (A) rely on self-attention for sequence modeling, RNNs (C) process sequential data, and Naive Bayes (D) is a probabilistic classifier.
+</details>
+
+---
+
+### Question 305 (`Domain 2` — `2.2 GenAI Capabilities, Limitations & Business Metrics` — `v1.2 Supplement`)
+
+A subscription-based streaming company deploys a generative AI personalization assistant to recommend content and reduce subscriber churn. Executive leadership asks the AI team to track business impact metrics rather than only technical latency or ROUGE scores. Which pair of business metrics directly measures long-term subscriber monetization and revenue growth? (Choose two.)
+
+- [ ] A) Average Revenue Per User (ARPU)
+- [ ] B) Customer Lifetime Value (CLV)
+- [ ] C) Perplexity
+- [ ] D) Token generation latency (TTFT)
+- [ ] E) F1-score
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A, B`
+- **Explanation:** Under AWS AIF-C01 v1.2 Task 2.2, Average Revenue Per User (ARPU) (A) and Customer Lifetime Value (CLV) (B) are core business metrics used alongside ROI and cross-domain performance to evaluate whether a generative AI solution delivers measurable commercial value. Perplexity (C), Time to First Token (D), and F1-score (E) are technical model/system metrics.
+</details>
+
+---
+
+### Question 306 (`Domain 3` — `3.3 RAG, Vector Databases & Knowledge Bases` — `v1.2 Supplement`)
+
+A mid-sized SaaS company already runs its core transactional workloads on Amazon RDS for PostgreSQL and wants to add semantic vector similarity search for a Retrieval-Augmented Generation (RAG) chatbot without introducing a separate vector database service. Which extension enables vector storage and similarity search directly inside Amazon RDS for PostgreSQL?
+
+- [ ] A) pgvector
+- [ ] B) AWS Glue DataBrew
+- [ ] C) Amazon Athena
+- [ ] D) AWS Direct Connect
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** The `pgvector` extension (A) adds vector data types and similarity search indexing directly to Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL, allowing teams to store embeddings alongside relational data without managing a separate vector store. Glue DataBrew (B) is visual data preparation, Athena (C) queries S3 with SQL, and Direct Connect (D) provides dedicated network connectivity.
+</details>
+
+---
+
+### Question 307 (`Domain 3` — `3.2 Prompt Engineering & Prompt Management` — `v1.2 Supplement`)
+
+Multiple product teams at an enterprise share and iterate on complex system prompts for Amazon Bedrock applications. Currently, prompts are hardcoded inside Lambda functions, causing regressions whenever a developer edits wording. Which Amazon Bedrock capability allows teams to centrally create, test, version, and reuse prompt templates decoupled from application code?
+
+- [ ] A) Amazon Bedrock Prompt Management
+- [ ] B) Amazon Bedrock Model Distillation
+- [ ] C) Amazon SageMaker Feature Store
+- [ ] D) Amazon Macie
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** Amazon Bedrock Prompt Management (A) provides centralized authoring, parameterization, side-by-side testing, and immutable versioning of prompt templates so applications can reference a versioned prompt ARN rather than hardcoding prompt text. Model Distillation (B) transfers knowledge from a teacher model to a smaller student model, Feature Store (C) stores ML features, and Macie (D) discovers PII in S3.
+</details>
+
+---
+
+### Question 308 (`Domain 4` — `4.1 Responsible AI Dimensions, Guardrails & Sustainability` — `v1.2 Supplement`)
+
+A regulated insurance carrier builds a generative AI claims assistant that must strictly follow complex policy eligibility rules (such as deductible thresholds and coverage exclusions). The compliance team requires mathematical verification that the model's answers logically comply with written policy rules rather than relying only on probabilistic LLM checks. Which Amazon Bedrock Guardrails feature meets this requirement?
+
+- [ ] A) Automated Reasoning checks
+- [ ] B) Word filters
+- [ ] C) Temperature scaling
+- [ ] D) Prompt caching
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** Automated Reasoning checks in Amazon Bedrock Guardrails (A) use formal mathematical logic and symbolic verification to validate foundation model responses against an organization's explicit domain rules and policies, providing provable accuracy guarantees and catching logical hallucinations. Word filters (B) only block specific keywords, temperature scaling (C) adjusts sampling randomness, and prompt caching (D) reduces latency/cost for repeated prefixes.
+</details>
+
+---
+
+### Question 309 (`Domain 4` — `4.1 Responsible AI Dimensions, Guardrails & Sustainability` — `v1.2 Supplement`)
+
+An organization wants to minimize the environmental footprint and energy consumption of its high-volume customer support chatbot while maintaining acceptable response quality. Which approach aligns best with AWS responsible AI sustainability practices?
+
+- [ ] A) Deploy the largest available frontier multimodal model for every simple FAQ query.
+- [ ] B) Right-size model selection by using a compact or distilled model (such as Amazon Nova Micro) and energy-efficient AWS Inferentia accelerators.
+- [ ] C) Disable prompt caching and re-process the full company handbook on every API request.
+- [ ] D) Continuously re-train a foundation model from scratch every week.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Explanation:** Responsible AI sustainability practices emphasize right-sizing model complexity to the task—using smaller, faster, or distilled models (such as Amazon Nova Micro) and purpose-built, energy-efficient silicon like AWS Inferentia (B)—to significantly lower energy usage and carbon emissions. Using oversized models (A), disabling caching (C), or retraining from scratch weekly (D) wastes compute and energy.
+</details>
+
+---
+
+### Question 310 (`Domain 4` — `4.2 Explainability, Transparency & Model Cards` — `v1.2 Supplement`)
+
+A healthcare provider deploys an AI clinical decision-support system for nurses and physicians. The team wants to apply human-centered design principles for Explainable AI (XAI). Which practice best embodies human-centered XAI?
+
+- [ ] A) Display raw neural network weight matrices directly to clinicians during patient consultations.
+- [ ] B) Present clear, role-appropriate explanations of key contributing risk factors and provide a structured mechanism for clinicians to submit feedback on AI recommendations.
+- [ ] C) Hide all model confidence indicators so clinicians always accept the AI output automatically.
+- [ ] D) Publish raw patient training records publicly on the internet for transparency.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `B`
+- **Explanation:** Human-centered design for Explainable AI (B) tailors explanations to the end user's domain and workflow (e.g., highlighting key clinical risk factors in plain language) while incorporating human feedback loops to build appropriate trust and enable oversight. Raw weight matrices (A) are not actionable for clinicians, hiding uncertainty (C) encourages over-reliance, and publishing patient records (D) violates privacy laws.
+</details>
+
+---
+
+### Question 311 (`Domain 4` — `4.2 Explainability, Transparency & Model Cards` — `v1.2 Supplement`)
+
+A bank publishes documentation explaining how its fraud-detection AI works. However, the security team warns that publishing exact fraud scoring thresholds, internal system prompts, and guardrail rules would enable attackers to reverse-engineer and evade detection. Which Responsible AI trade-off is the bank navigating?
+
+- [ ] A) Safety and security versus transparency
+- [ ] B) Batch inference versus real-time inference
+- [ ] C) Tokenization versus chunking
+- [ ] D) Supervised learning versus unsupervised learning
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** Task 4.2 explicitly highlights the trade-off between safety/security and transparency (A): while organizations should be transparent about AI usage, limitations, and governance (e.g., via Model Cards), over-disclosing sensitive internals such as exact fraud thresholds or guardrail rules can expose the system to adversarial evasion and exploitation.
+</details>
+
+---
+
+### Question 312 (`Domain 5` — `5.1 AI Security, IAM, Privacy & AgentCore Controls` — `v1.2 Supplement`)
+
+An enterprise deploys autonomous AI agents using Amazon Bedrock AgentCore that can invoke internal billing and refund tools. Security architects require deterministic, fine-grained authorization rules enforced outside the LLM's probabilistic reasoning to intercept and block any refund tool call exceeding $500. Which AWS capability enforces these deterministic agent tool policies?
+
+- [ ] A) Policy in Amazon Bedrock AgentCore (using Cedar policies at the AgentCore Gateway)
+- [ ] B) Increasing the LLM's temperature parameter
+- [ ] C) Amazon Polly neural voices
+- [ ] D) Amazon S3 Glacier Deep Archive
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** Policy in Amazon Bedrock AgentCore (A) enforces deterministic, fine-grained Cedar policies at the AgentCore Gateway to inspect and authorize or deny agent tool calls (such as refund limits) independently of the LLM's probabilistic output—preventing prompt injection or reasoning errors from triggering unauthorized actions.
+</details>
+
+---
+
+### Question 313 (`Domain 5` — `5.1 AI Security, IAM, Privacy & AgentCore Controls` — `v1.2 Supplement`)
+
+A legal technology company builds a RAG-powered contract review assistant. To prevent fabricated legal citations from reaching attorneys, the team wants to score how well each generated claim is supported by retrieved source documents and automatically route low-confidence outputs to human review. Which combination of techniques addresses this requirement? (Choose two.)
+
+- [ ] A) Confidence scoring and automated output validation thresholds
+- [ ] B) RAG contextual grounding checks against retrieved source chunks
+- [ ] C) Removing all system prompts from the application
+- [ ] D) Increasing Top-p and Temperature to maximum values
+- [ ] E) Disabling CloudTrail logging
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A, B`
+- **Explanation:** Under Task 5.1 (Hallucination detection and grounding), combining confidence scoring with automated output validation (A) and RAG contextual grounding checks (B) detects unsupported claims and ensures low-confidence responses are blocked or escalated to human review before reaching end users. Removing system prompts (C), maximizing randomness (D), or disabling audit logs (E) increases risk.
+</details>
+
+---
+
+### Question 314 (`Domain 3` — `3.4 FM Evaluation & Model Benchmarks` — `v1.2 Supplement`)
+
+A team evaluating a generative AI customer-service assistant wants a metric that measures semantic similarity between generated responses and human reference answers using contextual embeddings (rather than exact n-gram word overlap) so valid paraphrases are not unfairly penalized. Which automated evaluation metric should the team use?
+
+- [ ] A) BERTScore
+- [ ] B) BLEU
+- [ ] C) ROUGE-1
+- [ ] D) Mean Absolute Error (MAE)
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Explanation:** BERTScore (A) computes semantic similarity using contextual token embeddings from a pre-trained transformer model, allowing it to reward accurate paraphrases even when exact words differ. BLEU (B) and ROUGE-1 (C) rely on lexical n-gram overlap and can penalize valid paraphrasing, while MAE (D) is a numerical regression metric.
 </details>
 
 ---
