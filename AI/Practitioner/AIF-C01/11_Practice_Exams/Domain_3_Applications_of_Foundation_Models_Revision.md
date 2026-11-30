@@ -1841,7 +1841,7 @@ An e-commerce company is evaluating several foundation models for a survey summa
 
 - **Correct Answer:** `C`
 - **Topic:** 3.4 FM & AI Application Performance Evaluation
-- **Explanation:** A: Incorrect. Context relevance does not satisfy the primary objective stated in the scenario. | B: Incorrect. Context coverage does not satisfy the primary objective stated in the scenario. | C: Correct. Faithfulness directly addresses the requirement according to AWS documentation and best practices. | D: Incorrect. Root mean square error (RMSE) does not satisfy the primary objective stated in the scenario.
+- **Explanation:** Faithfulness (C) is a built-in Amazon Bedrock LLM-as-a-judge evaluation metric that measures whether a generated summary or response accurately reflects the facts in the source context without introducing hallucinations. Context relevance (A) and context coverage (B) evaluate retrieval quality in RAG pipelines rather than summary fidelity, and RMSE (D) is a numerical regression error metric.
 </details>
 
 ---

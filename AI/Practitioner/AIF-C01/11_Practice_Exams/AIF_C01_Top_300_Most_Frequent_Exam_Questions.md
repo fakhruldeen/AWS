@@ -818,7 +818,7 @@ A company has a database of petabytes of unstructured data from internal sources
 
 ### Question 46 (`Domain 1` — `1.2 Practical AI Use Cases & AWS Managed AI Services`)
 
-Which AWS services can be used for document analysis and information extraction?
+Which AWS services can be used for document analysis and information extraction? (Choose two.)
 
 - [ ] A) Amazon Textract
 - [ ] B) Amazon Comprehend
@@ -992,7 +992,7 @@ A documentary filmmaker wants to reach more viewers. The filmmaker wants to auto
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `A`
+- **Correct Answer:** `A, C`
 - **Explanation:** Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages: Amazon Transcribe converts spoken dialogue to text (subtitles), and Amazon Translate can then translate these subtitles into multiple languages. Use Amazon Polly to generate voice-overs in other languages: Amazon Polly converts translated text into lifelike speech, enabling the creation of multilingual voice-overs.
 </details>
 
@@ -1479,7 +1479,7 @@ A company uses Amazon SageMaker for its ML pipeline in a production environment.
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `C`
-- **Explanation:** [-] Salmariaz 3 points 11 months ago Selected Answer: C A) Real-Time (not correct)– Immediate response & best for chatbots, fraud detection, live recommendations. B) Serverless Inference (not correct)– Real-time without managing servers & scales automatically for low/unpredictable traffic. C) Asynchronous (correct) – Queued requests & best for heavy or varia
+- **Explanation:** Amazon SageMaker Asynchronous Inference (C) queues incoming requests and processes them asynchronously, supporting large payloads up to 1 GB and long processing times up to 1 hour. Real-time inference (A) is for low-latency, small payloads (up to 6 MB / 60s), Serverless inference (B) is for intermittent traffic with small payloads, and Batch transform (D) processes offline datasets rather than queued live requests.
 </details>
 
 ---
@@ -1532,7 +1532,7 @@ What is a hallucination in the context of generative AI?
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `C`
+- **Correct Answer:** `B`
 - **Explanation:** AI hallucination occurs when a generative model produces outputs that sound confident and plausible but are factually incorrect, fabricated, or not supported by the training data. This is a fundamental challenge with large language models. Mitigation strategies include RAG (grounding responses in real data), guardrails, human review, and temperature tuning. Exam tip: RAG is the primary AWS-recommended technique for reducing hallucinations by grounding responses in verified knowledge sources.
 </details>
 
@@ -2201,7 +2201,7 @@ A company has signed up for Amazon Bedrock access to build applications. The com
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `A`
-- **Explanation:** [-] Aamee 1 point 6 months ago Selected Answer: A IAM policies is the standard AWS mechanism for restricting access to Amazon Bedrock resources. [-] psyll0n 1 p
+- **Explanation:** AWS IAM policies (A) are the standard mechanism for restricting which employees or roles can invoke specific Amazon Bedrock foundation models (for example, scoping `bedrock:InvokeModel` to specific model ARNs). AWS STS (B) issues temporary credentials rather than defining model access restrictions, IAM service roles (C) grant permissions to AWS services rather than restricting employees, and Amazon Inspector (D) scans for software vulnerabilities.
 </details>
 
 ---
@@ -2345,7 +2345,7 @@ A company wants to use a large language model (LLM) on Amazon Bedrock for sentim
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `A`
-- **Explanation:** [-] Amac1979 1 point 7 months ago Selected Answer: A Temperature controls the randomness/creativity of model outputs: - Lower temperature (→ 0) = more deterministic, consistent, and predictable responses - Higher temperature (→ 1) = more random, creative, and varied responses [-] 65703c1 1 point over 1 year ago Selected Answer: A A is the correct answer [-] Rcosmos 1 point over 1 year ago Selected
+- **Explanation:** Decreasing the temperature value (A) makes token sampling more deterministic and focused on the highest-probability tokens, yielding more consistent sentiment analysis outputs. Increasing temperature (B) increases randomness and variability, while changing output token length (C, D) only caps response length rather than consistency.
 </details>
 
 ---
@@ -2363,7 +2363,7 @@ A company is using an Amazon Bedrock base model to summarize documents for an in
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `A`
-- **Explanation:** [-] wem 1 point 3 months ago Selected Answer: A Purchase Provisioned Throughput for the custom model. Customized models in Bedrock (fine-tuned or continued pre-training) cannot be invoked on-demand. You must purchase Provisioned Throughput to create a dedicated deployment before running inference against the custom model. [-] 9727539 1 point 3 months ago Sel
+- **Explanation:** To run inference on a customized (fine-tuned or continued pre-trained) model in Amazon Bedrock, you must purchase Provisioned Throughput (A) to allocate dedicated capacity for that custom model. Bedrock custom models are hosted within Bedrock rather than deployed to SageMaker endpoints (B) or registered in SageMaker Model Registry (C), and base model access (D) does not deploy a custom model.
 </details>
 
 ---
@@ -2849,7 +2849,7 @@ A company wants to fine-tune a foundation model (FM) by using AWS services. The 
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `B`
+- **Correct Answer:** `B, C`
 - **Explanation:** Use the Amazon Bedrock API: You’ll call Bedrock’s managed fine-tuning endpoints directly in your AWS Region, so your data never leaves that region. Use AWS PrivateLink and a VPC: Front Bedrock API traffic through a VPC endpoint via PrivateLink to keep all network traffic on the AWS backbone and within your account’s private network.
 </details>
 
@@ -3212,7 +3212,7 @@ An e-commerce company is evaluating several foundation models for a survey summa
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `C`
-- **Explanation:** A: Incorrect. Context relevance does not satisfy the primary objective stated in the scenario. | B: Incorrect. Context coverage does not satisfy the primary objective stated in the scenario. | C: Correct. Faithfulness directly addresses the requirement according to AWS documentation and best practices. | D: Incorrect. Root mean square error (RMSE) does not satisfy the primary objective stated in the scenario.
+- **Explanation:** Faithfulness (C) is a built-in Amazon Bedrock LLM-as-a-judge evaluation metric that measures whether a generated summary or response accurately reflects the facts in the source context without introducing hallucinations. Context relevance (A) and context coverage (B) evaluate retrieval quality in RAG pipelines rather than summary fidelity, and RMSE (D) is a numerical regression error metric.
 </details>
 
 ---
@@ -3807,7 +3807,7 @@ Which benefit does a company gain by using ongoing pre-training to fine-tune a f
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `B`
-- **Explanation:** [-] Aamee 1 point 5 months ago Selected Answer: B pretty self-explanatory here.. [-] Amac1979 1 point 6 months ago Selected Answer: B Improved model performance over time The key word is "ongoing" pre-training. By continuously training the model on new data over time, the model adapts to new information, evolving patterns, and domain-specific knowledge — resulting in improved performance over time. [-] Skri113xX 1 point 6 months ago Selected Answer: B B is the textbook answer for this situation.
+- **Explanation:** Ongoing (continued) pre-training adapts a foundation model to new, unlabeled domain-specific data over time, improving model performance and relevance as domain knowledge evolves (B). It does not reduce model complexity (A), training time (C), or training cost (D).
 </details>
 
 ---
@@ -4565,7 +4565,7 @@ A company is integrating AI into its employee recruitment and hiring solution. T
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `A`
+- **Correct Answer:** `A, E`
 - **Explanation:** Fairness - Ensuring equitable outcomes across all demographic groups helps mitigate bias risks in hiring decisions. Transparency - Providing clear explanations of how the AI makes decisions builds trust and allows auditing for bias.
 </details>
 
@@ -4656,7 +4656,7 @@ A company uses Amazon Bedrock for its generative AI application. The company wan
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `A`
+- **Correct Answer:** `A, C`
 - **Explanation:** Amazon Bedrock Guardrails provide configurable content filters to detect and block harmful content in generative AI applications. Specifically, they include filters for categories such as Hate and Violence, among others. These filters can be applied to both user inputs and model-generated outputs to ensure that the AI application adheres to responsible AI practices and organizational policies.
 </details>
 
@@ -5111,7 +5111,7 @@ A company is building an agentic AI application by using Model Context Protocol 
 <summary><b>View Answer & Explanation</b></summary>
 
 - **Correct Answer:** `A, E`
-- **Explanation:** [-] Aamee 1 point 5 months ago Selected Answer: AE As per this usecase, options A and E only makes a best fit. [-] AlmeroSenior 1 point 5 months ago Selected Answer: AE A Keep MCP and Amazon Q CLI updated E Install servers only from trusted sources B incorrect, you need to look at all logs , not just good ones
+- **Explanation:** Following Model Context Protocol (MCP) security best practices requires keeping MCP servers and the Amazon Q Developer CLI updated with security patches (A) and installing MCP servers only from trusted sources (E). Security monitoring must inspect anomalous/failed events rather than only normal successful activity (B), sensitive configurations must never be stored in plain text (C), and tools should require explicit review/approval rather than automatic approval (D).
 </details>
 
 ---

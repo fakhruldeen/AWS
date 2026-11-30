@@ -1082,6 +1082,26 @@ An AI practitioner wants to generate more diverse and more creative outputs from
 ---
 
 ### Question 54
+`2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
+
+A company uses Amazon SageMaker for its ML pipeline in a production environment. The company has large input data sizes up to 1 GB and processing times up to 1 hour. The company needs near real-time latency. Which SageMaker inference option meets these requirements?
+
+- [ ] A) Real-time inference
+- [ ] B) Serverless inference
+- [ ] C) Asynchronous inference
+- [ ] D) Batch transform
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `C`
+- **Topic:** 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP
+- **Explanation:** Amazon SageMaker Asynchronous Inference (C) queues incoming requests and processes them asynchronously, supporting large payloads up to 1 GB and long processing times up to 1 hour. Real-time inference (A) is for low-latency, small payloads (up to 6 MB / 60s), Serverless inference (B) is for intermittent traffic with small payloads, and Batch transform (D) processes offline datasets rather than queued live requests.
+</details>
+
+---
+
+### Question 55
 `2.2 GenAI Capabilities, Limitations & Business Value Metrics` `High Frequency`
 
 A company uses Amazon Bedrock to implement a generative AI assistant on a website. The AI assistant helps customers with product recommendations and purchasing decisions. The company wants to measure the direct impact of the AI assistant on sales performance.
@@ -1097,26 +1117,6 @@ A company uses Amazon Bedrock to implement a generative AI assistant on a websit
 - **Correct Answer:** `A`
 - **Topic:** 2.2 GenAI Capabilities, Limitations & Business Value Metrics
 - **Explanation:** The most direct business KPI for sales performance is conversion rate (percentage of users who purchase after AI assistant interaction). Number of interactions (B) shows engagement, not sales impact. Sentiment analysis (C) shows customer satisfaction but not revenue impact. NLU accuracy (D) is a technical metric, not a business outcome. ???? Reference: AWS Generative AI Use Cases – Measuring Business Value
-</details>
-
----
-
-### Question 55
-`2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
-
-A company uses Amazon SageMaker for its ML pipeline in a production environment. The company has large input data sizes up to 1 GB and processing times up to 1 hour. The company needs near real-time latency. Which SageMaker inference option meets these requirements?
-
-- [ ] A) Real-time inference
-- [ ] B) Serverless inference
-- [ ] C) Asynchronous inference
-- [ ] D) Batch transform
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `C`
-- **Topic:** 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP
-- **Explanation:** [-] Salmariaz 3 points 11 months ago Selected Answer: C A) Real-Time (not correct)– Immediate response & best for chatbots, fraud detection, live recommendations. B) Serverless Inference (not correct)– Real-time without managing servers & scales automatically for low/unpredictable traffic. C) Asynchronous (correct) – Queued requests & best for heavy or varia
 </details>
 
 ---
@@ -1354,7 +1354,7 @@ What is a hallucination in the context of generative AI?
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `C`
+- **Correct Answer:** `B`
 - **Topic:** 2.2 GenAI Capabilities, Limitations & Business Value Metrics
 - **Explanation:** AI hallucination occurs when a generative model produces outputs that sound confident and plausible but are factually incorrect, fabricated, or not supported by the training data. This is a fundamental challenge with large language models. Mitigation strategies include RAG (grounding responses in real data), guardrails, human review, and temperature tuning. Exam tip: RAG is the primary AWS-recommended technique for reducing hallucinations by grounding responses in verified knowledge sources.
 </details>
@@ -1382,6 +1382,26 @@ A company needs to monitor the performance of its ML systems by using a highly s
 ---
 
 ### Question 69
+`2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
+
+A company has signed up for Amazon Bedrock access to build applications. The company wants to restrict employee access to specific models available on Amazon Bedrock. Which solution meets these requirements?
+
+- [ ] A) Use AWS Identity and Access Management (IAM) policies to restrict model access.
+- [ ] B) Use AWS Security Token Service (AWS STS) to generate temporary credentials for model use.
+- [ ] C) Use AWS Identity and Access Management (IAM) service roles to restrict model subscription.
+- [ ] D) Use Amazon Inspector to monitor model access.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Topic:** 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs
+- **Explanation:** AWS IAM policies (A) are the standard mechanism for restricting which employees or roles can invoke specific Amazon Bedrock foundation models (for example, scoping `bedrock:InvokeModel` to specific model ARNs). AWS STS (B) issues temporary credentials rather than defining model access restrictions, IAM service roles (C) grant permissions to AWS services rather than restricting employees, and Amazon Inspector (D) scans for software vulnerabilities.
+</details>
+
+---
+
+### Question 70
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 How does top-p (nucleus) sampling differ from temperature-based sampling?
@@ -1401,7 +1421,7 @@ How does top-p (nucleus) sampling differ from temperature-based sampling?
 
 ---
 
-### Question 70
+### Question 71
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 What is the difference between discriminative and generative AI models?
@@ -1421,7 +1441,7 @@ What is the difference between discriminative and generative AI models?
 
 ---
 
-### Question 71
+### Question 72
 `2.2 GenAI Capabilities, Limitations & Business Value Metrics` `High Frequency`
 
 An AI practitioner is using a large language model (LLM) to create content for marketing campaigns. The generated content sounds plausible and factual but is incorrect. Which problem is the LLM having?
@@ -1441,7 +1461,7 @@ An AI practitioner is using a large language model (LLM) to create content for m
 
 ---
 
-### Question 72
+### Question 73
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 What is a foundation model in generative AI?
@@ -1461,7 +1481,7 @@ What is a foundation model in generative AI?
 
 ---
 
-### Question 73
+### Question 74
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 A social media company wants to prevent users from posting discriminatory content on the company's application. The company wants to use Amazon Bedrock as part of the solution. How can the company use Amazon Bedrock to meet these requirements?
@@ -1481,7 +1501,7 @@ A social media company wants to prevent users from posting discriminatory conten
 
 ---
 
-### Question 74
+### Question 75
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 What is a primary advantage of using AWS generative AI services to build applications?
@@ -1501,7 +1521,7 @@ What is a primary advantage of using AWS generative AI services to build applica
 
 ---
 
-### Question 75
+### Question 76
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 What is the primary benefit of Amazon SageMaker JumpStart?
@@ -1521,7 +1541,7 @@ What is the primary benefit of Amazon SageMaker JumpStart?
 
 ---
 
-### Question 76
+### Question 77
 `2.2 GenAI Capabilities, Limitations & Business Value Metrics` `High Frequency`
 
 Which of the following is a potential disadvantage of generative AI solutions?
@@ -1541,7 +1561,7 @@ Which of the following is a potential disadvantage of generative AI solutions?
 
 ---
 
-### Question 77
+### Question 78
 `2.2 GenAI Capabilities, Limitations & Business Value Metrics` `High Frequency`
 
 What is a primary advantage of the adaptability of generative AI?
@@ -1561,7 +1581,7 @@ What is a primary advantage of the adaptability of generative AI?
 
 ---
 
-### Question 78
+### Question 79
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 A company uses a foundation model (FM) from Amazon Bedrock for an AI search tool. The company wants to fine-tune the model to be more accurate by using the company's data. Which strategy will successfully fine-tune the model?
@@ -1581,7 +1601,7 @@ A company uses a foundation model (FM) from Amazon Bedrock for an AI search tool
 
 ---
 
-### Question 79
+### Question 80
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company wants to control employee access to publicly available foundation models (FMs). Which solution meets these requirements?
@@ -1601,7 +1621,7 @@ A company wants to control employee access to publicly available foundation mode
 
 ---
 
-### Question 80
+### Question 81
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 What is a token in the context of generative AI?
@@ -1621,7 +1641,7 @@ What is a token in the context of generative AI?
 
 ---
 
-### Question 81
+### Question 82
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 A financial institution is using Amazon Bedrock to develop an AI application. The application is hosted in a VPC. To meet regulatory compliance standards, the VPC is not allowed access to any internet traffic. Which AWS service or feature will meet these requirements?
@@ -1641,7 +1661,7 @@ A financial institution is using Amazon Bedrock to develop an AI application. Th
 
 ---
 
-### Question 82
+### Question 83
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company wants to build a generative AI application by using Amazon Bedrock and needs to choose a foundation model (FM). The company wants to know how much information can fit into one prompt. Which consideration will inform the company's decision?
@@ -1661,7 +1681,7 @@ A company wants to build a generative AI application by using Amazon Bedrock and
 
 ---
 
-### Question 83
+### Question 84
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 Which option is a use case for generative AI models?
@@ -1681,7 +1701,7 @@ Which option is a use case for generative AI models?
 
 ---
 
-### Question 84
+### Question 85
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A financial company is using ML to help with some of the company's tasks. Which option is a use of generative AI models?
@@ -1701,7 +1721,7 @@ A financial company is using ML to help with some of the company's tasks. Which 
 
 ---
 
-### Question 85
+### Question 86
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company wants to make a chatbot to help customers. The chatbot will help solve technical problems without human intervention. The company chose a foundation model (FM) for the chatbot. The chatbot needs to produce responses that adhere to company tone. Which solution meets these requirements?
@@ -1721,7 +1741,7 @@ A company wants to make a chatbot to help customers. The chatbot will help solve
 
 ---
 
-### Question 86
+### Question 87
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company is building a contact center application and wants to gain insights from customer conversations. The company wants to analyze and extract key information from the audio of the customer calls. Which solution meets these requirements?
@@ -1741,7 +1761,7 @@ A company is building a contact center application and wants to gain insights fr
 
 ---
 
-### Question 87
+### Question 88
 `2.2 GenAI Capabilities, Limitations & Business Value Metrics` `High Frequency`
 
 A company wants to extract key insights from large policy documents to increase employee efficiency. Which generative AI strategy meets this requirement?
@@ -1761,7 +1781,7 @@ A company wants to extract key insights from large policy documents to increase 
 
 ---
 
-### Question 88
+### Question 89
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A security company is using Amazon Bedrock to run foundation models (FMs). The company wants to ensure that only authorized users invoke the models. The company needs to identify any unauthorized access attempts to set appropriate AWS Identity and Access Management (IAM) policies and roles for future iterations of the FMs. Which AWS service should the company use to identify unauthorized users that are trying to access Amazon Bedrock?
@@ -1781,7 +1801,7 @@ A security company is using Amazon Bedrock to run foundation models (FMs). The c
 
 ---
 
-### Question 89
+### Question 90
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company wants to use AI to protect its application from threats. The AI solution needs to check if an IP address is from a suspicious source. Which solution meets these requirements?
@@ -1801,7 +1821,7 @@ A company wants to use AI to protect its application from threats. The AI soluti
 
 ---
 
-### Question 90
+### Question 91
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company is building a generative AI application on AWS. The application will help improve reading comprehension for students. The application must give students the ability to add illustrations to stories. Which solution will meet this requirement?
@@ -1821,7 +1841,7 @@ A company is building a generative AI application on AWS. The application will h
 
 ---
 
-### Question 91
+### Question 92
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A retail company wants to build an ML model to recommend products to customers. The company wants to build the model based on responsible practices. Which practice should the company apply when collecting data to decrease model bias?
@@ -1841,7 +1861,7 @@ A retail company wants to build an ML model to recommend products to customers. 
 
 ---
 
-### Question 92
+### Question 93
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 What is tokenization used for in natural language processing (NLP)?
@@ -1861,7 +1881,7 @@ What is tokenization used for in natural language processing (NLP)?
 
 ---
 
-### Question 93
+### Question 94
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company is analyzing financial transaction records. The company categorizes the records as either personal or business. The company inserts the categories into the transaction records. Which data preparation step does this describe?
@@ -1881,7 +1901,7 @@ A company is analyzing financial transaction records. The company categorizes th
 
 ---
 
-### Question 94
+### Question 95
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company is training a foundation model (FM). The company wants to increase the accuracy of the model up to a specific acceptance level. Which solution will meet these requirements?
@@ -1901,7 +1921,7 @@ A company is training a foundation model (FM). The company wants to increase the
 
 ---
 
-### Question 95
+### Question 96
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A financial company wants to build workflows for human review of ML predictions. The company wants to define confidence thresholds for its use case and adjust the thresholds over time. Which AWS service meets these requirements?
@@ -1921,7 +1941,7 @@ A financial company wants to build workflows for human review of ML predictions.
 
 ---
 
-### Question 96
+### Question 97
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company needs to select a generative AI model to build an application. The application must provide responses to users in real time. Which model characteristic should the company consider to meet these requirements?
@@ -1941,7 +1961,7 @@ A company needs to select a generative AI model to build an application. The app
 
 ---
 
-### Question 97
+### Question 98
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 Which term refers to the Instructions given to foundation models (FMs) so that the FMs provide a more accurate response to a question?
@@ -1957,26 +1977,6 @@ Which term refers to the Instructions given to foundation models (FMs) so that t
 - **Correct Answer:** `A`
 - **Topic:** 2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP
 - **Explanation:** A prompt is the input instruction or query you provide to a foundation model to guide its response, ensuring the model understands the task and delivers a more accurate answer.
-</details>
-
----
-
-### Question 98
-`2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
-
-A company has signed up for Amazon Bedrock access to build applications. The company wants to restrict employee access to specific models available on Amazon Bedrock. Which solution meets these requirements?
-
-- [ ] A) Use AWS Identity and Access Management (IAM) policies to restrict model access.
-- [ ] B) Use AWS Security Token Service (AWS STS) to generate temporary credentials for model use.
-- [ ] C) Use AWS Identity and Access Management (IAM) service roles to restrict model subscription.
-- [ ] D) Use Amazon Inspector to monitor model access.
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `A`
-- **Topic:** 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs
-- **Explanation:** [-] Aamee 1 point 6 months ago Selected Answer: A IAM policies is the standard AWS mechanism for restricting access to Amazon Bedrock resources. [-] psyll0n 1 p
 </details>
 
 ---
@@ -2222,26 +2222,6 @@ A company needs to use Amazon SageMaker for model training and inference. The co
 ---
 
 ### Question 111
-`2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
-
-A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company needs the LLM to produce more consistent responses to the same input prompt. Which adjustment to an inference parameter should the company make to meet these requirements?
-
-- [ ] A) Decrease the temperature value.
-- [ ] B) Increase the temperature value.
-- [ ] C) Decrease the length of output tokens.
-- [ ] D) Increase the maximum generation length.
-
-<details>
-<summary><b>View Answer & Explanation</b></summary>
-
-- **Correct Answer:** `A`
-- **Topic:** 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs
-- **Explanation:** [-] Amac1979 1 point 7 months ago Selected Answer: A Temperature controls the randomness/creativity of model outputs: - Lower temperature (→ 0) = more deterministic, consistent, and predictable responses - Higher temperature (→ 1) = more random, creative, and varied responses [-] 65703c1 1 point over 1 year ago Selected Answer: A A is the correct answer [-] Rcosmos 1 point over 1 year ago Selected
-</details>
-
----
-
-### Question 112
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A retail store wants to predict the demand for a specific product for the next few weeks by using the Amazon SageMaker DeepAR forecasting algorithm. Which type of data will meet this requirement?
@@ -2261,7 +2241,7 @@ A retail store wants to predict the demand for a specific product for the next f
 
 ---
 
-### Question 113
+### Question 112
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 An AI practitioner is using an Amazon Bedrock base model to summarize session chats from the customer service department. The AI practitioner wants to store invocation logs to monitor model input and output data. Which strategy should the AI practitioner use?
@@ -2281,7 +2261,7 @@ An AI practitioner is using an Amazon Bedrock base model to summarize session ch
 
 ---
 
-### Question 114
+### Question 113
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company is building an ML model to analyze archived data. The company must perform inference on large datasets that are multiple GBs in size. The company does not need to access the model predictions immediately. Which Amazon SageMaker inference option will meet these requirements?
@@ -2301,7 +2281,7 @@ A company is building an ML model to analyze archived data. The company must per
 
 ---
 
-### Question 115
+### Question 114
 `2.1 Foundational GenAI, Context Engineering & Agentic AI/MCP` `High Frequency`
 
 A company has developed a generative AI model for customer segmentation. The model has been deployed in the company's production environment for a long time. The company recently noticed some inconsistency in the model's responses. The company wants to evaluate model bias and drift. Which AWS service or feature meets these requirements?
@@ -2321,7 +2301,7 @@ A company has developed a generative AI model for customer segmentation. The mod
 
 ---
 
-### Question 116
+### Question 115
 `2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
 
 A company wants to use Amazon Bedrock. The company needs to review which security aspects the company is responsible for when using Amazon Bedrock. Which security aspect will the company be responsible for?
@@ -2337,6 +2317,26 @@ A company wants to use Amazon Bedrock. The company needs to review which securit
 - **Correct Answer:** `C`
 - **Topic:** 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs
 - **Explanation:** According to the AWS Shared Responsibility Model, AWS manages the security of the cloud, including the infrastructure and services like Amazon Bedrock. Customers are responsible for security in the cloud, which encompasses protecting their data, managing access controls, and configuring security settings for their applications. Reference:
+</details>
+
+---
+
+### Question 116
+`2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs` `High Frequency`
+
+A company wants to use a large language model (LLM) on Amazon Bedrock for sentiment analysis. The company needs the LLM to produce more consistent responses to the same input prompt. Which adjustment to an inference parameter should the company make to meet these requirements?
+
+- [ ] A) Decrease the temperature value.
+- [ ] B) Increase the temperature value.
+- [ ] C) Decrease the length of output tokens.
+- [ ] D) Increase the maximum generation length.
+
+<details>
+<summary><b>View Answer & Explanation</b></summary>
+
+- **Correct Answer:** `A`
+- **Topic:** 2.3 AWS GenAI Infrastructure, Services & Cost Tradeoffs
+- **Explanation:** Decreasing the temperature value (A) makes token sampling more deterministic and focused on the highest-probability tokens, yielding more consistent sentiment analysis outputs. Increasing temperature (B) increases randomness and variability, while changing output token length (C, D) only caps response length rather than consistency.
 </details>
 
 ---

@@ -822,7 +822,7 @@ A manufacturing company wants to create product descriptions in multiple languag
 ### Question 41
 `1.2 Practical AI Use Cases & AWS Managed AI Services` `High Frequency`
 
-Which AWS services can be used for document analysis and information extraction?
+Which AWS services can be used for document analysis and information extraction? (Choose two.)
 
 - [ ] A) Amazon Textract
 - [ ] B) Amazon Comprehend
@@ -1034,7 +1034,7 @@ A documentary filmmaker wants to reach more viewers. The filmmaker wants to auto
 <details>
 <summary><b>View Answer & Explanation</b></summary>
 
-- **Correct Answer:** `A`
+- **Correct Answer:** `A, C`
 - **Topic:** 1.2 Practical AI Use Cases & AWS Managed AI Services
 - **Explanation:** Use Amazon Transcribe and Amazon Translate to generate subtitles in other languages: Amazon Transcribe converts spoken dialogue to text (subtitles), and Amazon Translate can then translate these subtitles into multiple languages. Use Amazon Polly to generate voice-overs in other languages: Amazon Polly converts translated text into lifelike speech, enabling the creation of multilingual voice-overs.
 </details>
